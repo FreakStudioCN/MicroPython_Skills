@@ -2,7 +2,7 @@
 
 GraftSense MicroPython Skill 集合，覆盖硬件项目生成、驱动开发、MicroPythonOS App 发布和独立工程审阅。当前有 58 个含 SKILL.md 的技能目录，包含 Classic、插件及 Web 变体。
 
-**直接审阅已有项目**　使用 [upy-review](upy-review/README.md)。它汇总三份工程规范及其他 57 个技能的审阅注意事项。支持 Codex 和 Claude Code，不依赖项目生成流程。代理维护说明见 [AGENTS.md](AGENTS.md) 和 [agent.md](agent.md)。
+**直接审阅已有项目**　使用 [upy-review](upy-review/README.md)。可以审阅一个 main.py、一组库文件或整套 MicroPython 工程，按实际代码核对架构、硬件行为、故障恢复和文档。支持 Codex 和 Claude Code。代理维护说明见 [AGENTS.md](AGENTS.md) 和 [agent.md](agent.md)。
 
 **A. 一句话造硬件 — AI 嵌入式代码生成流水线（10 个 skill）**：从自然语言需求出发，自动完成硬件选型、代码生成、PC 仿真、烧录部署、错误修复的完整闭环。
 
@@ -200,7 +200,7 @@ mkdir -p "$HOME/.agents/skills"
 test -e "$HOME/.agents/skills/upy-review" || cp -R ./upy-review "$HOME/.agents/skills/"
 ```
 
-在 Codex 输入 `$` 并选择「MicroPython 工程审阅」。普通技能名为 `upy-review`，识别插件元数据的客户端可能显示 `upy-review:upy-review`，以技能列表为准。若尚未显示，重启 Codex 后再检查。
+在 Codex 输入 `$upy-review` 或选择「MicroPython 工程审阅」。从旧版升级时，备份后用新版目录完整替换旧安装，避免旧的插件描述造成重复命名。若尚未显示，重启 Codex 后再检查。
 
 示例请求：用 upy-review 审阅当前工程，检查架构、文件划分、类和函数、注释、实时性、测试与 README 一致性。仅查上游历史评论使用 `mpy-review`。
 

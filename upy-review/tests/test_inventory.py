@@ -82,5 +82,46 @@ class InventoryTests(unittest.TestCase):
                          [[1, "outside_scope"]])
 
 
+    def test_distinct_inputs_and_irq_cleanup(self):
+        self.write("stage.py", """class Stage:
+    def start(self):
+        self.enc.irq(handler=self.on_edge)
+        self.limit.irq()
+    def update(self):
+        return self.limit.value()
+    def close(self):
+        self.enc.irq(handler=None)
+""")
+        sites = self.scan()["files"]["stage.py"]["call_sites"]
+        self.assertEqual([(s["scope"], s["call"], s.get("handler")) for s in sites], [
+            ("Stage.start", "self.enc.irq", "provided"),
+            ("Stage.start", "self.limit.irq", "unknown"),
+            ("Stage.update", "self.limit.value", None),
+            ("Stage.close", "self.enc.irq", "none"),
+        ])
+
+    def test_async_scope_and_sync_wrapper(self):
+        self.write("main.py", """async def poll(delay=time.sleep(1)):
+    def inner():
+        time.sleep_ms(2)
+    inner()
+    time.sleep_ms(3)
+""")
+        sites = self.scan()["files"]["main.py"]["call_sites"]
+        self.assertEqual([(s["scope"], s["async_body"]) for s in sites],
+                         [("<module>", False), ("poll.inner", False), ("poll", True)])
+
+    def test_standalone_project(self):
+        self.write("main.py", "from lib.pressure import read_pa\nprint(read_pa())")
+        self.write("lib/pressure.py", "def read_pa(*args, **kw): return 0")
+        self.write("README.md", "[new](lib/pressure.py)\n[old](pressure.py)")
+        result = self.scan()
+        self.assertEqual(result["issues"], [])
+        files = result["files"]
+        self.assertEqual(files["main.py"]["imports"], [[1, "lib.pressure", ["read_pa"]]])
+        self.assertEqual(files["lib/pressure.py"]["symbols"][0]["params"], ["args", "kw"])
+        self.assertEqual(files["README.md"]["link_candidates"], [[2, "not_indexed"]])
+
+
 if __name__ == "__main__":
     unittest.main()

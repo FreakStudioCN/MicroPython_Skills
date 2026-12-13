@@ -21,24 +21,71 @@ def linked(path):
     return path.is_symlink() or bool(attrs & stat.FILE_ATTRIBUTE_REPARSE_POINT)
 
 
+class CallSites(ast.NodeVisitor):
+    """Record lexical context, without executing code or evaluating arguments."""
+
+    def __init__(self):
+        self.scope = []
+        self.sites = []
+
+    def visit_FunctionDef(self, node):
+        # Defaults and decorators are evaluated outside the function body.
+        for expr in node.decorator_list + node.args.defaults + node.args.kw_defaults:
+            if expr is not None:
+                self.visit(expr)
+        self.scope.append(node)
+        for statement in node.body:
+            self.visit(statement)
+        self.scope.pop()
+
+    visit_AsyncFunctionDef = visit_FunctionDef
+
+    def visit_ClassDef(self, node):
+        self.scope.append(node)
+        self.generic_visit(node)
+        self.scope.pop()
+
+    def visit_Lambda(self, node):
+        self.scope.append(node)
+        self.generic_visit(node)
+        self.scope.pop()
+
+    def visit_Call(self, node):
+        name = getattr(node.func, "attr", getattr(node.func, "id", None))
+        if name in EVENTS:
+            receiver = node.func
+            while isinstance(receiver, ast.Attribute):
+                receiver = receiver.value
+            site = dict(line=node.lineno,
+                        call=ast.unparse(node.func) if isinstance(receiver, ast.Name) else name,
+                        scope=".".join(getattr(n, "name", "<lambda>") for n in self.scope)
+                              or "<module>",
+                        async_body=isinstance(next(reversed(self.scope), None),
+                                              ast.AsyncFunctionDef))
+            if name == "irq":
+                handler = next((kw.value for kw in node.keywords if kw.arg == "handler"),
+                               node.args[0] if node.args else None)
+                if handler is None:
+                    site["handler"] = "unknown"
+                elif isinstance(handler, ast.Constant) and handler.value is None:
+                    site["handler"] = "none"
+                else:
+                    site["handler"] = "provided"
+            self.sites.append(site)
+        self.generic_visit(node)
+
+
 def python_index(source):
     tree = ast.parse(source)
-    symbols, imports, calls = [], [], []
+    symbols, imports = [], []
+    visitor = CallSites()
+    visitor.visit(tree)
     for node in ast.walk(tree):
         if isinstance(node, ast.Import):
             imports.extend([node.lineno, item.name] for item in node.names)
         elif isinstance(node, ast.ImportFrom):
             imports.append([node.lineno, "." * node.level + (node.module or ""),
                             [item.name for item in node.names]])
-        elif isinstance(node, ast.Call):
-            name = ast.unparse(node.func)
-            if name.split(".")[-1] in EVENTS:
-                # Never include arguments or string literals in the evidence.
-                receiver = node.func
-                while isinstance(receiver, ast.Attribute):
-                    receiver = receiver.value
-                calls.append([node.lineno, name if isinstance(receiver, ast.Name)
-                              else name.split(".")[-1]])
         elif isinstance(node, (ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef)):
             item = dict(line=node.lineno, end=node.end_lineno, name=node.name,
                         kind=type(node).__name__, doc=bool(ast.get_docstring(node)))
@@ -47,7 +94,8 @@ def python_index(source):
                     n, (ast.FunctionDef, ast.AsyncFunctionDef))]
             else:
                 args = node.args
-                params = args.posonlyargs + args.args + args.kwonlyargs
+                params = (args.posonlyargs + args.args + ([args.vararg] if args.vararg else [])
+                          + args.kwonlyargs + ([args.kwarg] if args.kwarg else []))
                 item["params"] = [a.arg for a in params]
                 item["untyped"] = [a.arg for a in params
                                    if a.annotation is None and a.arg not in ("self", "cls")]
@@ -55,7 +103,8 @@ def python_index(source):
                 item["variadic"] = bool(args.vararg or args.kwarg)
             symbols.append(item)
     return dict(imports=sorted(imports), symbols=sorted(symbols, key=lambda x: x["line"]),
-                calls=sorted(calls))
+                calls=sorted([s["line"], s["call"]] for s in visitor.sites),
+                call_sites=sorted(visitor.sites, key=lambda s: s["line"]))
 
 
 def markdown_index(source, path, root, paths, folded):
@@ -120,8 +169,8 @@ def inventory(target):
                 paths.add(rel)
                 if name in files and (single or path.suffix.lower() in {".py", ".mpy"}
                                       or name.lower().startswith(("readme", "license"))
-                                      or name in {"package.json", "project-manifest.json",
-                                                  "manifest.json", "pyproject.toml"}):
+                                      or name in {"package.json", "pyproject.toml",
+                                                  "requirements.txt"}):
                     selected.append(path)
             except OSError as error:
                 if name in dirs:
