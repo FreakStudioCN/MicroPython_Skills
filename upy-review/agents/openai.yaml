@@ -1,7 +1,7 @@
 interface:
   display_name: "MicroPython 工程审阅"
-  short_description: "审阅 MicroPython 架构、代码规范、实时控制、测试与文档一致性"
-  default_prompt: "请用 $upy-review 审阅当前 MicroPython 工程，按风险列出证据、修正建议、测试与 README 差异。"
+  short_description: "审阅 MicroPython 工程、实时控制与文档，按固件版本核查官方 API"
+  default_prompt: "请用 $upy-review 审阅当前 MicroPython 工程，核对目标版本的模块、类与方法，按风险列出证据、修正建议、测试与 README 差异。"
   brand_color: "#2563EB"
 policy:
   allow_implicit_invocation: true

@@ -1,6 +1,6 @@
 ---
 name: upy-review
-description: "审阅独立 MicroPython 项目、板端固件、驱动库、main.py、单文件或代码变更。用于代码评审、上板前检查、架构与文件划分、命名和注释、类与函数、GPIO 中断与限位、异步与内存、测试及 README 一致性核查。Review MicroPython projects and embedded Python code."
+description: "审阅独立 MicroPython 项目、板端固件、驱动库、main.py、单文件或代码变更。检查架构、文件命名、注释、类与函数、硬件时序、异步、性能、内存、测试与 README 同步，按目标固件版本核查官方模块、类及方法。Review MicroPython projects, firmware compatibility and API usage."
 ---
 
 # MicroPython 工程审阅
@@ -18,15 +18,26 @@ description: "审阅独立 MicroPython 项目、板端固件、驱动库、main.
 | 单文件或片段 | 只对可见路径下结论，列出调用方需满足的条件。不能推定缺失的文件、初始化或保护一定不存在 |
 | README | 对照可见实现，或只检查文档内部矛盾、步骤和示例。缺源码时说明无法验证的承诺 |
 
-## 2. 按行为加载检查项
+## 2. 按模块确定证据
 
-完整工程读前两项，其他输入按实际行为加载所有匹配项。文件名和目录结构仅供定位。
+建立“文件 → 类或函数 → 直接调用者 → 资源或依赖 → 对外行为”清单。实际使用 MicroPython 模块时先读 [版本与 API 核验](references/api.md)。还原 import 别名、工厂返回和绑定方法。按模块去重，用 `scripts/api_lookup.py` 批量查询实际用到的类、构造和方法。已知版本且允许联网时使用 `--version` 和 `--details` 核对官方正文及端口说明。未知版本或离线时使用快照定位，标明兼容性待核实。不得凭开发版、仅命中名称或仅缺索引判定目标板支持与否。
 
-- 入口、业务流程、状态机、板卡、外设或网络 → [系统行为与故障恢复](references/product.md)。
-- 调度、计时、并发、内存、测试、构建与现场日志 → [运行时与验证](references/verification.md)。
-- 类库、通信、传感器、设备协议、可安装模块或示例 → [模块和驱动契约](references/library.md)。
-- 任何脉冲输入、短事件、联锁、执行器或时限 → [实时输入与停止路径](references/realtime.md)。即使代码没有 irq 也要主动查是否需要锁存。按每路输入给出采集、消费、输出和时限证据。
-- 对照难以定级的情况可参考 [独立案例](references/cases.md)。其中数字不作为其他工程的默认要求。
+按下表读取匹配的检查表。完整项目逐一核对所有适用编号，逐文件推进，跨模块复查同一资源。仅有片段时保留调用方假设。不要把未读项算作通过。严格格式只用于明确采用相应规范的文件。
+
+可运行 `python -I -B scripts/checklist.py --json` 提取全部编号与原文行号，或 `python -I -B scripts/checklist.py HW IRQ RT` 查看指定组。命令从技能目录运行，脱离仓库仍可使用。只生成待核列表，必须回到目标代码取证。
+
+| 范围 | 应读内容 |
+|---|---|
+| 完整项目、启动、配置、板级、日志、构建 | [系统行为](references/product.md)、[架构与资源](references/architecture.md) |
+| 每个自研文件、类和函数 | [代码逐项复核](references/code-quality.md) |
+| 库、驱动和协议 | [接口与协议](references/library.md)、[外设与通信](references/hardware.md) |
+| GPIO、限位、脉冲、联锁、执行器、计时 | [实时与停止路径](references/realtime.md)、[硬件与中断](references/hardware.md)，即使没有 irq 也检查缺失机制 |
+| 标准库、联网、文件、端口扩展 | [模块专项](references/modules.md) |
+| 主循环、Timer、异步、线程、回调 | [运行时](references/verification.md)、[调度与并发](references/concurrency.md) |
+| 周期、耗时、吞吐、运算、显示 | [性能](references/performance.md) |
+| 堆、存储、缓冲、对象寿命、GC | [内存](references/memory.md) |
+| 可观察行为、测试、现场日志 | [测试与故障注入](references/testing.md)、[对照案例](references/cases.md) |
+| 公开接口、示例、文档、发布文件 | [示例与 README](references/examples-packaging.md) |
 
 ## 3. 用反例检验设计
 
@@ -39,3 +50,5 @@ description: "审阅独立 MicroPython 项目、板端固件、驱动库、main.
 ## 4. 报告与复核
 
 优先列出会改变使用决策的问题，按影响排序。每项给出路径与行号或符号、触发条件、影响、证据等级、最小修正和回归断言。同一根因合并。完整审阅按报告模板说明覆盖范围和 README 差异。修复请求按原反例和正常对照复查。未跑的测试和未测的硬件时序不得写成通过。
+
+完整审阅附模块及规则覆盖摘要。若用户要求逐条列明，使用 [报告格式](references/workflow.md) 的明细列，每个编号单独一行，包括不适用原因、证据缺口和官方版本。禁止只输出检查表名称。

@@ -2,6 +2,8 @@
 from pathlib import Path
 import json
 import re
+import subprocess
+import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,6 +15,23 @@ def read(path):
 
 
 class ReviewBundle(unittest.TestCase):
+    def test_numbered_rules(self):
+        def export(*groups):
+            return json.loads(subprocess.check_output(
+                [sys.executable, "-I", "-B", str(ROOT / "scripts/checklist.py"),
+                 "--json", *groups]))
+
+        rows = export()
+        self.assertEqual(len(rows), 400)
+        self.assertEqual(len({r["id"] for r in rows}), len(rows))
+        self.assertEqual(len({r["id"][:-2] for r in rows}), 14)
+        lines = {p.name: read(p).splitlines() for p in REF.glob("*.md")}
+        for row in rows:
+            self.assertTrue(row["section"] and row["check"])
+            self.assertIn(row["id"], lines[Path(row["reference"]).name][row["line"] - 1])
+        self.assertEqual([r["id"] for r in export("rt09", "IRQ")],
+                         ["IRQ%02d" % n for n in range(1, 8)] + ["RT09"])
+
     def test_codex_metadata(self):
         front = read(ROOT / "SKILL.md").split("---", 2)[1]
         self.assertIn("\nname: upy-review\n", front)

@@ -4,6 +4,8 @@ GraftSense MicroPython Skill 集合，覆盖硬件项目生成、驱动开发、
 
 **直接审阅已有项目**　使用 [upy-review](upy-review/README.md)。可以审阅一个 main.py、一组库文件或整套 MicroPython 工程，按实际代码核对架构、硬件行为、故障恢复和文档。支持 Codex 和 Claude Code。代理维护说明见 [AGENTS.md](AGENTS.md) 和 [agent.md](agent.md)。
 
+审阅支持 [14 组逐项检查](upy-review/README.md#逐项使用-400-条规则) 和 [按固件版本核对官方类与方法](upy-review/references/api.md)。离线可按规则编号筛选和查阅 API 快照，联网可按实际版本回读方法签名及说明。
+
 **A. 一句话造硬件 — AI 嵌入式代码生成流水线（10 个 skill）**：从自然语言需求出发，自动完成硬件选型、代码生成、PC 仿真、烧录部署、错误修复的完整闭环。
 
 **B. 驱动开发规范化（15 个 skill）**：基于 [GraftSense-Drivers-MicroPython](https://github.com/FreakStudioCN/GraftSense-Drivers-MicroPython) 仓库的完整编写规范（22章、2200+ 行），覆盖驱动规范化、测试文件生成、README 生成、性能优化、内存优化、打包、设备部署。

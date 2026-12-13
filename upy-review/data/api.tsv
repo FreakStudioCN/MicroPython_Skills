@@ -1,0 +1,1596 @@
+ADC	class	esp32/quickref.html#ADC	class ADC(pin, *, atten)
+ADC.atten	method	esp32/quickref.html#ADC.atten	ADC.atten(atten)
+ADC.deinit	method	esp32/quickref.html#ADC.deinit	ADC.deinit()
+ADC.read	method	esp32/quickref.html#ADC.read	ADC.read()
+ADC.read_uv	method	esp32/quickref.html#ADC.read_uv	ADC.read_uv()
+ADC.width	method	esp32/quickref.html#ADC.width	ADC.width(bits)
+ADCBlock	class	esp32/quickref.html#ADCBlock	class ADCBlock(id, *, bits)
+ADCBlock.connect	method	esp32/quickref.html#ADCBlock.connect	ADCBlock.connect(pin)
+Pin.irq	method	psoc-edge/quickref.html#Pin.irq	Pin.irq(handler=None, trigger=Pin.IRQ_FALLING | Pin.IRQ_RISING, priority=7)
+Timer.A	data	wipy/tutorial/timer.html#Timer.A	Timer.A
+Timer.B	data	wipy/tutorial/timer.html#Timer.B	Timer.B
+Timer.MATCH	data	wipy/tutorial/timer.html#Timer.MATCH	Timer.MATCH
+Timer.NEGATIVE	data	wipy/tutorial/timer.html#Timer.NEGATIVE	Timer.NEGATIVE
+Timer.POSITIVE	data	wipy/tutorial/timer.html#Timer.POSITIVE	Timer.POSITIVE
+Timer.PWM	data	wipy/tutorial/timer.html#Timer.PWM	Timer.PWM
+Timer.TIMEOUT	data	wipy/tutorial/timer.html#Timer.TIMEOUT	Timer.TIMEOUT
+UART	class	psoc-edge/quickref.html#UART	class UART(id)
+UART.init	method	psoc-edge/quickref.html#UART.init	UART.init(baudrate=9600, bits=8, parity=None, stop=1, *, ...)
+WM8960	class	library/wm8960.html#WM8960	class WM8960(i2c, sample_rate, *, bits=16, swap=SWAP_NONE, route=ROUTE_PLAYBACK_RECORD, left_input=INPUT_MIC3, right_input=INPUT_MIC2, sysclk_source=SYSCLK_MCLK, mclk_freq=None, primary=False, adc_sync=SYNC_DAC, protocol=BUS_I2S, i2c_address=WM8960_I2C_ADDR)
+WM8960.alc_gain	method	library/wm8960.html#WM8960.alc_gain	WM8960.alc_gain(target=-12, max_gain=30, min_gain=-17.25, noise_gate=-78)
+WM8960.alc_mode	method	library/wm8960.html#WM8960.alc_mode	WM8960.alc_mode(channel, mode=ALC_MODE)
+WM8960.alc_time	method	library/wm8960.html#WM8960.alc_time	WM8960.alc_time(attack=24, decay=192, hold=0)
+WM8960.deemphasis	method	library/wm8960.html#WM8960.deemphasis	WM8960.deemphasis(active)
+WM8960.deinit	method	library/wm8960.html#WM8960.deinit	WM8960.deinit()
+WM8960.disable_module	method	library/wm8960.html#WM8960.disable_module	WM8960.disable_module(module)
+WM8960.enable_module	method	library/wm8960.html#WM8960.enable_module	WM8960.enable_module(module)
+WM8960.expand_3d	method	library/wm8960.html#WM8960.expand_3d	WM8960.expand_3d(level)
+WM8960.mono	method	library/wm8960.html#WM8960.mono	WM8960.mono(active)
+WM8960.mute	method	library/wm8960.html#WM8960.mute	WM8960.mute(module, mute, soft=True, ramp=wm8960.MUTE_FAST)
+WM8960.set_data_route	method	library/wm8960.html#WM8960.set_data_route	WM8960.set_data_route(route)
+WM8960.set_left_input	method	library/wm8960.html#WM8960.set_left_input	WM8960.set_left_input(input_source)
+WM8960.set_module	method	library/wm8960.html#WM8960.set_module	WM8960.set_module(module, active)
+WM8960.set_right_input	method	library/wm8960.html#WM8960.set_right_input	WM8960.set_right_input(input_source)
+WM8960.volume	method	library/wm8960.html#WM8960.volume	WM8960.volume(module, volume_l=None, volume_r=None)
+_thread	module	library/_thread.html#module-_thread
+add_library	function	reference/manifest.html#add_library	add_library(library, library_path, prepend=False)
+aioespnow	module	library/espnow.html#module-aioespnow
+aioespnow.AIOESPNow	class	library/espnow.html#aioespnow.AIOESPNow	class aioespnow.AIOESPNow
+aioespnow.AIOESPNow._aiter__	method	library/espnow.html#aioespnow.AIOESPNow._aiter__	AIOESPNow._aiter__() / async AIOESPNow.__anext__()
+array	module	library/array.html#module-array
+array.array	class	library/array.html#array.array	class array.array(typecode[, iterable])
+array.array.__add__	method	library/array.html#array.array.__add__	__add__(other)
+array.array.__getitem__	method	library/array.html#array.array.__getitem__	__getitem__(index)
+array.array.__iadd__	method	library/array.html#array.array.__iadd__	__iadd__(other)
+array.array.__len__	method	library/array.html#array.array.__len__	__len__()
+array.array.__repr__	method	library/array.html#array.array.__repr__	__repr__()
+array.array.__setitem__	method	library/array.html#array.array.__setitem__	__setitem__(index, value)
+array.array.append	method	library/array.html#array.array.append	append(val)
+array.array.extend	method	library/array.html#array.array.extend	extend(iterable)
+asyncio	module	library/asyncio.html#module-asyncio
+asyncio.Event	class	library/asyncio.html#asyncio.Event	class asyncio.Event
+asyncio.Event.clear	method	library/asyncio.html#asyncio.Event.clear	Event.clear()
+asyncio.Event.is_set	method	library/asyncio.html#asyncio.Event.is_set	Event.is_set()
+asyncio.Event.set	method	library/asyncio.html#asyncio.Event.set	Event.set()
+asyncio.Event.wait	method	library/asyncio.html#asyncio.Event.wait	Event.wait()
+asyncio.Lock	class	library/asyncio.html#asyncio.Lock	class asyncio.Lock
+asyncio.Lock.acquire	method	library/asyncio.html#asyncio.Lock.acquire	Lock.acquire()
+asyncio.Lock.locked	method	library/asyncio.html#asyncio.Lock.locked	Lock.locked()
+asyncio.Lock.release	method	library/asyncio.html#asyncio.Lock.release	Lock.release()
+asyncio.Loop	class	library/asyncio.html#asyncio.Loop	class asyncio.Loop
+asyncio.Loop.call_exception_handler	method	library/asyncio.html#asyncio.Loop.call_exception_handler	Loop.call_exception_handler(context, /)
+asyncio.Loop.close	method	library/asyncio.html#asyncio.Loop.close	Loop.close()
+asyncio.Loop.create_task	method	library/asyncio.html#asyncio.Loop.create_task	Loop.create_task(coro, /)
+asyncio.Loop.default_exception_handler	method	library/asyncio.html#asyncio.Loop.default_exception_handler	Loop.default_exception_handler(context, /)
+asyncio.Loop.get_exception_handler	method	library/asyncio.html#asyncio.Loop.get_exception_handler	Loop.get_exception_handler()
+asyncio.Loop.run_forever	method	library/asyncio.html#asyncio.Loop.run_forever	Loop.run_forever()
+asyncio.Loop.run_until_complete	method	library/asyncio.html#asyncio.Loop.run_until_complete	Loop.run_until_complete(awaitable, /)
+asyncio.Loop.set_exception_handler	method	library/asyncio.html#asyncio.Loop.set_exception_handler	Loop.set_exception_handler(handler, /)
+asyncio.Loop.stop	method	library/asyncio.html#asyncio.Loop.stop	Loop.stop()
+asyncio.Queue	class	library/asyncio.html#asyncio.Queue	class asyncio.Queue(maxsize=0)
+asyncio.Queue.empty	method	library/asyncio.html#asyncio.Queue.empty	Queue.empty()
+asyncio.Queue.full	method	library/asyncio.html#asyncio.Queue.full	Queue.full()
+asyncio.Queue.get	method	library/asyncio.html#asyncio.Queue.get	Queue.get()
+asyncio.Queue.get_nowait	method	library/asyncio.html#asyncio.Queue.get_nowait	Queue.get_nowait()
+asyncio.Queue.join	method	library/asyncio.html#asyncio.Queue.join	Queue.join()
+asyncio.Queue.put	method	library/asyncio.html#asyncio.Queue.put	Queue.put(item, /)
+asyncio.Queue.put_nowait	method	library/asyncio.html#asyncio.Queue.put_nowait	Queue.put_nowait(item, /)
+asyncio.Queue.qsize	method	library/asyncio.html#asyncio.Queue.qsize	Queue.qsize()
+asyncio.Queue.task_done	method	library/asyncio.html#asyncio.Queue.task_done	Queue.task_done()
+asyncio.QueueEmpty	exception	library/asyncio.html#asyncio.QueueEmpty	exception asyncio.QueueEmpty
+asyncio.QueueFull	exception	library/asyncio.html#asyncio.QueueFull	exception asyncio.QueueFull
+asyncio.Server	class	library/asyncio.html#asyncio.Server	class asyncio.Server
+asyncio.Server.close	method	library/asyncio.html#asyncio.Server.close	Server.close()
+asyncio.Server.wait_closed	method	library/asyncio.html#asyncio.Server.wait_closed	Server.wait_closed()
+asyncio.Stream	class	library/asyncio.html#asyncio.Stream	class asyncio.Stream
+asyncio.Stream.close	method	library/asyncio.html#asyncio.Stream.close	Stream.close()
+asyncio.Stream.drain	method	library/asyncio.html#asyncio.Stream.drain	Stream.drain()
+asyncio.Stream.get_extra_info	method	library/asyncio.html#asyncio.Stream.get_extra_info	Stream.get_extra_info(v, /)
+asyncio.Stream.read	method	library/asyncio.html#asyncio.Stream.read	Stream.read(n=-1, /)
+asyncio.Stream.readexactly	method	library/asyncio.html#asyncio.Stream.readexactly	Stream.readexactly(n, /)
+asyncio.Stream.readinto	method	library/asyncio.html#asyncio.Stream.readinto	Stream.readinto(buf, /)
+asyncio.Stream.readline	method	library/asyncio.html#asyncio.Stream.readline	Stream.readline()
+asyncio.Stream.wait_closed	method	library/asyncio.html#asyncio.Stream.wait_closed	Stream.wait_closed()
+asyncio.Stream.write	method	library/asyncio.html#asyncio.Stream.write	Stream.write(buf, /)
+asyncio.Task	class	library/asyncio.html#asyncio.Task	class asyncio.Task
+asyncio.Task.cancel	method	library/asyncio.html#asyncio.Task.cancel	Task.cancel()
+asyncio.ThreadSafeFlag	class	library/asyncio.html#asyncio.ThreadSafeFlag	class asyncio.ThreadSafeFlag
+asyncio.ThreadSafeFlag.clear	method	library/asyncio.html#asyncio.ThreadSafeFlag.clear	ThreadSafeFlag.clear()
+asyncio.ThreadSafeFlag.set	method	library/asyncio.html#asyncio.ThreadSafeFlag.set	ThreadSafeFlag.set()
+asyncio.ThreadSafeFlag.wait	method	library/asyncio.html#asyncio.ThreadSafeFlag.wait	ThreadSafeFlag.wait()
+asyncio.create_task	function	library/asyncio.html#asyncio.create_task	asyncio.create_task(coro, /)
+asyncio.current_task	function	library/asyncio.html#asyncio.current_task	asyncio.current_task()
+asyncio.gather	function	library/asyncio.html#asyncio.gather	asyncio.gather(*awaitables, return_exceptions=False)
+asyncio.get_event_loop	function	library/asyncio.html#asyncio.get_event_loop	asyncio.get_event_loop()
+asyncio.new_event_loop	function	library/asyncio.html#asyncio.new_event_loop	asyncio.new_event_loop()
+asyncio.open_connection	function	library/asyncio.html#asyncio.open_connection	asyncio.open_connection(host, port, ssl=None)
+asyncio.run	function	library/asyncio.html#asyncio.run	asyncio.run(coro, /)
+asyncio.sleep	function	library/asyncio.html#asyncio.sleep	asyncio.sleep(t, /)
+asyncio.sleep_ms	function	library/asyncio.html#asyncio.sleep_ms	asyncio.sleep_ms(t, /)
+asyncio.start_server	function	library/asyncio.html#asyncio.start_server	asyncio.start_server(callback, /, host, port, backlog=5, ssl=None)
+asyncio.wait_for	function	library/asyncio.html#asyncio.wait_for	asyncio.wait_for(awaitable, /, timeout)
+asyncio.wait_for_ms	function	library/asyncio.html#asyncio.wait_for_ms	asyncio.wait_for_ms(awaitable, /, timeout)
+binascii	module	library/binascii.html#module-binascii
+binascii.a2b_base64	function	library/binascii.html#binascii.a2b_base64	binascii.a2b_base64(data)
+binascii.b2a_base64	function	library/binascii.html#binascii.b2a_base64	binascii.b2a_base64(data, /, newline=True)
+binascii.crc32	function	library/binascii.html#binascii.crc32	binascii.crc32(data[, value])
+binascii.hexlify	function	library/binascii.html#binascii.hexlify	binascii.hexlify(data[, sep])
+binascii.unhexlify	function	library/binascii.html#binascii.unhexlify	binascii.unhexlify(data)
+bluetooth	module	library/bluetooth.html#module-bluetooth
+bluetooth.BLE	class	library/bluetooth.html#bluetooth.BLE	class bluetooth.BLE
+bluetooth.BLE.active	method	library/bluetooth.html#bluetooth.BLE.active	BLE.active([active, ]/)
+bluetooth.BLE.config	method	library/bluetooth.html#bluetooth.BLE.config	BLE.config('param', /)
+bluetooth.BLE.gap_advertise	method	library/bluetooth.html#bluetooth.BLE.gap_advertise	BLE.gap_advertise(interval_us, adv_data=None, *, resp_data=None, connectable=True)
+bluetooth.BLE.gap_connect	method	library/bluetooth.html#bluetooth.BLE.gap_connect	BLE.gap_connect(addr_type, addr, scan_duration_ms=2000, min_conn_interval_us=None, max_conn_interval_us=None, /)
+bluetooth.BLE.gap_disconnect	method	library/bluetooth.html#bluetooth.BLE.gap_disconnect	BLE.gap_disconnect(conn_handle, /)
+bluetooth.BLE.gap_pair	method	library/bluetooth.html#bluetooth.BLE.gap_pair	BLE.gap_pair(conn_handle, /)
+bluetooth.BLE.gap_passkey	method	library/bluetooth.html#bluetooth.BLE.gap_passkey	BLE.gap_passkey(conn_handle, action, passkey, /)
+bluetooth.BLE.gap_scan	method	library/bluetooth.html#bluetooth.BLE.gap_scan	BLE.gap_scan(duration_ms, interval_us=1280000, window_us=11250, active=False, /)
+bluetooth.BLE.gattc_discover_characteristics	method	library/bluetooth.html#bluetooth.BLE.gattc_discover_characteristics	BLE.gattc_discover_characteristics(conn_handle, start_handle, end_handle, uuid=None, /)
+bluetooth.BLE.gattc_discover_descriptors	method	library/bluetooth.html#bluetooth.BLE.gattc_discover_descriptors	BLE.gattc_discover_descriptors(conn_handle, start_handle, end_handle, /)
+bluetooth.BLE.gattc_discover_services	method	library/bluetooth.html#bluetooth.BLE.gattc_discover_services	BLE.gattc_discover_services(conn_handle, uuid=None, /)
+bluetooth.BLE.gattc_exchange_mtu	method	library/bluetooth.html#bluetooth.BLE.gattc_exchange_mtu	BLE.gattc_exchange_mtu(conn_handle, /)
+bluetooth.BLE.gattc_read	method	library/bluetooth.html#bluetooth.BLE.gattc_read	BLE.gattc_read(conn_handle, value_handle, /)
+bluetooth.BLE.gattc_write	method	library/bluetooth.html#bluetooth.BLE.gattc_write	BLE.gattc_write(conn_handle, value_handle, data, mode=0, /)
+bluetooth.BLE.gatts_indicate	method	library/bluetooth.html#bluetooth.BLE.gatts_indicate	BLE.gatts_indicate(conn_handle, value_handle, data=None, /)
+bluetooth.BLE.gatts_notify	method	library/bluetooth.html#bluetooth.BLE.gatts_notify	BLE.gatts_notify(conn_handle, value_handle, data=None, /)
+bluetooth.BLE.gatts_read	method	library/bluetooth.html#bluetooth.BLE.gatts_read	BLE.gatts_read(value_handle, /)
+bluetooth.BLE.gatts_register_services	method	library/bluetooth.html#bluetooth.BLE.gatts_register_services	BLE.gatts_register_services(services_definition, /)
+bluetooth.BLE.gatts_set_buffer	method	library/bluetooth.html#bluetooth.BLE.gatts_set_buffer	BLE.gatts_set_buffer(value_handle, len, append=False, /)
+bluetooth.BLE.gatts_write	method	library/bluetooth.html#bluetooth.BLE.gatts_write	BLE.gatts_write(value_handle, data, send_update=False, /)
+bluetooth.BLE.irq	method	library/bluetooth.html#bluetooth.BLE.irq	BLE.irq(handler, /)
+bluetooth.BLE.l2cap_connect	method	library/bluetooth.html#bluetooth.BLE.l2cap_connect	BLE.l2cap_connect(conn_handle, psm, mtu, /)
+bluetooth.BLE.l2cap_disconnect	method	library/bluetooth.html#bluetooth.BLE.l2cap_disconnect	BLE.l2cap_disconnect(conn_handle, cid, /)
+bluetooth.BLE.l2cap_listen	method	library/bluetooth.html#bluetooth.BLE.l2cap_listen	BLE.l2cap_listen(psm, mtu, /)
+bluetooth.BLE.l2cap_recvinto	method	library/bluetooth.html#bluetooth.BLE.l2cap_recvinto	BLE.l2cap_recvinto(conn_handle, cid, buf, /)
+bluetooth.BLE.l2cap_send	method	library/bluetooth.html#bluetooth.BLE.l2cap_send	BLE.l2cap_send(conn_handle, cid, buf, /)
+bluetooth.UUID	class	library/bluetooth.html#bluetooth.UUID	class bluetooth.UUID(value, /)
+btree	module	library/btree.html#module-btree
+btree.DESC	data	library/btree.html#btree.DESC	btree.DESC
+btree.INCL	data	library/btree.html#btree.INCL	btree.INCL
+btree.btree.__contains__	method	library/btree.html#btree.btree.__contains__	btree.__contains__(key)
+btree.btree.__delitem__	method	library/btree.html#btree.btree.__delitem__	btree.__delitem__(key)
+btree.btree.__getitem__	method	library/btree.html#btree.btree.__getitem__	btree.__getitem__(key)
+btree.btree.__iter__	method	library/btree.html#btree.btree.__iter__	btree.__iter__()
+btree.btree.__setitem__	method	library/btree.html#btree.btree.__setitem__	btree.__setitem__(key, val)
+btree.btree.close	method	library/btree.html#btree.btree.close	btree.close()
+btree.btree.flush	method	library/btree.html#btree.btree.flush	btree.flush()
+btree.btree.get	method	library/btree.html#btree.btree.get	btree.get(key, default=None, /)
+btree.btree.items	method	library/btree.html#btree.btree.items	btree.items([start_key[, end_key[, flags]]])
+btree.btree.keys	method	library/btree.html#btree.btree.keys	btree.keys([start_key[, end_key[, flags]]])
+btree.btree.values	method	library/btree.html#btree.btree.values	btree.values([start_key[, end_key[, flags]]])
+btree.open	function	library/btree.html#btree.open	btree.open(stream, *, flags=0, pagesize=0, cachesize=0, minkeypage=0)
+builtins	module	library/builtins.html#module-builtins
+builtins.AssertionError	exception	library/builtins.html#builtins.AssertionError	exception builtins.AssertionError
+builtins.AttributeError	exception	library/builtins.html#builtins.AttributeError	exception builtins.AttributeError
+builtins.Exception	exception	library/builtins.html#builtins.Exception	exception builtins.Exception
+builtins.ImportError	exception	library/builtins.html#builtins.ImportError	exception builtins.ImportError
+builtins.IndexError	exception	library/builtins.html#builtins.IndexError	exception builtins.IndexError
+builtins.KeyError	exception	library/builtins.html#builtins.KeyError	exception builtins.KeyError
+builtins.KeyboardInterrupt	exception	library/builtins.html#builtins.KeyboardInterrupt	exception builtins.KeyboardInterrupt
+builtins.MemoryError	exception	library/builtins.html#builtins.MemoryError	exception builtins.MemoryError
+builtins.NameError	exception	library/builtins.html#builtins.NameError	exception builtins.NameError
+builtins.NotImplementedError	exception	library/builtins.html#builtins.NotImplementedError	exception builtins.NotImplementedError
+builtins.OSError	exception	library/builtins.html#builtins.OSError	exception builtins.OSError
+builtins.RuntimeError	exception	library/builtins.html#builtins.RuntimeError	exception builtins.RuntimeError
+builtins.StopIteration	exception	library/builtins.html#builtins.StopIteration	exception builtins.StopIteration
+builtins.SyntaxError	exception	library/builtins.html#builtins.SyntaxError	exception builtins.SyntaxError
+builtins.SystemExit	exception	library/builtins.html#builtins.SystemExit	exception builtins.SystemExit
+builtins.TypeError	exception	library/builtins.html#builtins.TypeError	exception builtins.TypeError
+builtins.ValueError	exception	library/builtins.html#builtins.ValueError	exception builtins.ValueError
+builtins.ZeroDivisionError	exception	library/builtins.html#builtins.ZeroDivisionError	exception builtins.ZeroDivisionError
+builtins.abs	function	library/builtins.html#builtins.abs	builtins.abs(x, /)
+builtins.all	function	library/builtins.html#builtins.all	builtins.all(iterable, /)
+builtins.any	function	library/builtins.html#builtins.any	builtins.any(iterable, /)
+builtins.bin	function	library/builtins.html#builtins.bin	builtins.bin(number, /)
+builtins.bool	class	library/builtins.html#builtins.bool	class builtins.bool(x=False, /)
+builtins.bytearray	class	library/builtins.html#builtins.bytearray	class builtins.bytearray(source=b'', encoding=None, errors=None, /)
+builtins.bytes	class	library/builtins.html#builtins.bytes	class builtins.bytes(source=b'', encoding=None, errors=None, /)
+builtins.bytes.decode	method	library/builtins.html#builtins.bytes.decode	decode(encoding='utf-8', errors='strict')
+builtins.callable	function	library/builtins.html#builtins.callable	builtins.callable(obj)
+builtins.chr	function	library/builtins.html#builtins.chr	builtins.chr(i, /)
+builtins.classmethod	function	library/builtins.html#builtins.classmethod	builtins.classmethod(function, /)
+builtins.compile	function	library/builtins.html#builtins.compile	builtins.compile(source, filename, mode, flags=0, dont_inherit=False, optimize=-1, /)
+builtins.complex	class	library/builtins.html#builtins.complex	class builtins.complex(real=0, imag=0, /)
+builtins.delattr	function	library/builtins.html#builtins.delattr	builtins.delattr(obj, name, /)
+builtins.dict	class	library/builtins.html#builtins.dict	class builtins.dict(mapping_or_iterable=(), /, **kwarg)
+builtins.dir	function	library/builtins.html#builtins.dir	builtins.dir()
+builtins.divmod	function	library/builtins.html#builtins.divmod	builtins.divmod(x, y, /)
+builtins.enumerate	function	library/builtins.html#builtins.enumerate	builtins.enumerate(iterable, start=0)
+builtins.eval	function	library/builtins.html#builtins.eval	builtins.eval(expression, globals=None, locals=None, /)
+builtins.exec	function	library/builtins.html#builtins.exec	builtins.exec(source, globals=None, locals=None, /)
+builtins.filter	function	library/builtins.html#builtins.filter	builtins.filter(function, iterable, /)
+builtins.float	class	library/builtins.html#builtins.float	class builtins.float(x=0.0, /)
+builtins.frozenset	class	library/builtins.html#builtins.frozenset	class builtins.frozenset(iterable=(), /)
+builtins.getattr	function	library/builtins.html#builtins.getattr	builtins.getattr(object, name, [default, ]/)
+builtins.globals	function	library/builtins.html#builtins.globals	builtins.globals()
+builtins.hasattr	function	library/builtins.html#builtins.hasattr	builtins.hasattr(object, name, /)
+builtins.hash	function	library/builtins.html#builtins.hash	builtins.hash(object, /)
+builtins.hex	function	library/builtins.html#builtins.hex	builtins.hex(number, /)
+builtins.id	function	library/builtins.html#builtins.id	builtins.id(object, /)
+builtins.input	function	library/builtins.html#builtins.input	builtins.input(prompt='', /)
+builtins.int	class	library/builtins.html#builtins.int	class builtins.int(x=0, base=10, /)
+builtins.int.from_bytes	method	library/builtins.html#builtins.int.from_bytes	classmethod from_bytes(bytes, byteorder, /)
+builtins.int.to_bytes	method	library/builtins.html#builtins.int.to_bytes	to_bytes(length=1, byteorder='big', *, signed=False)
+builtins.isinstance	function	library/builtins.html#builtins.isinstance	builtins.isinstance(object, classinfo, /)
+builtins.issubclass	function	library/builtins.html#builtins.issubclass	builtins.issubclass(class_, classinfo, /)
+builtins.iter	function	library/builtins.html#builtins.iter	builtins.iter(object, /)
+builtins.len	function	library/builtins.html#builtins.len	builtins.len(s, /)
+builtins.list	class	library/builtins.html#builtins.list	class builtins.list(iterable=(), /)
+builtins.locals	function	library/builtins.html#builtins.locals	builtins.locals()
+builtins.map	function	library/builtins.html#builtins.map	builtins.map(function, *iterables)
+builtins.max	function	library/builtins.html#builtins.max	builtins.max(iterable, /, *, key=None)
+builtins.memoryview	class	library/builtins.html#builtins.memoryview	class builtins.memoryview(obj, /)
+builtins.min	function	library/builtins.html#builtins.min	builtins.min(iterable, /, *, key=None)
+builtins.object	class	library/builtins.html#builtins.object	class builtins.object
+builtins.oct	function	library/builtins.html#builtins.oct	builtins.oct(number, /)
+builtins.open	function	library/builtins.html#builtins.open	builtins.open(name, mode='r', **kwargs)
+builtins.ord	function	library/builtins.html#builtins.ord	builtins.ord(c, /)
+builtins.pow	function	library/builtins.html#builtins.pow	builtins.pow(base, exp, mod=None, /)
+builtins.print	function	library/builtins.html#builtins.print	builtins.print(*objects, sep=' ', end='\n', file=sys.stdout)
+builtins.property	class	library/builtins.html#builtins.property	class builtins.property(fget=None, fset=None, fdel=None, /, doc=None)
+builtins.range	function	library/builtins.html#builtins.range	builtins.range(stop, /)
+builtins.repr	function	library/builtins.html#builtins.repr	builtins.repr(object, /)
+builtins.reversed	function	library/builtins.html#builtins.reversed	builtins.reversed(sequence, /)
+builtins.round	function	library/builtins.html#builtins.round	builtins.round(number, [ndigits, ]/)
+builtins.set	class	library/builtins.html#builtins.set	class builtins.set(iterable=(), /)
+builtins.setattr	function	library/builtins.html#builtins.setattr	builtins.setattr(object, name, value, /)
+builtins.slice	class	library/builtins.html#builtins.slice	class builtins.slice
+builtins.sorted	function	library/builtins.html#builtins.sorted	builtins.sorted(iterable, /, *, key=None, reverse=False)
+builtins.staticmethod	function	library/builtins.html#builtins.staticmethod	builtins.staticmethod(function, /)
+builtins.str	class	library/builtins.html#builtins.str	class builtins.str(object='', encoding=None, errors=None, /)
+builtins.str.center	method	library/builtins.html#builtins.str.center	center(width)
+builtins.str.encode	method	library/builtins.html#builtins.str.encode	encode(encoding='utf-8')
+builtins.sum	function	library/builtins.html#builtins.sum	builtins.sum(iterable, start=0, /)
+builtins.super	function	library/builtins.html#builtins.super	builtins.super()
+builtins.tuple	class	library/builtins.html#builtins.tuple	class builtins.tuple(iterable=(), /)
+builtins.type	function	library/builtins.html#builtins.type	builtins.type(object, /)
+builtins.zip	function	library/builtins.html#builtins.zip	builtins.zip(*iterables)
+busy	method	samd/quickref.html#busy	busy()
+c_module	function	reference/manifest.html#c_module	c_module(module_path)
+cmath	module	library/cmath.html#module-cmath
+cmath.cos	function	library/cmath.html#cmath.cos	cmath.cos(z)
+cmath.e	data	library/cmath.html#cmath.e	cmath.e
+cmath.exp	function	library/cmath.html#cmath.exp	cmath.exp(z)
+cmath.log	function	library/cmath.html#cmath.log	cmath.log(z)
+cmath.log10	function	library/cmath.html#cmath.log10	cmath.log10(z)
+cmath.phase	function	library/cmath.html#cmath.phase	cmath.phase(z)
+cmath.pi	data	library/cmath.html#cmath.pi	cmath.pi
+cmath.polar	function	library/cmath.html#cmath.polar	cmath.polar(z)
+cmath.rect	function	library/cmath.html#cmath.rect	cmath.rect(r, phi)
+cmath.sin	function	library/cmath.html#cmath.sin	cmath.sin(z)
+cmath.sqrt	function	library/cmath.html#cmath.sqrt	cmath.sqrt(z)
+collections	module	library/collections.html#module-collections
+collections.OrderedDict	class	library/collections.html#collections.OrderedDict	class collections.OrderedDict(...)
+collections.OrderedDict.popitem	method	library/collections.html#collections.OrderedDict.popitem	popitem()
+collections.deque	class	library/collections.html#collections.deque	class collections.deque(iterable, maxlen[, flags])
+collections.deque.append	method	library/collections.html#collections.deque.append	append(x)
+collections.deque.appendleft	method	library/collections.html#collections.deque.appendleft	appendleft(x)
+collections.deque.extend	method	library/collections.html#collections.deque.extend	extend(iterable)
+collections.deque.pop	method	library/collections.html#collections.deque.pop	pop()
+collections.deque.popleft	method	library/collections.html#collections.deque.popleft	popleft()
+collections.namedtuple	function	library/collections.html#collections.namedtuple	collections.namedtuple(name, fields)
+cryptolib	module	library/cryptolib.html#module-cryptolib
+cryptolib.aes	class	library/cryptolib.html#cryptolib.aes	class cryptolib.aes
+cryptolib.aes.__init__	method	library/cryptolib.html#cryptolib.aes.__init__	classmethod __init__(key, mode[, IV])
+cryptolib.aes.decrypt	method	library/cryptolib.html#cryptolib.aes.decrypt	decrypt(in_buf[, out_buf])
+cryptolib.aes.encrypt	method	library/cryptolib.html#cryptolib.aes.encrypt	encrypt(in_buf[, out_buf])
+deflate	module	library/deflate.html#module-deflate
+deflate.DeflateIO	class	library/deflate.html#deflate.DeflateIO	class deflate.DeflateIO(stream, format=AUTO, wbits=0, close=False, /)
+deflate.deflate.AUTO	data	library/deflate.html#deflate.deflate.AUTO	deflate.AUTO
+deflate.deflate.GZIP	data	library/deflate.html#deflate.deflate.GZIP	deflate.GZIP
+deflate.deflate.RAW	data	library/deflate.html#deflate.deflate.RAW	deflate.RAW
+deflate.deflate.ZLIB	data	library/deflate.html#deflate.deflate.ZLIB	deflate.ZLIB
+deinit	method	samd/quickref.html#deinit	deinit()
+errno	module	library/errno.html#module-errno
+errno.errorcode	data	library/errno.html#errno.errorcode	errno.errorcode
+esp	module	library/esp.html#module-esp
+esp.deepsleep	function	library/esp.html#esp.deepsleep	esp.deepsleep(time_us=0, /)
+esp.flash_erase	function	library/esp.html#esp.flash_erase	esp.flash_erase(sector_no)
+esp.flash_id	function	library/esp.html#esp.flash_id	esp.flash_id()
+esp.flash_read	function	library/esp.html#esp.flash_read	esp.flash_read(byte_offset, length_or_buffer)
+esp.flash_size	function	library/esp.html#esp.flash_size	esp.flash_size()
+esp.flash_user_start	function	library/esp.html#esp.flash_user_start	esp.flash_user_start()
+esp.flash_write	function	library/esp.html#esp.flash_write	esp.flash_write(byte_offset, bytes)
+esp.osdebug	function	library/esp.html#esp.osdebug	esp.osdebug(uart_no)
+esp.set_native_code_location	function	library/esp.html#esp.set_native_code_location	esp.set_native_code_location(start, length)
+esp.sleep_type	function	library/esp.html#esp.sleep_type	esp.sleep_type([sleep_type])
+esp32	module	library/esp32.html#module-esp32
+esp32.HEAP_DATA	data	library/esp32.html#esp32.HEAP_DATA	esp32.HEAP_DATA
+esp32.HEAP_EXEC	data	library/esp32.html#esp32.HEAP_EXEC	esp32.HEAP_EXEC
+esp32.LDO	class	library/esp32.html#esp32.LDO	class esp32.LDO(channel, voltage_mv, adjustable=False)
+esp32.LDO.adjust_voltage	method	library/esp32.html#esp32.LDO.adjust_voltage	LDO.adjust_voltage(voltage_mv)
+esp32.LDO.release	method	library/esp32.html#esp32.LDO.release	LDO.release()
+esp32.NVS	class	library/esp32.html#esp32.NVS	class esp32.NVS(namespace)
+esp32.NVS.commit	method	library/esp32.html#esp32.NVS.commit	NVS.commit()
+esp32.NVS.erase_key	method	library/esp32.html#esp32.NVS.erase_key	NVS.erase_key(key)
+esp32.NVS.get_blob	method	library/esp32.html#esp32.NVS.get_blob	NVS.get_blob(key, buffer)
+esp32.NVS.get_i32	method	library/esp32.html#esp32.NVS.get_i32	NVS.get_i32(key)
+esp32.NVS.set_blob	method	library/esp32.html#esp32.NVS.set_blob	NVS.set_blob(key, value)
+esp32.NVS.set_i32	method	library/esp32.html#esp32.NVS.set_i32	NVS.set_i32(key, value)
+esp32.PCNT	class	library/esp32.html#esp32.PCNT	class esp32.PCNT(id, *, ...)
+esp32.PCNT.init	method	library/esp32.html#esp32.PCNT.init	PCNT.init(*, ...)
+esp32.PCNT.irq	method	library/esp32.html#esp32.PCNT.irq	PCNT.irq(handler=None, trigger=PCNT.IRQ_ZERO)
+esp32.PCNT.value	method	library/esp32.html#esp32.PCNT.value	PCNT.value([value])
+esp32.Partition	class	library/esp32.html#esp32.Partition	class esp32.Partition(id, block_size=4096, /)
+esp32.Partition.BOOT	data	library/esp32.html#esp32.Partition.BOOT	Partition.BOOT
+esp32.Partition.RUNNING	data	library/esp32.html#esp32.Partition.RUNNING	Partition.RUNNING
+esp32.Partition.TYPE_APP	data	library/esp32.html#esp32.Partition.TYPE_APP	Partition.TYPE_APP
+esp32.Partition.TYPE_DATA	data	library/esp32.html#esp32.Partition.TYPE_DATA	Partition.TYPE_DATA
+esp32.Partition.find	method	library/esp32.html#esp32.Partition.find	classmethod Partition.find(type=TYPE_APP, subtype=0xff, label=None, block_size=4096)
+esp32.Partition.get_next_update	method	library/esp32.html#esp32.Partition.get_next_update	Partition.get_next_update()
+esp32.Partition.info	method	library/esp32.html#esp32.Partition.info	Partition.info()
+esp32.Partition.ioctl	method	library/esp32.html#esp32.Partition.ioctl	Partition.ioctl(cmd, arg)
+esp32.Partition.mark_app_valid_cancel_rollback	method	library/esp32.html#esp32.Partition.mark_app_valid_cancel_rollback	classmethod Partition.mark_app_valid_cancel_rollback()
+esp32.Partition.readblocks	method	library/esp32.html#esp32.Partition.readblocks	Partition.readblocks(block_num, buf)
+esp32.Partition.set_boot	method	library/esp32.html#esp32.Partition.set_boot	Partition.set_boot()
+esp32.Partition.writeblocks	method	library/esp32.html#esp32.Partition.writeblocks	Partition.writeblocks(block_num, buf)
+esp32.RMT	class	library/esp32.html#esp32.RMT	class esp32.RMT(channel, *, pin=None, resolution_hz=10000000, clock_div=None, idle_level=False, num_symbols=48 | 64, tx_carrier=None)
+esp32.RMT.PULSE_MAX	data	library/esp32.html#esp32.RMT.PULSE_MAX	RMT.PULSE_MAX
+esp32.RMT.active	method	library/esp32.html#esp32.RMT.active	RMT.active([boolean])
+esp32.RMT.bitstream_channel	method	library/esp32.html#esp32.RMT.bitstream_channel	static RMT.bitstream_channel([value])
+esp32.RMT.bitstream_rmt	method	library/esp32.html#esp32.RMT.bitstream_rmt	static RMT.bitstream_rmt([value])
+esp32.RMT.clock_div	method	library/esp32.html#esp32.RMT.clock_div	RMT.clock_div()
+esp32.RMT.deinit	method	library/esp32.html#esp32.RMT.deinit	RMT.deinit()
+esp32.RMT.loop	method	library/esp32.html#esp32.RMT.loop	RMT.loop(enable_loop)
+esp32.RMT.loop_count	method	library/esp32.html#esp32.RMT.loop_count	RMT.loop_count(n)
+esp32.RMT.source_freq	method	library/esp32.html#esp32.RMT.source_freq	classmethod RMT.source_freq()
+esp32.RMT.wait_done	method	library/esp32.html#esp32.RMT.wait_done	RMT.wait_done(*, timeout=0)
+esp32.RMT.write_pulses	method	library/esp32.html#esp32.RMT.write_pulses	RMT.write_pulses(duration, data=True)
+esp32.RMTRX	class	library/esp32.html#esp32.RMTRX	class esp32.RMTRX(pin=None, num_symbols=64, min_ns, max_ns, resolution_hz, soft_min_len=0, soft_max_len=0x7fffffff, soft_min_ns=0, soft_max_ns=0x7fffffff)
+esp32.RMTRX.PULSE_MAX	data	library/esp32.html#esp32.RMTRX.PULSE_MAX	RMTRX.PULSE_MAX
+esp32.RMTRX.active	method	library/esp32.html#esp32.RMTRX.active	RMTRX.active([bool])
+esp32.RMTRX.deinit	method	library/esp32.html#esp32.RMTRX.deinit	RMTRX.deinit()
+esp32.RMTRX.get_data	method	library/esp32.html#esp32.RMTRX.get_data	RMTRX.get_data()
+esp32.ULP	class	library/esp32.html#esp32.ULP	class esp32.ULP
+esp32.ULP.load_binary	method	library/esp32.html#esp32.ULP.load_binary	ULP.load_binary(load_addr, program_binary)
+esp32.ULP.run	method	library/esp32.html#esp32.ULP.run	ULP.run(entry_point)
+esp32.ULP.set_wakeup_period	method	library/esp32.html#esp32.ULP.set_wakeup_period	ULP.set_wakeup_period(period_index, period_us)
+esp32.bt_controller_mem_release	function	library/esp32.html#esp32.bt_controller_mem_release	esp32.bt_controller_mem_release()
+esp32.esp32.WAKEUP_ALL_LOW	data	library/esp32.html#esp32.esp32.WAKEUP_ALL_LOW	esp32.WAKEUP_ALL_LOW
+esp32.esp32.WAKEUP_ANY_HIGH	data	library/esp32.html#esp32.esp32.WAKEUP_ANY_HIGH	esp32.WAKEUP_ANY_HIGH
+esp32.gpio_deep_sleep_hold	function	library/esp32.html#esp32.gpio_deep_sleep_hold	esp32.gpio_deep_sleep_hold(enable)
+esp32.idf_heap_info	function	library/esp32.html#esp32.idf_heap_info	esp32.idf_heap_info(capabilities)
+esp32.idf_task_info	function	library/esp32.html#esp32.idf_task_info	esp32.idf_task_info()
+esp32.raw_temperature	function	library/esp32.html#esp32.raw_temperature	esp32.raw_temperature()
+esp32.wake_on_ext0	function	library/esp32.html#esp32.wake_on_ext0	esp32.wake_on_ext0(pin, level)
+esp32.wake_on_ext1	function	library/esp32.html#esp32.wake_on_ext1	esp32.wake_on_ext1(pins, level)
+esp32.wake_on_gpio	function	library/esp32.html#esp32.wake_on_gpio	esp32.wake_on_gpio(pins, level)
+esp32.wake_on_touch	function	library/esp32.html#esp32.wake_on_touch	esp32.wake_on_touch(wake)
+esp32.wake_on_ulp	function	library/esp32.html#esp32.wake_on_ulp	esp32.wake_on_ulp(wake)
+espnow	module	library/espnow.html#module-espnow
+espnow.ESPNow	class	library/espnow.html#espnow.ESPNow	class espnow.ESPNow
+espnow.ESPNow.active	method	library/espnow.html#espnow.ESPNow.active	ESPNow.active([flag])
+espnow.ESPNow.add_peer	method	library/espnow.html#espnow.ESPNow.add_peer	ESPNow.add_peer(mac[, lmk][, channel][, ifidx][, encrypt])
+espnow.ESPNow.any	method	library/espnow.html#espnow.ESPNow.any	ESPNow.any()
+espnow.ESPNow.config	method	library/espnow.html#espnow.ESPNow.config	ESPNow.config(param=value, ...)
+espnow.ESPNow.del_peer	method	library/espnow.html#espnow.ESPNow.del_peer	ESPNow.del_peer(mac)
+espnow.ESPNow.get_peer	method	library/espnow.html#espnow.ESPNow.get_peer	ESPNow.get_peer(mac) (ESP32 only)
+espnow.ESPNow.get_peers	method	library/espnow.html#espnow.ESPNow.get_peers	ESPNow.get_peers() (ESP32 only)
+espnow.ESPNow.irecv	method	library/espnow.html#espnow.ESPNow.irecv	ESPNow.irecv([timeout_ms])
+espnow.ESPNow.irq	method	library/espnow.html#espnow.ESPNow.irq	ESPNow.irq(callback) (ESP32 only)
+espnow.ESPNow.mod_peer	method	library/espnow.html#espnow.ESPNow.mod_peer	ESPNow.mod_peer(mac, lmk, [channel], [ifidx], [encrypt]) (ESP32 only)
+espnow.ESPNow.peer_count	method	library/espnow.html#espnow.ESPNow.peer_count	ESPNow.peer_count() (ESP32 only)
+espnow.ESPNow.peers_table	data	library/espnow.html#espnow.ESPNow.peers_table	ESPNow.peers_table
+espnow.ESPNow.recv	method	library/espnow.html#espnow.ESPNow.recv	ESPNow.recv([timeout_ms])
+espnow.ESPNow.recvinto	method	library/espnow.html#espnow.ESPNow.recvinto	ESPNow.recvinto(data[, timeout_ms])
+espnow.ESPNow.send	method	library/espnow.html#espnow.ESPNow.send	ESPNow.send(mac, msg[, sync])
+espnow.ESPNow.set_pmk	method	library/espnow.html#espnow.ESPNow.set_pmk	ESPNow.set_pmk(pmk)
+espnow.ESPNow.stats	method	library/espnow.html#espnow.ESPNow.stats	ESPNow.stats() (ESP32 only)
+espnow.espnow.ADDR_LEN	data	library/espnow.html#espnow.espnow.ADDR_LEN	espnow.ADDR_LEN(=6)
+espnow.espnow.KEY_LEN	data	library/espnow.html#espnow.espnow.KEY_LEN	espnow.KEY_LEN(=16)
+espnow.espnow.MAX_DATA_LEN	data	library/espnow.html#espnow.espnow.MAX_DATA_LEN	espnow.MAX_DATA_LEN(=250 or 1470 for ESPNow V1 or V2)
+espnow.espnow.MAX_ENCRYPT_PEER_NUM	data	library/espnow.html#espnow.espnow.MAX_ENCRYPT_PEER_NUM	espnow.MAX_ENCRYPT_PEER_NUM(=6)
+espnow.espnow.MAX_TOTAL_PEER_NUM	data	library/espnow.html#espnow.espnow.MAX_TOTAL_PEER_NUM	espnow.MAX_TOTAL_PEER_NUM(=20)
+espnow.espnow.RATE_11M	data	library/espnow.html#espnow.espnow.RATE_11M	espnow.RATE_11M
+espnow.espnow.RATE_12M	data	library/espnow.html#espnow.espnow.RATE_12M	espnow.RATE_12M
+espnow.espnow.RATE_1M	data	library/espnow.html#espnow.espnow.RATE_1M	espnow.RATE_1M
+espnow.espnow.RATE_24M	data	library/espnow.html#espnow.espnow.RATE_24M	espnow.RATE_24M
+espnow.espnow.RATE_2M	data	library/espnow.html#espnow.espnow.RATE_2M	espnow.RATE_2M
+espnow.espnow.RATE_54M	data	library/espnow.html#espnow.espnow.RATE_54M	espnow.RATE_54M
+espnow.espnow.RATE_5M	data	library/espnow.html#espnow.espnow.RATE_5M	espnow.RATE_5M
+espnow.espnow.RATE_6M	data	library/espnow.html#espnow.espnow.RATE_6M	espnow.RATE_6M
+espnow.espnow.RATE_LORA_250K	data	library/espnow.html#espnow.espnow.RATE_LORA_250K	espnow.RATE_LORA_250K
+espnow.espnow.RATE_LORA_500K	data	library/espnow.html#espnow.espnow.RATE_LORA_500K	espnow.RATE_LORA_500K
+framebuf	module	library/framebuf.html#module-framebuf
+framebuf.FrameBuffer	class	library/framebuf.html#framebuf.FrameBuffer	class framebuf.FrameBuffer(buffer, width, height, format, stride=width, /)
+framebuf.FrameBuffer.blit	method	library/framebuf.html#framebuf.FrameBuffer.blit	FrameBuffer.blit(fbuf, x, y, key=-1, palette=None)
+framebuf.FrameBuffer.ellipse	method	library/framebuf.html#framebuf.FrameBuffer.ellipse	FrameBuffer.ellipse(x, y, xr, yr, c[, f, m])
+framebuf.FrameBuffer.fill	method	library/framebuf.html#framebuf.FrameBuffer.fill	FrameBuffer.fill(c)
+framebuf.FrameBuffer.hline	method	library/framebuf.html#framebuf.FrameBuffer.hline	FrameBuffer.hline(x, y, w, c)
+framebuf.FrameBuffer.line	method	library/framebuf.html#framebuf.FrameBuffer.line	FrameBuffer.line(x1, y1, x2, y2, c)
+framebuf.FrameBuffer.pixel	method	library/framebuf.html#framebuf.FrameBuffer.pixel	FrameBuffer.pixel(x, y[, c])
+framebuf.FrameBuffer.poly	method	library/framebuf.html#framebuf.FrameBuffer.poly	FrameBuffer.poly(x, y, coords, c[, f])
+framebuf.FrameBuffer.rect	method	library/framebuf.html#framebuf.FrameBuffer.rect	FrameBuffer.rect(x, y, w, h, c[, f])
+framebuf.FrameBuffer.scroll	method	library/framebuf.html#framebuf.FrameBuffer.scroll	FrameBuffer.scroll(xstep, ystep)
+framebuf.FrameBuffer.text	method	library/framebuf.html#framebuf.FrameBuffer.text	FrameBuffer.text(s, x, y[, c])
+framebuf.FrameBuffer.vline	method	library/framebuf.html#framebuf.FrameBuffer.vline	FrameBuffer.vline(x, y, h, c)
+framebuf.framebuf.GS2_HMSB	data	library/framebuf.html#framebuf.framebuf.GS2_HMSB	framebuf.GS2_HMSB
+framebuf.framebuf.GS4_HMSB	data	library/framebuf.html#framebuf.framebuf.GS4_HMSB	framebuf.GS4_HMSB
+framebuf.framebuf.GS8	data	library/framebuf.html#framebuf.framebuf.GS8	framebuf.GS8
+framebuf.framebuf.MONO_HLSB	data	library/framebuf.html#framebuf.framebuf.MONO_HLSB	framebuf.MONO_HLSB
+framebuf.framebuf.MONO_HMSB	data	library/framebuf.html#framebuf.framebuf.MONO_HMSB	framebuf.MONO_HMSB
+framebuf.framebuf.MONO_VLSB	data	library/framebuf.html#framebuf.framebuf.MONO_VLSB	framebuf.MONO_VLSB
+framebuf.framebuf.RGB565	data	library/framebuf.html#framebuf.framebuf.RGB565	framebuf.RGB565
+freeze	function	reference/manifest.html#freeze	freeze(path, script=None, opt=0)
+freeze_as_mpy	function	reference/manifest.html#freeze_as_mpy	freeze_as_mpy(path, script=None, opt=0)
+freeze_as_str	function	reference/manifest.html#freeze_as_str	freeze_as_str(path)
+freeze_mpy	function	reference/manifest.html#freeze_mpy	freeze_mpy(path, script=None, opt=0)
+gc	module	library/gc.html#module-gc
+gc.collect	function	library/gc.html#gc.collect	gc.collect()
+gc.disable	function	library/gc.html#gc.disable	gc.disable()
+gc.enable	function	library/gc.html#gc.enable	gc.enable()
+gc.isenabled	function	library/gc.html#gc.isenabled	gc.isenabled()
+gc.mem_alloc	function	library/gc.html#gc.mem_alloc	gc.mem_alloc()
+gc.mem_free	function	library/gc.html#gc.mem_free	gc.mem_free()
+gc.threshold	function	library/gc.html#gc.threshold	gc.threshold([amount])
+gzip	module	library/gzip.html#module-gzip
+gzip.GzipFile	class	library/gzip.html#gzip.GzipFile	class gzip.GzipFile(fileobj)
+gzip.compress	function	library/gzip.html#gzip.compress	gzip.compress(data, /)
+gzip.decompress	function	library/gzip.html#gzip.decompress	gzip.decompress(data, /)
+gzip.open	function	library/gzip.html#gzip.open	gzip.open(filename, /, mode='rb')
+hashlib	module	library/hashlib.html#module-hashlib
+hashlib.hash.digest	method	library/hashlib.html#hashlib.hash.digest	hash.digest()
+hashlib.hash.hexdigest	method	library/hashlib.html#hashlib.hash.hexdigest	hash.hexdigest()
+hashlib.hash.update	method	library/hashlib.html#hashlib.hash.update	hash.update(data)
+hashlib.hashlib.md5	class	library/hashlib.html#hashlib.hashlib.md5	class hashlib.md5([data])
+hashlib.hashlib.sha1	class	library/hashlib.html#hashlib.hashlib.sha1	class hashlib.sha1([data])
+hashlib.hashlib.sha256	class	library/hashlib.html#hashlib.hashlib.sha256	class hashlib.sha256([data])
+heapq	module	library/heapq.html#module-heapq
+heapq.heapify	function	library/heapq.html#heapq.heapify	heapq.heapify(x)
+heapq.heappop	function	library/heapq.html#heapq.heappop	heapq.heappop(heap)
+heapq.heappush	function	library/heapq.html#heapq.heappush	heapq.heappush(heap, item)
+include	function	reference/manifest.html#include	include(manifest_path)
+io	module	library/io.html#module-io
+io.BytesIO	class	library/io.html#io.BytesIO	class io.BytesIO([string])
+io.BytesIO.getvalue	method	library/io.html#io.BytesIO.getvalue	getvalue()
+io.IOBase	class	library/io.html#io.IOBase	class io.IOBase
+io.IOBase.ioctl	method	library/io.html#io.IOBase.ioctl	ioctl(op, arg)
+io.IOBase.readinto	method	library/io.html#io.IOBase.readinto	readinto(buf)
+io.IOBase.write	method	library/io.html#io.IOBase.write	write(buf)
+io.StringIO	class	library/io.html#io.StringIO	class io.StringIO([string])
+io.open	function	library/io.html#io.open	io.open(name, mode='r', **kwargs)
+json	module	library/json.html#module-json
+json.dump	function	library/json.html#json.dump	json.dump(obj, stream, /, *, separators=None)
+json.dumps	function	library/json.html#json.dumps	json.dumps(obj, /, *, separators=None)
+json.load	function	library/json.html#json.load	json.load(stream)
+json.loads	function	library/json.html#json.loads	json.loads(str)
+lcd160cr	module	library/lcd160cr.html#module-lcd160cr
+lcd160cr.LCD160CR	class	library/lcd160cr.html#lcd160cr.LCD160CR	class lcd160cr.LCD160CR(connect=None, *, pwr=None, i2c=None, spi=None, i2c_addr=98)
+lcd160cr.LCD160CR.dot	method	library/lcd160cr.html#lcd160cr.LCD160CR.dot	LCD160CR.dot(x, y)
+lcd160cr.LCD160CR.dot_no_clip	method	library/lcd160cr.html#lcd160cr.LCD160CR.dot_no_clip	LCD160CR.dot_no_clip(x, y)
+lcd160cr.LCD160CR.erase	method	library/lcd160cr.html#lcd160cr.LCD160CR.erase	LCD160CR.erase()
+lcd160cr.LCD160CR.fast_spi	method	library/lcd160cr.html#lcd160cr.LCD160CR.fast_spi	LCD160CR.fast_spi(flush=True)
+lcd160cr.LCD160CR.feed_wdt	method	library/lcd160cr.html#lcd160cr.LCD160CR.feed_wdt	LCD160CR.feed_wdt()
+lcd160cr.LCD160CR.get_line	method	library/lcd160cr.html#lcd160cr.LCD160CR.get_line	LCD160CR.get_line(x, y, buf)
+lcd160cr.LCD160CR.get_pixel	method	library/lcd160cr.html#lcd160cr.LCD160CR.get_pixel	LCD160CR.get_pixel(x, y)
+lcd160cr.LCD160CR.get_touch	method	library/lcd160cr.html#lcd160cr.LCD160CR.get_touch	LCD160CR.get_touch()
+lcd160cr.LCD160CR.h	data	library/lcd160cr.html#lcd160cr.LCD160CR.h	LCD160CR.h
+lcd160cr.LCD160CR.is_touched	method	library/lcd160cr.html#lcd160cr.LCD160CR.is_touched	LCD160CR.is_touched()
+lcd160cr.LCD160CR.jpeg	method	library/lcd160cr.html#lcd160cr.LCD160CR.jpeg	LCD160CR.jpeg(buf)
+lcd160cr.LCD160CR.jpeg_data	method	library/lcd160cr.html#lcd160cr.LCD160CR.jpeg_data	LCD160CR.jpeg_data(buf)
+lcd160cr.LCD160CR.jpeg_start	method	library/lcd160cr.html#lcd160cr.LCD160CR.jpeg_start	LCD160CR.jpeg_start(total_len)
+lcd160cr.LCD160CR.line	method	library/lcd160cr.html#lcd160cr.LCD160CR.line	LCD160CR.line(x1, y1, x2, y2)
+lcd160cr.LCD160CR.line_no_clip	method	library/lcd160cr.html#lcd160cr.LCD160CR.line_no_clip	LCD160CR.line_no_clip(x1, y1, x2, y2)
+lcd160cr.LCD160CR.poly_dot	method	library/lcd160cr.html#lcd160cr.LCD160CR.poly_dot	LCD160CR.poly_dot(data)
+lcd160cr.LCD160CR.poly_line	method	library/lcd160cr.html#lcd160cr.LCD160CR.poly_line	LCD160CR.poly_line(data)
+lcd160cr.LCD160CR.rect	method	library/lcd160cr.html#lcd160cr.LCD160CR.rect	LCD160CR.rect(x, y, w, h)
+lcd160cr.LCD160CR.rect_interior	method	library/lcd160cr.html#lcd160cr.LCD160CR.rect_interior	LCD160CR.rect_interior(x, y, w, h)
+lcd160cr.LCD160CR.rect_interior_no_clip	method	library/lcd160cr.html#lcd160cr.LCD160CR.rect_interior_no_clip	LCD160CR.rect_interior_no_clip(x, y, w, h)
+lcd160cr.LCD160CR.rect_no_clip	method	library/lcd160cr.html#lcd160cr.LCD160CR.rect_no_clip	LCD160CR.rect_no_clip(x, y, w, h)
+lcd160cr.LCD160CR.rect_outline	method	library/lcd160cr.html#lcd160cr.LCD160CR.rect_outline	LCD160CR.rect_outline(x, y, w, h)
+lcd160cr.LCD160CR.rect_outline_no_clip	method	library/lcd160cr.html#lcd160cr.LCD160CR.rect_outline_no_clip	LCD160CR.rect_outline_no_clip(x, y, w, h)
+lcd160cr.LCD160CR.reset	method	library/lcd160cr.html#lcd160cr.LCD160CR.reset	LCD160CR.reset()
+lcd160cr.LCD160CR.rgb	method	library/lcd160cr.html#lcd160cr.LCD160CR.rgb	static LCD160CR.rgb(r, g, b)
+lcd160cr.LCD160CR.save_to_flash	method	library/lcd160cr.html#lcd160cr.LCD160CR.save_to_flash	LCD160CR.save_to_flash()
+lcd160cr.LCD160CR.screen_dump	method	library/lcd160cr.html#lcd160cr.LCD160CR.screen_dump	LCD160CR.screen_dump(buf, x=0, y=0, w=None, h=None)
+lcd160cr.LCD160CR.screen_load	method	library/lcd160cr.html#lcd160cr.LCD160CR.screen_load	LCD160CR.screen_load(buf)
+lcd160cr.LCD160CR.set_brightness	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_brightness	LCD160CR.set_brightness(value)
+lcd160cr.LCD160CR.set_font	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_font	LCD160CR.set_font(font, scale=0, bold=0, trans=0, scroll=0)
+lcd160cr.LCD160CR.set_i2c_addr	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_i2c_addr	LCD160CR.set_i2c_addr(addr)
+lcd160cr.LCD160CR.set_orient	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_orient	LCD160CR.set_orient(orient)
+lcd160cr.LCD160CR.set_pen	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_pen	LCD160CR.set_pen(line, fill)
+lcd160cr.LCD160CR.set_pixel	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_pixel	LCD160CR.set_pixel(x, y, c)
+lcd160cr.LCD160CR.set_pos	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_pos	LCD160CR.set_pos(x, y)
+lcd160cr.LCD160CR.set_power	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_power	LCD160CR.set_power(on)
+lcd160cr.LCD160CR.set_scroll	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_scroll	LCD160CR.set_scroll(on)
+lcd160cr.LCD160CR.set_scroll_buf	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_scroll_buf	LCD160CR.set_scroll_buf(s)
+lcd160cr.LCD160CR.set_scroll_win	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_scroll_win	LCD160CR.set_scroll_win(win, x=-1, y=0, w=0, h=0, vec=0, pat=0, fill=0x07e0, color=0)
+lcd160cr.LCD160CR.set_scroll_win_param	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_scroll_win_param	LCD160CR.set_scroll_win_param(win, param, value)
+lcd160cr.LCD160CR.set_spi_win	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_spi_win	LCD160CR.set_spi_win(x, y, w, h)
+lcd160cr.LCD160CR.set_startup_deco	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_startup_deco	LCD160CR.set_startup_deco(value)
+lcd160cr.LCD160CR.set_text_color	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_text_color	LCD160CR.set_text_color(fg, bg)
+lcd160cr.LCD160CR.set_uart_baudrate	method	library/lcd160cr.html#lcd160cr.LCD160CR.set_uart_baudrate	LCD160CR.set_uart_baudrate(baudrate)
+lcd160cr.LCD160CR.show_framebuf	method	library/lcd160cr.html#lcd160cr.LCD160CR.show_framebuf	LCD160CR.show_framebuf(buf)
+lcd160cr.LCD160CR.touch_config	method	library/lcd160cr.html#lcd160cr.LCD160CR.touch_config	LCD160CR.touch_config(calib=False, save=False, irq=None)
+lcd160cr.LCD160CR.w	data	library/lcd160cr.html#lcd160cr.LCD160CR.w	LCD160CR.w
+lcd160cr.LCD160CR.write	method	library/lcd160cr.html#lcd160cr.LCD160CR.write	LCD160CR.write(s)
+lcd160cr.lcd160cr.LANDSCAPE	data	library/lcd160cr.html#lcd160cr.lcd160cr.LANDSCAPE	lcd160cr.LANDSCAPE
+lcd160cr.lcd160cr.LANDSCAPE_UPSIDEDOWN	data	library/lcd160cr.html#lcd160cr.lcd160cr.LANDSCAPE_UPSIDEDOWN	lcd160cr.LANDSCAPE_UPSIDEDOWN
+lcd160cr.lcd160cr.PORTRAIT	data	library/lcd160cr.html#lcd160cr.lcd160cr.PORTRAIT	lcd160cr.PORTRAIT
+lcd160cr.lcd160cr.PORTRAIT_UPSIDEDOWN	data	library/lcd160cr.html#lcd160cr.lcd160cr.PORTRAIT_UPSIDEDOWN	lcd160cr.PORTRAIT_UPSIDEDOWN
+lcd160cr.lcd160cr.STARTUP_DECO_INFO	data	library/lcd160cr.html#lcd160cr.lcd160cr.STARTUP_DECO_INFO	lcd160cr.STARTUP_DECO_INFO
+lcd160cr.lcd160cr.STARTUP_DECO_MLOGO	data	library/lcd160cr.html#lcd160cr.lcd160cr.STARTUP_DECO_MLOGO	lcd160cr.STARTUP_DECO_MLOGO
+lcd160cr.lcd160cr.STARTUP_DECO_NONE	data	library/lcd160cr.html#lcd160cr.lcd160cr.STARTUP_DECO_NONE	lcd160cr.STARTUP_DECO_NONE
+machine	module	library/machine.html#module-machine
+machine.ADC	class	library/machine.ADC.html#machine.ADC	class machine.ADC(id, *, sample_ns, atten)
+machine.ADC.block	method	library/machine.ADC.html#machine.ADC.block	ADC.block()
+machine.ADC.init	method	library/machine.ADC.html#machine.ADC.init	ADC.init(*, sample_ns, atten)
+machine.ADC.read_u16	method	library/machine.ADC.html#machine.ADC.read_u16	ADC.read_u16()
+machine.ADC.read_uv	method	library/machine.ADC.html#machine.ADC.read_uv	ADC.read_uv()
+machine.ADCBlock	class	library/machine.ADCBlock.html#machine.ADCBlock	class machine.ADCBlock(id, *, bits)
+machine.ADCBlock.connect	method	library/machine.ADCBlock.html#machine.ADCBlock.connect	ADCBlock.connect(channel, *, ...)
+machine.ADCBlock.init	method	library/machine.ADCBlock.html#machine.ADCBlock.init	ADCBlock.init(*, bits)
+machine.ADCWiPy	class	library/machine.ADCWiPy.html#machine.ADCWiPy	class machine.ADCWiPy(id=0, *, bits=12)
+machine.ADCWiPy.channel	method	library/machine.ADCWiPy.html#machine.ADCWiPy.channel	ADCWiPy.channel(id, *, pin)
+machine.ADCWiPy.deinit	method	library/machine.ADCWiPy.html#machine.ADCWiPy.deinit	ADCWiPy.deinit()
+machine.ADCWiPy.init	method	library/machine.ADCWiPy.html#machine.ADCWiPy.init	ADCWiPy.init()
+machine.CAN	class	library/machine.CAN.html#machine.CAN	class machine.CAN(id, *args, **kwargs)
+machine.CAN.FILTERS_MAX	data	library/machine.CAN.html#machine.CAN.FILTERS_MAX	CAN.FILTERS_MAX
+machine.CAN.FLAG_EXT_ID	data	library/machine.CAN.html#machine.CAN.FLAG_EXT_ID	CAN.FLAG_EXT_ID
+machine.CAN.FLAG_RTR	data	library/machine.CAN.html#machine.CAN.FLAG_RTR	CAN.FLAG_RTR
+machine.CAN.FLAG_UNORDERED	data	library/machine.CAN.html#machine.CAN.FLAG_UNORDERED	CAN.FLAG_UNORDERED
+machine.CAN.IRQ_RX	data	library/machine.CAN.html#machine.CAN.IRQ_RX	CAN.IRQ_RX
+machine.CAN.IRQ_STATE	data	library/machine.CAN.html#machine.CAN.IRQ_STATE	CAN.IRQ_STATE
+machine.CAN.IRQ_TX	data	library/machine.CAN.html#machine.CAN.IRQ_TX	CAN.IRQ_TX
+machine.CAN.IRQ_TX_FAILED	data	library/machine.CAN.html#machine.CAN.IRQ_TX_FAILED	CAN.IRQ_TX_FAILED
+machine.CAN.IRQ_TX_IDX_MASK	data	library/machine.CAN.html#machine.CAN.IRQ_TX_IDX_MASK	CAN.IRQ_TX_IDX_MASK
+machine.CAN.IRQ_TX_IDX_SHIFT	data	library/machine.CAN.html#machine.CAN.IRQ_TX_IDX_SHIFT	CAN.IRQ_TX_IDX_SHIFT
+machine.CAN.MODE_LOOPBACK	data	library/machine.CAN.html#machine.CAN.MODE_LOOPBACK	CAN.MODE_LOOPBACK
+machine.CAN.MODE_NORMAL	data	library/machine.CAN.html#machine.CAN.MODE_NORMAL	CAN.MODE_NORMAL
+machine.CAN.MODE_SILENT	data	library/machine.CAN.html#machine.CAN.MODE_SILENT	CAN.MODE_SILENT
+machine.CAN.MODE_SILENT_LOOPBACK	data	library/machine.CAN.html#machine.CAN.MODE_SILENT_LOOPBACK	CAN.MODE_SILENT_LOOPBACK
+machine.CAN.MODE_SLEEP	data	library/machine.CAN.html#machine.CAN.MODE_SLEEP	CAN.MODE_SLEEP
+machine.CAN.RECV_ERR_FULL	data	library/machine.CAN.html#machine.CAN.RECV_ERR_FULL	CAN.RECV_ERR_FULL
+machine.CAN.RECV_ERR_OVERRUN	data	library/machine.CAN.html#machine.CAN.RECV_ERR_OVERRUN	CAN.RECV_ERR_OVERRUN
+machine.CAN.STATE_ACTIVE	data	library/machine.CAN.html#machine.CAN.STATE_ACTIVE	CAN.STATE_ACTIVE
+machine.CAN.STATE_BUS_OFF	data	library/machine.CAN.html#machine.CAN.STATE_BUS_OFF	CAN.STATE_BUS_OFF
+machine.CAN.STATE_PASSIVE	data	library/machine.CAN.html#machine.CAN.STATE_PASSIVE	CAN.STATE_PASSIVE
+machine.CAN.STATE_STOPPED	data	library/machine.CAN.html#machine.CAN.STATE_STOPPED	CAN.STATE_STOPPED
+machine.CAN.STATE_WARNING	data	library/machine.CAN.html#machine.CAN.STATE_WARNING	CAN.STATE_WARNING
+machine.CAN.TX_QUEUE_LEN	data	library/machine.CAN.html#machine.CAN.TX_QUEUE_LEN	CAN.TX_QUEUE_LEN
+machine.CAN.cancel_send	method	library/machine.CAN.html#machine.CAN.cancel_send	CAN.cancel_send(index)
+machine.CAN.deinit	method	library/machine.CAN.html#machine.CAN.deinit	CAN.deinit()
+machine.CAN.get_counters	method	library/machine.CAN.html#machine.CAN.get_counters	CAN.get_counters(list=None, /)
+machine.CAN.get_timings	method	library/machine.CAN.html#machine.CAN.get_timings	CAN.get_timings(list=None, /)
+machine.CAN.init	method	library/machine.CAN.html#machine.CAN.init	CAN.init(bitrate, mode=CAN.MODE_NORMAL, sample_point=75, sjw=1, tseg1=None, tseg2=None)
+machine.CAN.irq	method	library/machine.CAN.html#machine.CAN.irq	CAN.irq(handler=None, trigger=0, hard=False)
+machine.CAN.recv	method	library/machine.CAN.html#machine.CAN.recv	CAN.recv(arg=None)
+machine.CAN.restart	method	library/machine.CAN.html#machine.CAN.restart	CAN.restart()
+machine.CAN.send	method	library/machine.CAN.html#machine.CAN.send	CAN.send(id, data, flags=0)
+machine.CAN.set_filters	method	library/machine.CAN.html#machine.CAN.set_filters	CAN.set_filters(filters)
+machine.CAN.state	method	library/machine.CAN.html#machine.CAN.state	CAN.state()
+machine.Counter	class	library/machine.Counter.html#machine.Counter	class machine.Counter(id, ...)
+machine.Counter.DOWN	data	library/machine.Counter.html#machine.Counter.DOWN	Counter.DOWN
+machine.Counter.FALLING	data	library/machine.Counter.html#machine.Counter.FALLING	Counter.FALLING
+machine.Counter.IRQ_INDEX	data	library/machine.Counter.html#machine.Counter.IRQ_INDEX	Counter.IRQ_INDEX
+machine.Counter.IRQ_MATCH	data	library/machine.Counter.html#machine.Counter.IRQ_MATCH	Counter.IRQ_MATCH
+machine.Counter.IRQ_RESET	data	library/machine.Counter.html#machine.Counter.IRQ_RESET	Counter.IRQ_RESET
+machine.Counter.IRQ_ROLL_OVER	data	library/machine.Counter.html#machine.Counter.IRQ_ROLL_OVER	Counter.IRQ_ROLL_OVER
+machine.Counter.IRQ_ROLL_UNDER	data	library/machine.Counter.html#machine.Counter.IRQ_ROLL_UNDER	Counter.IRQ_ROLL_UNDER
+machine.Counter.RISING	data	library/machine.Counter.html#machine.Counter.RISING	Counter.RISING
+machine.Counter.UP	data	library/machine.Counter.html#machine.Counter.UP	Counter.UP
+machine.Counter.cycles	method	library/machine.Counter.html#machine.Counter.cycles	Counter.cycles([value])
+machine.Counter.deinit	method	library/machine.Counter.html#machine.Counter.deinit	Counter.deinit()
+machine.Counter.init	method	library/machine.Counter.html#machine.Counter.init	Counter.init(src, *, ...)
+machine.Counter.irq	method	library/machine.Counter.html#machine.Counter.irq	Counter.irq(handler=None, trigger=0, hard=False)
+machine.Counter.value	method	library/machine.Counter.html#machine.Counter.value	Counter.value([value])
+machine.DAC	class	library/machine.DAC.html#machine.DAC	class machine.DAC(id)
+machine.DAC.write	method	library/machine.DAC.html#machine.DAC.write	DAC.write(value)
+machine.Encoder	class	library/machine.Encoder.html#machine.Encoder	class machine.Encoder(id, ...)
+machine.Encoder.IRQ_INDEX	data	library/machine.Encoder.html#machine.Encoder.IRQ_INDEX	Encoder.IRQ_INDEX
+machine.Encoder.IRQ_MATCH	data	library/machine.Encoder.html#machine.Encoder.IRQ_MATCH	Encoder.IRQ_MATCH
+machine.Encoder.IRQ_RESET	data	library/machine.Encoder.html#machine.Encoder.IRQ_RESET	Encoder.IRQ_RESET
+machine.Encoder.IRQ_ROLL_OVER	data	library/machine.Encoder.html#machine.Encoder.IRQ_ROLL_OVER	Encoder.IRQ_ROLL_OVER
+machine.Encoder.IRQ_ROLL_UNDER	data	library/machine.Encoder.html#machine.Encoder.IRQ_ROLL_UNDER	Encoder.IRQ_ROLL_UNDER
+machine.Encoder.cycles	method	library/machine.Encoder.html#machine.Encoder.cycles	Encoder.cycles([value])
+machine.Encoder.deinit	method	library/machine.Encoder.html#machine.Encoder.deinit	Encoder.deinit()
+machine.Encoder.init	method	library/machine.Encoder.html#machine.Encoder.init	Encoder.init(phase_a, phase_b, *, ...)
+machine.Encoder.irq	method	library/machine.Encoder.html#machine.Encoder.irq	Encoder.irq(handler=None, trigger=0, hard=False)
+machine.Encoder.value	method	library/machine.Encoder.html#machine.Encoder.value	Encoder.value([value])
+machine.I2C	class	library/machine.I2C.html#machine.I2C	class machine.I2C(id, *, scl, sda, freq=400000, timeout=50000)
+machine.I2C.deinit	method	library/machine.I2C.html#machine.I2C.deinit	I2C.deinit()
+machine.I2C.init	method	library/machine.I2C.html#machine.I2C.init	I2C.init(scl, sda, *, freq=400000)
+machine.I2C.readfrom	method	library/machine.I2C.html#machine.I2C.readfrom	I2C.readfrom(addr, nbytes, stop=True, /)
+machine.I2C.readfrom_into	method	library/machine.I2C.html#machine.I2C.readfrom_into	I2C.readfrom_into(addr, buf, stop=True, /)
+machine.I2C.readfrom_mem	method	library/machine.I2C.html#machine.I2C.readfrom_mem	I2C.readfrom_mem(addr, memaddr, nbytes, *, addrsize=8)
+machine.I2C.readfrom_mem_into	method	library/machine.I2C.html#machine.I2C.readfrom_mem_into	I2C.readfrom_mem_into(addr, memaddr, buf, *, addrsize=8)
+machine.I2C.readinto	method	library/machine.I2C.html#machine.I2C.readinto	I2C.readinto(buf, nack=True, /)
+machine.I2C.scan	method	library/machine.I2C.html#machine.I2C.scan	I2C.scan()
+machine.I2C.start	method	library/machine.I2C.html#machine.I2C.start	I2C.start()
+machine.I2C.stop	method	library/machine.I2C.html#machine.I2C.stop	I2C.stop()
+machine.I2C.write	method	library/machine.I2C.html#machine.I2C.write	I2C.write(buf)
+machine.I2C.writeto	method	library/machine.I2C.html#machine.I2C.writeto	I2C.writeto(addr, buf, stop=True, /)
+machine.I2C.writeto_mem	method	library/machine.I2C.html#machine.I2C.writeto_mem	I2C.writeto_mem(addr, memaddr, buf, *, addrsize=8)
+machine.I2C.writevto	method	library/machine.I2C.html#machine.I2C.writevto	I2C.writevto(addr, vector, stop=True, /)
+machine.I2CTarget	class	library/machine.I2CTarget.html#machine.I2CTarget	class machine.I2CTarget(id, addr, *, addrsize=7, mem=None, mem_addrsize=8, scl=None, sda=None)
+machine.I2CTarget.IRQ_ADDR_MATCH_READ	data	library/machine.I2CTarget.html#machine.I2CTarget.IRQ_ADDR_MATCH_READ	I2CTarget.IRQ_ADDR_MATCH_READ
+machine.I2CTarget.IRQ_ADDR_MATCH_WRITE	data	library/machine.I2CTarget.html#machine.I2CTarget.IRQ_ADDR_MATCH_WRITE	I2CTarget.IRQ_ADDR_MATCH_WRITE
+machine.I2CTarget.IRQ_END_READ	data	library/machine.I2CTarget.html#machine.I2CTarget.IRQ_END_READ	I2CTarget.IRQ_END_READ
+machine.I2CTarget.IRQ_END_WRITE	data	library/machine.I2CTarget.html#machine.I2CTarget.IRQ_END_WRITE	I2CTarget.IRQ_END_WRITE
+machine.I2CTarget.IRQ_READ_REQ	data	library/machine.I2CTarget.html#machine.I2CTarget.IRQ_READ_REQ	I2CTarget.IRQ_READ_REQ
+machine.I2CTarget.IRQ_WRITE_REQ	data	library/machine.I2CTarget.html#machine.I2CTarget.IRQ_WRITE_REQ	I2CTarget.IRQ_WRITE_REQ
+machine.I2CTarget.deinit	method	library/machine.I2CTarget.html#machine.I2CTarget.deinit	I2CTarget.deinit()
+machine.I2CTarget.irq	method	library/machine.I2CTarget.html#machine.I2CTarget.irq	I2CTarget.irq(handler=None, trigger=IRQ_END_READ | IRQ_END_WRITE, hard=False)
+machine.I2CTarget.memaddr	attribute	library/machine.I2CTarget.html#machine.I2CTarget.memaddr	I2CTarget.memaddr
+machine.I2CTarget.readinto	method	library/machine.I2CTarget.html#machine.I2CTarget.readinto	I2CTarget.readinto(buf)
+machine.I2CTarget.write	method	library/machine.I2CTarget.html#machine.I2CTarget.write	I2CTarget.write(buf)
+machine.I2S	class	library/machine.I2S.html#machine.I2S	class machine.I2S(id, *, sck, ws, sd, mck=None, mode, bits, format, rate, ibuf)
+machine.I2S.MONO	data	library/machine.I2S.html#machine.I2S.MONO	I2S.MONO
+machine.I2S.RX	data	library/machine.I2S.html#machine.I2S.RX	I2S.RX
+machine.I2S.STEREO	data	library/machine.I2S.html#machine.I2S.STEREO	I2S.STEREO
+machine.I2S.TX	data	library/machine.I2S.html#machine.I2S.TX	I2S.TX
+machine.I2S.deinit	method	library/machine.I2S.html#machine.I2S.deinit	I2S.deinit()
+machine.I2S.init	method	library/machine.I2S.html#machine.I2S.init	I2S.init(sck, ...)
+machine.I2S.irq	method	library/machine.I2S.html#machine.I2S.irq	I2S.irq(handler)
+machine.I2S.readinto	method	library/machine.I2S.html#machine.I2S.readinto	I2S.readinto(buf)
+machine.I2S.shift	method	library/machine.I2S.html#machine.I2S.shift	static I2S.shift(*, buf, bits, shift)
+machine.I2S.write	method	library/machine.I2S.html#machine.I2S.write	I2S.write(buf)
+machine.PWM	class	library/machine.PWM.html#machine.PWM	class machine.PWM(dest, *, freq, duty_u16, duty_ns, invert=False)
+machine.PWM.deinit	method	library/machine.PWM.html#machine.PWM.deinit	PWM.deinit()
+machine.PWM.duty_ns	method	library/machine.PWM.html#machine.PWM.duty_ns	PWM.duty_ns([value])
+machine.PWM.duty_u16	method	library/machine.PWM.html#machine.PWM.duty_u16	PWM.duty_u16([value])
+machine.PWM.freq	method	library/machine.PWM.html#machine.PWM.freq	PWM.freq([value])
+machine.PWM.init	method	library/machine.PWM.html#machine.PWM.init	PWM.init(*, freq, duty_u16, duty_ns)
+machine.Pin	class	library/machine.Pin.html#machine.Pin	class machine.Pin(id, mode=-1, pull=-1, *, value=None, drive=0, alt=-1)
+machine.Pin.ALT	data	library/machine.Pin.html#machine.Pin.ALT	Pin.ALT
+machine.Pin.ALT_OPEN_DRAIN	data	library/machine.Pin.html#machine.Pin.ALT_OPEN_DRAIN	Pin.ALT_OPEN_DRAIN
+machine.Pin.ANALOG	data	library/machine.Pin.html#machine.Pin.ANALOG	Pin.ANALOG
+machine.Pin.DRIVE_0	data	library/machine.Pin.html#machine.Pin.DRIVE_0	Pin.DRIVE_0
+machine.Pin.DRIVE_1	data	library/machine.Pin.html#machine.Pin.DRIVE_1	Pin.DRIVE_1
+machine.Pin.DRIVE_2	data	library/machine.Pin.html#machine.Pin.DRIVE_2	Pin.DRIVE_2
+machine.Pin.IN	data	library/machine.Pin.html#machine.Pin.IN	Pin.IN
+machine.Pin.IRQ_FALLING	data	library/machine.Pin.html#machine.Pin.IRQ_FALLING	Pin.IRQ_FALLING
+machine.Pin.IRQ_HIGH_LEVEL	data	library/machine.Pin.html#machine.Pin.IRQ_HIGH_LEVEL	Pin.IRQ_HIGH_LEVEL
+machine.Pin.IRQ_LOW_LEVEL	data	library/machine.Pin.html#machine.Pin.IRQ_LOW_LEVEL	Pin.IRQ_LOW_LEVEL
+machine.Pin.IRQ_RISING	data	library/machine.Pin.html#machine.Pin.IRQ_RISING	Pin.IRQ_RISING
+machine.Pin.OPEN_DRAIN	data	library/machine.Pin.html#machine.Pin.OPEN_DRAIN	Pin.OPEN_DRAIN
+machine.Pin.OUT	data	library/machine.Pin.html#machine.Pin.OUT	Pin.OUT
+machine.Pin.PULL_DOWN	data	library/machine.Pin.html#machine.Pin.PULL_DOWN	Pin.PULL_DOWN
+machine.Pin.PULL_UP	data	library/machine.Pin.html#machine.Pin.PULL_UP	Pin.PULL_UP
+machine.Pin.__call__	method	library/machine.Pin.html#machine.Pin.__call__	Pin.__call__([x])
+machine.Pin.alt_list	method	wipy/general.html#machine.Pin.alt_list	machine.Pin.alt_list()
+machine.Pin.board	data	library/machine.Pin.html#machine.Pin.board	Pin.board
+machine.Pin.cpu	data	library/machine.Pin.html#machine.Pin.cpu	Pin.cpu
+machine.Pin.drive	method	library/machine.Pin.html#machine.Pin.drive	Pin.drive([drive])
+machine.Pin.high	method	library/machine.Pin.html#machine.Pin.high	Pin.high()
+machine.Pin.init	method	library/machine.Pin.html#machine.Pin.init	Pin.init(mode=-1, pull=-1, *, value=None, drive=0, alt=-1)
+machine.Pin.irq	method	library/machine.Pin.html#machine.Pin.irq	Pin.irq(handler=None, trigger=Pin.IRQ_FALLING | Pin.IRQ_RISING, *, priority=1, wake=None, hard=False)
+machine.Pin.low	method	library/machine.Pin.html#machine.Pin.low	Pin.low()
+machine.Pin.mode	method	library/machine.Pin.html#machine.Pin.mode	Pin.mode([mode])
+machine.Pin.off	method	library/machine.Pin.html#machine.Pin.off	Pin.off()
+machine.Pin.on	method	library/machine.Pin.html#machine.Pin.on	Pin.on()
+machine.Pin.pull	method	library/machine.Pin.html#machine.Pin.pull	Pin.pull([pull])
+machine.Pin.toggle	method	library/machine.Pin.html#machine.Pin.toggle	Pin.toggle()
+machine.Pin.value	method	library/machine.Pin.html#machine.Pin.value	Pin.value([x])
+machine.RTC	class	library/machine.RTC.html#machine.RTC	class machine.RTC(id=0, ...)
+machine.RTC.ALARM0	data	library/machine.RTC.html#machine.RTC.ALARM0	RTC.ALARM0
+machine.RTC.alarm	method	library/machine.RTC.html#machine.RTC.alarm	RTC.alarm(id, time, *, repeat=False)
+machine.RTC.alarm_cancel	method	library/machine.RTC.html#machine.RTC.alarm_cancel	RTC.alarm_cancel(alarm_id=0)
+machine.RTC.alarm_left	method	library/machine.RTC.html#machine.RTC.alarm_left	RTC.alarm_left(alarm_id=0)
+machine.RTC.datetime	method	library/machine.RTC.html#machine.RTC.datetime	RTC.datetime([datetimetuple])
+machine.RTC.deinit	method	library/machine.RTC.html#machine.RTC.deinit	RTC.deinit()
+machine.RTC.init	method	library/machine.RTC.html#machine.RTC.init	RTC.init(datetime)
+machine.RTC.irq	method	library/machine.RTC.html#machine.RTC.irq	RTC.irq(*, trigger, handler=None, wake=machine.IDLE)
+machine.RTC.memory	method	library/machine.RTC.html#machine.RTC.memory	RTC.memory([data])
+machine.RTC.now	method	library/machine.RTC.html#machine.RTC.now	RTC.now()
+machine.SD	class	library/machine.SD.html#machine.SD	class machine.SD(id, ...)
+machine.SD.deinit	method	library/machine.SD.html#machine.SD.deinit	SD.deinit()
+machine.SD.init	method	library/machine.SD.html#machine.SD.init	SD.init(id=0, pins=('GP10', 'GP11', 'GP15'))
+machine.SPI	class	library/machine.SPI.html#machine.SPI	class machine.SPI(id, ...)
+machine.SPI.CONTROLLER	data	library/machine.SPI.html#machine.SPI.CONTROLLER	SPI.CONTROLLER
+machine.SPI.LSB	data	library/machine.SPI.html#machine.SPI.LSB	SPI.LSB
+machine.SPI.MSB	data	library/machine.SPI.html#machine.SPI.MSB	SPI.MSB
+machine.SPI.deinit	method	library/machine.SPI.html#machine.SPI.deinit	SPI.deinit()
+machine.SPI.init	method	library/machine.SPI.html#machine.SPI.init	SPI.init(baudrate=1000000, *, polarity=0, phase=0, bits=8, firstbit=SPI.MSB, sck=None, mosi=None, miso=None, pins=(SCK, MOSI, MISO))
+machine.SPI.read	method	library/machine.SPI.html#machine.SPI.read	SPI.read(nbytes, write=0x00)
+machine.SPI.readinto	method	library/machine.SPI.html#machine.SPI.readinto	SPI.readinto(buf, write=0x00)
+machine.SPI.write	method	library/machine.SPI.html#machine.SPI.write	SPI.write(buf)
+machine.SPI.write_readinto	method	library/machine.SPI.html#machine.SPI.write_readinto	SPI.write_readinto(write_buf, read_buf)
+machine.Signal	class	library/machine.Signal.html#machine.Signal	class machine.Signal(pin_obj, invert=False)
+machine.Signal.__call__	method	library/machine.Signal.html#machine.Signal.__call__	Signal.__call__([x])
+machine.Signal.off	method	library/machine.Signal.html#machine.Signal.off	Signal.off()
+machine.Signal.on	method	library/machine.Signal.html#machine.Signal.on	Signal.on()
+machine.Signal.value	method	library/machine.Signal.html#machine.Signal.value	Signal.value([x])
+machine.SoftI2C	class	library/machine.I2C.html#machine.SoftI2C	class machine.SoftI2C(scl, sda, *, freq=400000, timeout=50000)
+machine.SoftSPI	class	library/machine.SPI.html#machine.SoftSPI	class machine.SoftSPI(baudrate=500000, *, polarity=0, phase=0, bits=8, firstbit=MSB, sck=None, mosi=None, miso=None)
+machine.SoftSPI.LSB	data	library/machine.SPI.html#machine.SoftSPI.LSB	SoftSPI.LSB
+machine.SoftSPI.MSB	data	library/machine.SPI.html#machine.SoftSPI.MSB	SoftSPI.MSB
+machine.Timer	class	library/machine.Timer.html#machine.Timer	class machine.Timer(id, /, ...)
+machine.Timer.ONE_SHOT	data	library/machine.Timer.html#machine.Timer.ONE_SHOT	Timer.ONE_SHOT
+machine.Timer.PERIODIC	data	library/machine.Timer.html#machine.Timer.PERIODIC	Timer.PERIODIC
+machine.Timer.deinit	method	library/machine.Timer.html#machine.Timer.deinit	Timer.deinit()
+machine.Timer.init	method	library/machine.Timer.html#machine.Timer.init	Timer.init(*, mode=Timer.PERIODIC, freq=-1, period=-1, callback=None, hard=True)
+machine.TimerWiPy	class	library/machine.TimerWiPy.html#machine.TimerWiPy	class machine.TimerWiPy(id, ...)
+machine.TimerWiPy.ONE_SHOT	data	library/machine.TimerWiPy.html#machine.TimerWiPy.ONE_SHOT	TimerWiPy.ONE_SHOT
+machine.TimerWiPy.PERIODIC	data	library/machine.TimerWiPy.html#machine.TimerWiPy.PERIODIC	TimerWiPy.PERIODIC
+machine.TimerWiPy.channel	method	library/machine.TimerWiPy.html#machine.TimerWiPy.channel	TimerWiPy.channel(channel, **, freq, period, polarity=TimerWiPy.POSITIVE, duty_cycle=0)
+machine.TimerWiPy.deinit	method	library/machine.TimerWiPy.html#machine.TimerWiPy.deinit	TimerWiPy.deinit()
+machine.TimerWiPy.init	method	library/machine.TimerWiPy.html#machine.TimerWiPy.init	TimerWiPy.init(mode, *, width=16)
+machine.UART	class	library/machine.UART.html#machine.UART	class machine.UART(id, ...)
+machine.UART.CTS	data	library/machine.UART.html#machine.UART.CTS	UART.CTS
+machine.UART.IRQ_BREAK	data	library/machine.UART.html#machine.UART.IRQ_BREAK	UART.IRQ_BREAK
+machine.UART.IRQ_RX	data	library/machine.UART.html#machine.UART.IRQ_RX	UART.IRQ_RX
+machine.UART.IRQ_RXIDLE	data	library/machine.UART.html#machine.UART.IRQ_RXIDLE	UART.IRQ_RXIDLE
+machine.UART.IRQ_TXIDLE	data	library/machine.UART.html#machine.UART.IRQ_TXIDLE	UART.IRQ_TXIDLE
+machine.UART.RTS	data	library/machine.UART.html#machine.UART.RTS	UART.RTS
+machine.UART.any	method	library/machine.UART.html#machine.UART.any	UART.any()
+machine.UART.deinit	method	library/machine.UART.html#machine.UART.deinit	UART.deinit()
+machine.UART.flush	method	library/machine.UART.html#machine.UART.flush	UART.flush()
+machine.UART.init	method	library/machine.UART.html#machine.UART.init	UART.init(baudrate=9600, bits=8, parity=None, stop=1, *, ...)
+machine.UART.irq	method	library/machine.UART.html#machine.UART.irq	UART.irq(handler=None, trigger=0, hard=False)
+machine.UART.read	method	library/machine.UART.html#machine.UART.read	UART.read([nbytes])
+machine.UART.readinto	method	library/machine.UART.html#machine.UART.readinto	UART.readinto(buf[, nbytes])
+machine.UART.readline	method	library/machine.UART.html#machine.UART.readline	UART.readline()
+machine.UART.sendbreak	method	library/machine.UART.html#machine.UART.sendbreak	UART.sendbreak()
+machine.UART.txdone	method	library/machine.UART.html#machine.UART.txdone	UART.txdone()
+machine.UART.write	method	library/machine.UART.html#machine.UART.write	UART.write(buf)
+machine.USBDevice	class	library/machine.USBDevice.html#machine.USBDevice	class machine.USBDevice
+machine.USBDevice.BUILTIN_CDC	data	library/machine.USBDevice.html#machine.USBDevice.BUILTIN_CDC	USBDevice.BUILTIN_CDC
+machine.USBDevice.BUILTIN_CDC_MSC	data	library/machine.USBDevice.html#machine.USBDevice.BUILTIN_CDC_MSC	USBDevice.BUILTIN_CDC_MSC
+machine.USBDevice.BUILTIN_DEFAULT	data	library/machine.USBDevice.html#machine.USBDevice.BUILTIN_DEFAULT	USBDevice.BUILTIN_DEFAULT
+machine.USBDevice.BUILTIN_MSC	data	library/machine.USBDevice.html#machine.USBDevice.BUILTIN_MSC	USBDevice.BUILTIN_MSC
+machine.USBDevice.BUILTIN_NONE	data	library/machine.USBDevice.html#machine.USBDevice.BUILTIN_NONE	USBDevice.BUILTIN_NONE
+machine.USBDevice.XFER_FAILED	data	library/machine.USBDevice.html#machine.USBDevice.XFER_FAILED	USBDevice.XFER_FAILED
+machine.USBDevice.XFER_STALLED	data	library/machine.USBDevice.html#machine.USBDevice.XFER_STALLED	USBDevice.XFER_STALLED
+machine.USBDevice.XFER_SUCCESS	data	library/machine.USBDevice.html#machine.USBDevice.XFER_SUCCESS	USBDevice.XFER_SUCCESS
+machine.USBDevice.active	method	library/machine.USBDevice.html#machine.USBDevice.active	USBDevice.active(self, [value, ]/)
+machine.USBDevice.builtin_driver	attribute	library/machine.USBDevice.html#machine.USBDevice.builtin_driver	USBDevice.builtin_driver
+machine.USBDevice.config	method	library/machine.USBDevice.html#machine.USBDevice.config	USBDevice.config(desc_dev, desc_cfg, desc_strs=None, open_itf_cb=None, reset_cb=None, control_xfer_cb=None, xfer_cb=None)
+machine.USBDevice.remote_wakeup	method	library/machine.USBDevice.html#machine.USBDevice.remote_wakeup	USBDevice.remote_wakeup(self)
+machine.USBDevice.stall	method	library/machine.USBDevice.html#machine.USBDevice.stall	USBDevice.stall(self, ep, [stall, ]/)
+machine.USBDevice.submit_xfer	method	library/machine.USBDevice.html#machine.USBDevice.submit_xfer	USBDevice.submit_xfer(self, ep, buffer, /)
+machine.WDT	class	library/machine.WDT.html#machine.WDT	class machine.WDT(id=0, timeout=5000)
+machine.WDT.feed	method	library/machine.WDT.html#machine.WDT.feed	WDT.feed()
+machine.adcchannel	method	library/machine.ADCWiPy.html#machine.adcchannel	machine.adcchannel()
+machine.adcchannel.deinit	method	library/machine.ADCWiPy.html#machine.adcchannel.deinit	adcchannel.deinit()
+machine.adcchannel.init	method	library/machine.ADCWiPy.html#machine.adcchannel.init	adcchannel.init()
+machine.adcchannel.value	method	library/machine.ADCWiPy.html#machine.adcchannel.value	adcchannel.value()
+machine.bitstream	function	library/machine.html#machine.bitstream	machine.bitstream(pin, encoding, timing, data, /)
+machine.bootloader	function	library/machine.html#machine.bootloader	machine.bootloader([value])
+machine.deepsleep	function	library/machine.html#machine.deepsleep	machine.deepsleep([time_ms])
+machine.disable_irq	function	library/machine.html#machine.disable_irq	machine.disable_irq()
+machine.enable_irq	function	library/machine.html#machine.enable_irq	machine.enable_irq(state)
+machine.freq	function	library/machine.html#machine.freq	machine.freq([hz])
+machine.idle	function	library/machine.html#machine.idle	machine.idle()
+machine.lightsleep	function	library/machine.html#machine.lightsleep	machine.lightsleep([time_ms])
+machine.machine.DEEPSLEEP	data	library/machine.html#machine.machine.DEEPSLEEP	machine.DEEPSLEEP
+machine.machine.DEEPSLEEP_RESET	data	library/machine.html#machine.machine.DEEPSLEEP_RESET	machine.DEEPSLEEP_RESET
+machine.machine.HARD_RESET	data	library/machine.html#machine.machine.HARD_RESET	machine.HARD_RESET
+machine.machine.IDLE	data	library/machine.html#machine.machine.IDLE	machine.IDLE
+machine.machine.PIN_WAKE	data	library/machine.html#machine.machine.PIN_WAKE	machine.PIN_WAKE
+machine.machine.PWRON_RESET	data	library/machine.html#machine.machine.PWRON_RESET	machine.PWRON_RESET
+machine.machine.RTC_WAKE	data	library/machine.html#machine.machine.RTC_WAKE	machine.RTC_WAKE
+machine.machine.SLEEP	data	library/machine.html#machine.machine.SLEEP	machine.SLEEP
+machine.machine.SOFT_RESET	data	library/machine.html#machine.machine.SOFT_RESET	machine.SOFT_RESET
+machine.machine.WDT_RESET	data	library/machine.html#machine.machine.WDT_RESET	machine.WDT_RESET
+machine.machine.WLAN_WAKE	data	library/machine.html#machine.machine.WLAN_WAKE	machine.WLAN_WAKE
+machine.mem16	data	library/machine.html#machine.mem16	machine.mem16
+machine.mem32	data	library/machine.html#machine.mem32	machine.mem32
+machine.mem8	data	library/machine.html#machine.mem8	machine.mem8
+machine.mem_backup	function	library/machine.html#machine.mem_backup	machine.mem_backup(region=0)
+machine.reset	function	library/machine.html#machine.reset	machine.reset()
+machine.reset_cause	function	library/machine.html#machine.reset_cause	machine.reset_cause()
+machine.rng	function	library/machine.html#machine.rng	machine.rng()
+machine.sleep	function	library/machine.html#machine.sleep	machine.sleep()
+machine.soft_reset	function	library/machine.html#machine.soft_reset	machine.soft_reset()
+machine.time_pulse_us	function	library/machine.html#machine.time_pulse_us	machine.time_pulse_us(pin, pulse_level, timeout_us=1000000, /)
+machine.timerchannel.duty_cycle	method	library/machine.TimerWiPy.html#machine.timerchannel.duty_cycle	timerchannel.duty_cycle([value])
+machine.timerchannel.freq	method	library/machine.TimerWiPy.html#machine.timerchannel.freq	timerchannel.freq([value])
+machine.timerchannel.irq	method	library/machine.TimerWiPy.html#machine.timerchannel.irq	timerchannel.irq(*, trigger, priority=1, handler=None)
+machine.timerchannel.period	method	library/machine.TimerWiPy.html#machine.timerchannel.period	timerchannel.period([value])
+machine.unique_id	function	library/machine.html#machine.unique_id	machine.unique_id()
+machine.wake_pins	function	library/machine.html#machine.wake_pins	machine.wake_pins()
+machine.wake_reason	function	library/machine.html#machine.wake_reason	machine.wake_reason()
+main	function	wipy/general.html#main	main(filename)
+marshal	module	library/marshal.html#module-marshal
+marshal.dumps	function	library/marshal.html#marshal.dumps	marshal.dumps(value, /)
+marshal.loads	function	library/marshal.html#marshal.loads	marshal.loads(data, /)
+math	module	library/math.html#module-math
+math.acos	function	library/math.html#math.acos	math.acos(x)
+math.acosh	function	library/math.html#math.acosh	math.acosh(x)
+math.asin	function	library/math.html#math.asin	math.asin(x)
+math.asinh	function	library/math.html#math.asinh	math.asinh(x)
+math.atan	function	library/math.html#math.atan	math.atan(x)
+math.atan2	function	library/math.html#math.atan2	math.atan2(y, x)
+math.atanh	function	library/math.html#math.atanh	math.atanh(x)
+math.ceil	function	library/math.html#math.ceil	math.ceil(x)
+math.copysign	function	library/math.html#math.copysign	math.copysign(x, y)
+math.cos	function	library/math.html#math.cos	math.cos(x)
+math.cosh	function	library/math.html#math.cosh	math.cosh(x)
+math.degrees	function	library/math.html#math.degrees	math.degrees(x)
+math.e	data	library/math.html#math.e	math.e
+math.erf	function	library/math.html#math.erf	math.erf(x)
+math.erfc	function	library/math.html#math.erfc	math.erfc(x)
+math.exp	function	library/math.html#math.exp	math.exp(x)
+math.expm1	function	library/math.html#math.expm1	math.expm1(x)
+math.fabs	function	library/math.html#math.fabs	math.fabs(x)
+math.floor	function	library/math.html#math.floor	math.floor(x)
+math.fmod	function	library/math.html#math.fmod	math.fmod(x, y)
+math.frexp	function	library/math.html#math.frexp	math.frexp(x)
+math.gamma	function	library/math.html#math.gamma	math.gamma(x)
+math.isfinite	function	library/math.html#math.isfinite	math.isfinite(x)
+math.isinf	function	library/math.html#math.isinf	math.isinf(x)
+math.isnan	function	library/math.html#math.isnan	math.isnan(x)
+math.ldexp	function	library/math.html#math.ldexp	math.ldexp(x, exp)
+math.lgamma	function	library/math.html#math.lgamma	math.lgamma(x)
+math.log	function	library/math.html#math.log	math.log(x)
+math.log10	function	library/math.html#math.log10	math.log10(x)
+math.log2	function	library/math.html#math.log2	math.log2(x)
+math.modf	function	library/math.html#math.modf	math.modf(x)
+math.pi	data	library/math.html#math.pi	math.pi
+math.pow	function	library/math.html#math.pow	math.pow(x, y)
+math.radians	function	library/math.html#math.radians	math.radians(x)
+math.sin	function	library/math.html#math.sin	math.sin(x)
+math.sinh	function	library/math.html#math.sinh	math.sinh(x)
+math.sqrt	function	library/math.html#math.sqrt	math.sqrt(x)
+math.tan	function	library/math.html#math.tan	math.tan(x)
+math.tanh	function	library/math.html#math.tanh	math.tanh(x)
+math.trunc	function	library/math.html#math.trunc	math.trunc(x)
+metadata	function	reference/manifest.html#metadata	metadata(description=None, version=None, license=None, author=None)
+micropython	module	library/micropython.html#module-micropython
+micropython.RingIO	class	library/micropython.html#micropython.RingIO	class micropython.RingIO(size)
+micropython.RingIO.any	method	library/micropython.html#micropython.RingIO.any	any()
+micropython.RingIO.close	method	library/micropython.html#micropython.RingIO.close	close()
+micropython.RingIO.read	method	library/micropython.html#micropython.RingIO.read	read([nbytes])
+micropython.RingIO.readinto	method	library/micropython.html#micropython.RingIO.readinto	readinto(buf[, nbytes])
+micropython.RingIO.readline	method	library/micropython.html#micropython.RingIO.readline	readline([nbytes])
+micropython.RingIO.write	method	library/micropython.html#micropython.RingIO.write	write(buf)
+micropython.alloc_emergency_exception_buf	function	library/micropython.html#micropython.alloc_emergency_exception_buf	micropython.alloc_emergency_exception_buf(size)
+micropython.buf_contains_ptrs	function	library/micropython.html#micropython.buf_contains_ptrs	micropython.buf_contains_ptrs(buf)
+micropython.const	function	library/micropython.html#micropython.const	micropython.const(expr)
+micropython.heap_lock	function	library/micropython.html#micropython.heap_lock	micropython.heap_lock()
+micropython.heap_locked	function	library/micropython.html#micropython.heap_locked	micropython.heap_locked()
+micropython.heap_unlock	function	library/micropython.html#micropython.heap_unlock	micropython.heap_unlock()
+micropython.kbd_intr	function	library/micropython.html#micropython.kbd_intr	micropython.kbd_intr(chr)
+micropython.mem_info	function	library/micropython.html#micropython.mem_info	micropython.mem_info([verbose])
+micropython.opt_level	function	library/micropython.html#micropython.opt_level	micropython.opt_level([level])
+micropython.qstr_info	function	library/micropython.html#micropython.qstr_info	micropython.qstr_info([verbose])
+micropython.schedule	function	library/micropython.html#micropython.schedule	micropython.schedule(func, arg)
+micropython.stack_use	function	library/micropython.html#micropython.stack_use	micropython.stack_use()
+mimxrt	module	library/mimxrt.html#module-mimxrt
+mimxrt.Flash	class	library/mimxrt.Flash.html#mimxrt.Flash	class mimxrt.Flash
+mimxrt.Flash.ioctl	method	library/mimxrt.Flash.html#mimxrt.Flash.ioctl	Flash.ioctl(cmd, arg)
+mimxrt.Flash.readblocks	method	library/mimxrt.Flash.html#mimxrt.Flash.readblocks	Flash.readblocks(block_num, buf)
+mimxrt.Flash.writeblocks	method	library/mimxrt.Flash.html#mimxrt.Flash.writeblocks	Flash.writeblocks(block_num, buf)
+mkfs	function	wipy/general.html#mkfs	mkfs(block_device or path)
+module	function	reference/manifest.html#module	module(module_path, base_path='.', opt=None)
+mount	function	wipy/general.html#mount	mount(block_device, mount_point, *, readonly=False)
+neopixel	module	library/neopixel.html#module-neopixel
+neopixel.NeoPixel	class	library/neopixel.html#neopixel.NeoPixel	class neopixel.NeoPixel(pin, n, *, bpp=3, timing=1)
+neopixel.NeoPixel.__getitem__	method	library/neopixel.html#neopixel.NeoPixel.__getitem__	NeoPixel.__getitem__(index)
+neopixel.NeoPixel.__len__	method	library/neopixel.html#neopixel.NeoPixel.__len__	NeoPixel.__len__()
+neopixel.NeoPixel.__setitem__	method	library/neopixel.html#neopixel.NeoPixel.__setitem__	NeoPixel.__setitem__(index, val)
+neopixel.NeoPixel.fill	method	library/neopixel.html#neopixel.NeoPixel.fill	NeoPixel.fill(pixel)
+neopixel.NeoPixel.write	method	library/neopixel.html#neopixel.NeoPixel.write	NeoPixel.write()
+network	module	library/network.html#module-network
+network.AbstractNIC	class	library/network.html#network.AbstractNIC	class network.AbstractNIC(id=None, ...)
+network.AbstractNIC.active	method	library/network.html#network.AbstractNIC.active	AbstractNIC.active([is_active])
+network.AbstractNIC.config	method	library/network.html#network.AbstractNIC.config	AbstractNIC.config('param')
+network.AbstractNIC.connect	method	library/network.html#network.AbstractNIC.connect	AbstractNIC.connect([service_id, key=None, *, ...])
+network.AbstractNIC.disconnect	method	library/network.html#network.AbstractNIC.disconnect	AbstractNIC.disconnect()
+network.AbstractNIC.ifconfig	method	library/network.html#network.AbstractNIC.ifconfig	AbstractNIC.ifconfig([(ip, subnet, gateway, dns)])
+network.AbstractNIC.ipconfig	method	library/network.html#network.AbstractNIC.ipconfig	AbstractNIC.ipconfig('param')
+network.AbstractNIC.isconnected	method	library/network.html#network.AbstractNIC.isconnected	AbstractNIC.isconnected()
+network.AbstractNIC.scan	method	library/network.html#network.AbstractNIC.scan	AbstractNIC.scan(*, ...)
+network.AbstractNIC.status	method	library/network.html#network.AbstractNIC.status	AbstractNIC.status([param])
+network.HaLow	class	library/network.HaLow.html#network.HaLow	class network.HaLow(interface_id=HaLow.IF_STA, phy=HaLow.MORSE_MICRO)
+network.HaLow.DUTY_CYCLE_BURST	data	library/network.HaLow.html#network.HaLow.DUTY_CYCLE_BURST	HaLow.DUTY_CYCLE_BURST
+network.HaLow.DUTY_CYCLE_SPREAD	data	library/network.HaLow.html#network.HaLow.DUTY_CYCLE_SPREAD	HaLow.DUTY_CYCLE_SPREAD
+network.HaLow.IF_STA	data	library/network.HaLow.html#network.HaLow.IF_STA	HaLow.IF_STA
+network.HaLow.MORSE_MICRO	data	library/network.HaLow.html#network.HaLow.MORSE_MICRO	HaLow.MORSE_MICRO
+network.HaLow.PM_NONE	data	library/network.HaLow.html#network.HaLow.PM_NONE	HaLow.PM_NONE
+network.HaLow.PM_POWERSAVE	data	library/network.HaLow.html#network.HaLow.PM_POWERSAVE	HaLow.PM_POWERSAVE
+network.HaLow.SEC_OPEN	data	library/network.HaLow.html#network.HaLow.SEC_OPEN	HaLow.SEC_OPEN
+network.HaLow.SEC_OWE	data	library/network.HaLow.html#network.HaLow.SEC_OWE	HaLow.SEC_OWE
+network.HaLow.SEC_SAE	data	library/network.HaLow.html#network.HaLow.SEC_SAE	HaLow.SEC_SAE
+network.HaLow.SEC_WPA3	data	library/network.HaLow.html#network.HaLow.SEC_WPA3	HaLow.SEC_WPA3
+network.HaLow.STAT_CONNECTING	data	library/network.HaLow.html#network.HaLow.STAT_CONNECTING	HaLow.STAT_CONNECTING
+network.HaLow.STAT_CONNECT_FAIL	data	library/network.HaLow.html#network.HaLow.STAT_CONNECT_FAIL	HaLow.STAT_CONNECT_FAIL
+network.HaLow.STAT_GOT_IP	data	library/network.HaLow.html#network.HaLow.STAT_GOT_IP	HaLow.STAT_GOT_IP
+network.HaLow.STAT_IDLE	data	library/network.HaLow.html#network.HaLow.STAT_IDLE	HaLow.STAT_IDLE
+network.HaLow.STAT_NOIP	data	library/network.HaLow.html#network.HaLow.STAT_NOIP	HaLow.STAT_NOIP
+network.HaLow.TWT_DEMAND	data	library/network.HaLow.html#network.HaLow.TWT_DEMAND	HaLow.TWT_DEMAND
+network.HaLow.TWT_REQUEST	data	library/network.HaLow.html#network.HaLow.TWT_REQUEST	HaLow.TWT_REQUEST
+network.HaLow.TWT_SUGGEST	data	library/network.HaLow.html#network.HaLow.TWT_SUGGEST	HaLow.TWT_SUGGEST
+network.HaLow.active	method	library/network.HaLow.html#network.HaLow.active	HaLow.active([is_active])
+network.HaLow.config	method	library/network.HaLow.html#network.HaLow.config	HaLow.config('param')
+network.HaLow.connect	method	library/network.HaLow.html#network.HaLow.connect	HaLow.connect(ssid, key=None, *, security=None, bssid=None)
+network.HaLow.deinit	method	library/network.HaLow.html#network.HaLow.deinit	HaLow.deinit()
+network.HaLow.disconnect	method	library/network.HaLow.html#network.HaLow.disconnect	HaLow.disconnect()
+network.HaLow.ifconfig	method	library/network.HaLow.html#network.HaLow.ifconfig	HaLow.ifconfig([(ip, subnet, gateway, dns)])
+network.HaLow.ioctl	method	library/network.HaLow.html#network.HaLow.ioctl	HaLow.ioctl(cmd, buf)
+network.HaLow.ipconfig	method	library/network.HaLow.html#network.HaLow.ipconfig	HaLow.ipconfig('param')
+network.HaLow.isconnected	method	library/network.HaLow.html#network.HaLow.isconnected	HaLow.isconnected()
+network.HaLow.scan	method	library/network.HaLow.html#network.HaLow.scan	HaLow.scan()
+network.HaLow.status	method	library/network.HaLow.html#network.HaLow.status	HaLow.status([param])
+network.LAN	class	library/network.LAN.html#network.LAN	class network.LAN(id, *, phy_type=<board_default>, phy_addr=<board_default>, ref_clk_mode=<board_default>)
+network.LAN.active	method	library/network.LAN.html#network.LAN.active	LAN.active([state])
+network.LAN.config	method	library/network.LAN.html#network.LAN.config	LAN.config(config_parameters)
+network.LAN.ifconfig	method	library/network.LAN.html#network.LAN.ifconfig	LAN.ifconfig([(ip, subnet, gateway, dns)])
+network.LAN.isconnected	method	library/network.LAN.html#network.LAN.isconnected	LAN.isconnected()
+network.LAN.status	method	library/network.LAN.html#network.LAN.status	LAN.status()
+network.PPP	class	library/network.PPP.html#network.PPP	class network.PPP(stream)
+network.PPP.SEC_CHAP	data	library/network.PPP.html#network.PPP.SEC_CHAP	PPP.SEC_CHAP
+network.PPP.SEC_NONE	data	library/network.PPP.html#network.PPP.SEC_NONE	PPP.SEC_NONE
+network.PPP.SEC_PAP	data	library/network.PPP.html#network.PPP.SEC_PAP	PPP.SEC_PAP
+network.PPP.config	method	library/network.PPP.html#network.PPP.config	PPP.config(config_parameters)
+network.PPP.connect	method	library/network.PPP.html#network.PPP.connect	PPP.connect(security=SEC_NONE, user=None, key=None)
+network.PPP.disconnect	method	library/network.PPP.html#network.PPP.disconnect	PPP.disconnect()
+network.PPP.ifconfig	method	library/network.PPP.html#network.PPP.ifconfig	PPP.ifconfig([(ip, subnet, gateway, dns)])
+network.PPP.ipconfig	method	library/network.PPP.html#network.PPP.ipconfig	PPP.ipconfig('param')
+network.PPP.isconnected	method	library/network.PPP.html#network.PPP.isconnected	PPP.isconnected()
+network.PPP.poll	method	library/network.PPP.html#network.PPP.poll	PPP.poll([irq_arg])
+network.PPP.status	method	library/network.PPP.html#network.PPP.status	PPP.status()
+network.Server	class	wipy/general.html#network.Server	class network.Server(id, ...)
+network.USBD_NCM	class	library/network.USBD_NCM.html#network.USBD_NCM	class network.USBD_NCM
+network.USBD_NCM.active	method	library/network.USBD_NCM.html#network.USBD_NCM.active	USBD_NCM.active([is_active])
+network.USBD_NCM.ifconfig	method	library/network.USBD_NCM.html#network.USBD_NCM.ifconfig	USBD_NCM.ifconfig([(ip, subnet, gateway, dns)])
+network.USBD_NCM.ipconfig	method	library/network.USBD_NCM.html#network.USBD_NCM.ipconfig	USBD_NCM.ipconfig('param')
+network.USBD_NCM.isconnected	method	library/network.USBD_NCM.html#network.USBD_NCM.isconnected	USBD_NCM.isconnected()
+network.USBD_NCM.status	method	library/network.USBD_NCM.html#network.USBD_NCM.status	USBD_NCM.status()
+network.WIZNET5K	class	library/network.WIZNET5K.html#network.WIZNET5K	class network.WIZNET5K(spi, pin_cs, pin_rst)
+network.WIZNET5K.regs	method	library/network.WIZNET5K.html#network.WIZNET5K.regs	WIZNET5K.regs()
+network.WLAN	class	library/network.WLAN.html#network.WLAN	class network.WLAN(interface_id)
+network.WLAN.BANDWIDTH_160	data	library/network.WLAN.html#network.WLAN.BANDWIDTH_160	WLAN.BANDWIDTH_160
+network.WLAN.BANDWIDTH_20	data	library/network.WLAN.html#network.WLAN.BANDWIDTH_20	WLAN.BANDWIDTH_20
+network.WLAN.BANDWIDTH_40	data	library/network.WLAN.html#network.WLAN.BANDWIDTH_40	WLAN.BANDWIDTH_40
+network.WLAN.BANDWIDTH_80	data	library/network.WLAN.html#network.WLAN.BANDWIDTH_80	WLAN.BANDWIDTH_80
+network.WLAN.BANDWIDTH_80_80	data	library/network.WLAN.html#network.WLAN.BANDWIDTH_80_80	WLAN.BANDWIDTH_80_80
+network.WLAN.EAP_NONE	data	library/network.WLAN.html#network.WLAN.EAP_NONE	WLAN.EAP_NONE
+network.WLAN.EAP_PEAP	data	library/network.WLAN.html#network.WLAN.EAP_PEAP	WLAN.EAP_PEAP
+network.WLAN.EAP_PWD	data	library/network.WLAN.html#network.WLAN.EAP_PWD	WLAN.EAP_PWD
+network.WLAN.EAP_TLS	data	library/network.WLAN.html#network.WLAN.EAP_TLS	WLAN.EAP_TLS
+network.WLAN.EAP_TTLS	data	library/network.WLAN.html#network.WLAN.EAP_TTLS	WLAN.EAP_TTLS
+network.WLAN.EAP_TTLS_PHASE2_CHAP	data	library/network.WLAN.html#network.WLAN.EAP_TTLS_PHASE2_CHAP	WLAN.EAP_TTLS_PHASE2_CHAP
+network.WLAN.EAP_TTLS_PHASE2_EAP	data	library/network.WLAN.html#network.WLAN.EAP_TTLS_PHASE2_EAP	WLAN.EAP_TTLS_PHASE2_EAP
+network.WLAN.EAP_TTLS_PHASE2_MSCHAP	data	library/network.WLAN.html#network.WLAN.EAP_TTLS_PHASE2_MSCHAP	WLAN.EAP_TTLS_PHASE2_MSCHAP
+network.WLAN.EAP_TTLS_PHASE2_MSCHAPV2	data	library/network.WLAN.html#network.WLAN.EAP_TTLS_PHASE2_MSCHAPV2	WLAN.EAP_TTLS_PHASE2_MSCHAPV2
+network.WLAN.EAP_TTLS_PHASE2_PAP	data	library/network.WLAN.html#network.WLAN.EAP_TTLS_PHASE2_PAP	WLAN.EAP_TTLS_PHASE2_PAP
+network.WLAN.PM_NONE	data	library/network.WLAN.html#network.WLAN.PM_NONE	WLAN.PM_NONE
+network.WLAN.PM_PERFORMANCE	data	library/network.WLAN.html#network.WLAN.PM_PERFORMANCE	WLAN.PM_PERFORMANCE
+network.WLAN.PM_POWERSAVE	data	library/network.WLAN.html#network.WLAN.PM_POWERSAVE	WLAN.PM_POWERSAVE
+network.WLAN.PROTOCOL_DEFAULT	data	library/network.WLAN.html#network.WLAN.PROTOCOL_DEFAULT	WLAN.PROTOCOL_DEFAULT
+network.WLAN.PROTOCOL_LR	data	library/network.WLAN.html#network.WLAN.PROTOCOL_LR	WLAN.PROTOCOL_LR
+network.WLAN.active	method	library/network.WLAN.html#network.WLAN.active	WLAN.active([is_active])
+network.WLAN.config	method	library/network.WLAN.html#network.WLAN.config	WLAN.config('param')
+network.WLAN.connect	method	library/network.WLAN.html#network.WLAN.connect	WLAN.connect(ssid=None, key=None, *, bssid=None, param=value, ...)
+network.WLAN.csi_available	method	library/network.WLAN.html#network.WLAN.csi_available	WLAN.csi_available()
+network.WLAN.csi_disable	method	library/network.WLAN.html#network.WLAN.csi_disable	WLAN.csi_disable()
+network.WLAN.csi_dropped	method	library/network.WLAN.html#network.WLAN.csi_dropped	WLAN.csi_dropped()
+network.WLAN.csi_enable	method	library/network.WLAN.html#network.WLAN.csi_enable	WLAN.csi_enable(buffer_size=16)
+network.WLAN.csi_read	method	library/network.WLAN.html#network.WLAN.csi_read	WLAN.csi_read([result])
+network.WLAN.disconnect	method	library/network.WLAN.html#network.WLAN.disconnect	WLAN.disconnect()
+network.WLAN.ifconfig	method	library/network.WLAN.html#network.WLAN.ifconfig	WLAN.ifconfig([(ip, subnet, gateway, dns)])
+network.WLAN.isconnected	method	library/network.WLAN.html#network.WLAN.isconnected	WLAN.isconnected()
+network.WLAN.scan	method	library/network.WLAN.html#network.WLAN.scan	WLAN.scan()
+network.WLAN.status	method	library/network.WLAN.html#network.WLAN.status	WLAN.status([param])
+network.WLANWiPy	class	library/network.WLANWiPy.html#network.WLANWiPy	class network.WLANWiPy(id=0, ...)
+network.WLANWiPy.AP	data	library/network.WLANWiPy.html#network.WLANWiPy.AP	WLANWiPy.AP
+network.WLANWiPy.EXT_ANT	data	library/network.WLANWiPy.html#network.WLANWiPy.EXT_ANT	WLANWiPy.EXT_ANT
+network.WLANWiPy.INT_ANT	data	library/network.WLANWiPy.html#network.WLANWiPy.INT_ANT	WLANWiPy.INT_ANT
+network.WLANWiPy.STA	data	library/network.WLANWiPy.html#network.WLANWiPy.STA	WLANWiPy.STA
+network.WLANWiPy.WEP	data	library/network.WLANWiPy.html#network.WLANWiPy.WEP	WLANWiPy.WEP
+network.WLANWiPy.WPA	data	library/network.WLANWiPy.html#network.WLANWiPy.WPA	WLANWiPy.WPA
+network.WLANWiPy.WPA2	data	library/network.WLANWiPy.html#network.WLANWiPy.WPA2	WLANWiPy.WPA2
+network.WLANWiPy.antenna	method	library/network.WLANWiPy.html#network.WLANWiPy.antenna	WLANWiPy.antenna([antenna])
+network.WLANWiPy.auth	method	library/network.WLANWiPy.html#network.WLANWiPy.auth	WLANWiPy.auth([auth])
+network.WLANWiPy.channel	method	library/network.WLANWiPy.html#network.WLANWiPy.channel	WLANWiPy.channel([channel])
+network.WLANWiPy.connect	method	library/network.WLANWiPy.html#network.WLANWiPy.connect	WLANWiPy.connect(ssid, *, auth=None, bssid=None, timeout=None)
+network.WLANWiPy.disconnect	method	library/network.WLANWiPy.html#network.WLANWiPy.disconnect	WLANWiPy.disconnect()
+network.WLANWiPy.init	method	library/network.WLANWiPy.html#network.WLANWiPy.init	WLANWiPy.init(mode, *, ssid, auth, channel, antenna)
+network.WLANWiPy.ipconfig	method	library/network.WLANWiPy.html#network.WLANWiPy.ipconfig	WLANWiPy.ipconfig('param')
+network.WLANWiPy.irq	method	library/network.WLANWiPy.html#network.WLANWiPy.irq	WLANWiPy.irq(*, handler, wake)
+network.WLANWiPy.isconnected	method	library/network.WLANWiPy.html#network.WLANWiPy.isconnected	WLANWiPy.isconnected()
+network.WLANWiPy.mac	method	library/network.WLANWiPy.html#network.WLANWiPy.mac	WLANWiPy.mac([mac_addr])
+network.WLANWiPy.mode	method	library/network.WLANWiPy.html#network.WLANWiPy.mode	WLANWiPy.mode([mode])
+network.WLANWiPy.scan	method	library/network.WLANWiPy.html#network.WLANWiPy.scan	WLANWiPy.scan()
+network.WLANWiPy.ssid	method	library/network.WLANWiPy.html#network.WLANWiPy.ssid	WLANWiPy.ssid([ssid])
+network.country	function	library/network.html#network.country	network.country([code])
+network.hostname	function	library/network.html#network.hostname	network.hostname([name])
+network.ipconfig	function	library/network.html#network.ipconfig	network.ipconfig('param')
+network.phy_mode	function	library/network.html#network.phy_mode	network.phy_mode([mode])
+openamp	module	library/openamp.html#module-openamp
+openamp.Endpoint	class	library/openamp.html#openamp.Endpoint	class openamp.Endpoint(name, callback, src=ENDPOINT_ADDR_ANY, dest=ENDPOINT_ADDR_ANY)
+openamp.Endpoint.deinit	method	library/openamp.html#openamp.Endpoint.deinit	Endpoint.deinit()
+openamp.Endpoint.is_ready	method	library/openamp.html#openamp.Endpoint.is_ready	Endpoint.is_ready()
+openamp.Endpoint.send	method	library/openamp.html#openamp.Endpoint.send	Endpoint.send(src=-1, dest=-1, timeout=-1)
+openamp.RemoteProc	class	library/openamp.html#openamp.RemoteProc	class openamp.RemoteProc(entry)
+openamp.RemoteProc.shutdown	method	library/openamp.html#openamp.RemoteProc.shutdown	RemoteProc.shutdown()
+openamp.RemoteProc.start	method	library/openamp.html#openamp.RemoteProc.start	RemoteProc.start()
+openamp.RemoteProc.stop	method	library/openamp.html#openamp.RemoteProc.stop	RemoteProc.stop()
+openamp.new_service_callback	function	library/openamp.html#openamp.new_service_callback	openamp.new_service_callback(ns_callback)
+os	module	library/os.html#module-os
+os.VfsFat	class	library/os.html#os.VfsFat	class os.VfsFat(block_dev)
+os.VfsLfs1	class	library/os.html#os.VfsLfs1	class os.VfsLfs1(block_dev, /, *, readsize=32, progsize=32, lookahead=32)
+os.VfsLfs2	class	library/os.html#os.VfsLfs2	class os.VfsLfs2(block_dev, /, *, readsize=32, progsize=32, lookahead=32, mtime=True)
+os.VfsPosix	class	library/os.html#os.VfsPosix	class os.VfsPosix(root=None)
+os.chdir	function	library/os.html#os.chdir	os.chdir(path)
+os.dupterm	function	library/os.html#os.dupterm	os.dupterm(stream_object, index=0, /)
+os.dupterm_notify	function	library/os.html#os.dupterm_notify	os.dupterm_notify(obj_in, /)
+os.getcwd	function	library/os.html#os.getcwd	os.getcwd()
+os.ilistdir	function	library/os.html#os.ilistdir	os.ilistdir([dir])
+os.listdir	function	library/os.html#os.listdir	os.listdir([dir])
+os.mkdir	function	library/os.html#os.mkdir	os.mkdir(path)
+os.mount	function	library/os.html#os.mount	os.mount(fsobj, mount_point, /, *, readonly=False)
+os.remove	function	library/os.html#os.remove	os.remove(path)
+os.rename	function	library/os.html#os.rename	os.rename(old_path, new_path)
+os.rmdir	function	library/os.html#os.rmdir	os.rmdir(path)
+os.stat	function	library/os.html#os.stat	os.stat(path)
+os.statvfs	function	library/os.html#os.statvfs	os.statvfs(path)
+os.sync	function	library/os.html#os.sync	os.sync()
+os.umount	function	library/os.html#os.umount	os.umount(mount_point)
+os.uname	function	library/os.html#os.uname	os.uname()
+os.urandom	function	library/os.html#os.urandom	os.urandom(n)
+package	function	reference/manifest.html#package	package(package_path, files=None, base_path='.', opt=None)
+platform	module	library/platform.html#module-platform
+platform.libc_ver	function	library/platform.html#platform.libc_ver	platform.libc_ver()
+platform.platform	function	library/platform.html#platform.platform	platform.platform()
+platform.processor	function	library/platform.html#platform.processor	platform.processor()
+platform.python_compiler	function	library/platform.html#platform.python_compiler	platform.python_compiler()
+pyb	module	library/pyb.html#module-pyb
+pyb.ADC	class	library/pyb.ADC.html#pyb.ADC	class pyb.ADC(pin)
+pyb.ADC.read	method	library/pyb.ADC.html#pyb.ADC.read	ADC.read()
+pyb.ADC.read_timed	method	library/pyb.ADC.html#pyb.ADC.read_timed	ADC.read_timed(buf, timer)
+pyb.ADC.read_timed_multi	method	library/pyb.ADC.html#pyb.ADC.read_timed_multi	ADC.read_timed_multi((adcx, adcy, ...), (bufx, bufy, ...), timer)
+pyb.Accel	class	library/pyb.Accel.html#pyb.Accel	class pyb.Accel
+pyb.Accel.filtered_xyz	method	library/pyb.Accel.html#pyb.Accel.filtered_xyz	Accel.filtered_xyz()
+pyb.Accel.tilt	method	library/pyb.Accel.html#pyb.Accel.tilt	Accel.tilt()
+pyb.Accel.x	method	library/pyb.Accel.html#pyb.Accel.x	Accel.x()
+pyb.Accel.y	method	library/pyb.Accel.html#pyb.Accel.y	Accel.y()
+pyb.Accel.z	method	library/pyb.Accel.html#pyb.Accel.z	Accel.z()
+pyb.CAN	class	library/pyb.CAN.html#pyb.CAN	class pyb.CAN(bus, ...)
+pyb.CAN.BUS_OFF	data	library/pyb.CAN.html#pyb.CAN.BUS_OFF	CAN.BUS_OFF
+pyb.CAN.DUAL	data	library/pyb.CAN.html#pyb.CAN.DUAL	CAN.DUAL
+pyb.CAN.ERROR_ACTIVE	data	library/pyb.CAN.html#pyb.CAN.ERROR_ACTIVE	CAN.ERROR_ACTIVE
+pyb.CAN.ERROR_PASSIVE	data	library/pyb.CAN.html#pyb.CAN.ERROR_PASSIVE	CAN.ERROR_PASSIVE
+pyb.CAN.ERROR_WARNING	data	library/pyb.CAN.html#pyb.CAN.ERROR_WARNING	CAN.ERROR_WARNING
+pyb.CAN.LIST16	data	library/pyb.CAN.html#pyb.CAN.LIST16	CAN.LIST16
+pyb.CAN.LIST32	data	library/pyb.CAN.html#pyb.CAN.LIST32	CAN.LIST32
+pyb.CAN.LOOPBACK	data	library/pyb.CAN.html#pyb.CAN.LOOPBACK	CAN.LOOPBACK
+pyb.CAN.MASK	data	library/pyb.CAN.html#pyb.CAN.MASK	CAN.MASK
+pyb.CAN.MASK16	data	library/pyb.CAN.html#pyb.CAN.MASK16	CAN.MASK16
+pyb.CAN.MASK32	data	library/pyb.CAN.html#pyb.CAN.MASK32	CAN.MASK32
+pyb.CAN.NORMAL	data	library/pyb.CAN.html#pyb.CAN.NORMAL	CAN.NORMAL
+pyb.CAN.RANGE	data	library/pyb.CAN.html#pyb.CAN.RANGE	CAN.RANGE
+pyb.CAN.SILENT	data	library/pyb.CAN.html#pyb.CAN.SILENT	CAN.SILENT
+pyb.CAN.SILENT_LOOPBACK	data	library/pyb.CAN.html#pyb.CAN.SILENT_LOOPBACK	CAN.SILENT_LOOPBACK
+pyb.CAN.STOPPED	data	library/pyb.CAN.html#pyb.CAN.STOPPED	CAN.STOPPED
+pyb.CAN.any	method	library/pyb.CAN.html#pyb.CAN.any	CAN.any(fifo)
+pyb.CAN.clearfilter	method	library/pyb.CAN.html#pyb.CAN.clearfilter	CAN.clearfilter(bank, extframe=False)
+pyb.CAN.deinit	method	library/pyb.CAN.html#pyb.CAN.deinit	CAN.deinit()
+pyb.CAN.info	method	library/pyb.CAN.html#pyb.CAN.info	CAN.info([list])
+pyb.CAN.recv	method	library/pyb.CAN.html#pyb.CAN.recv	CAN.recv(fifo, list=None, *, timeout=5000)
+pyb.CAN.restart	method	library/pyb.CAN.html#pyb.CAN.restart	CAN.restart()
+pyb.CAN.rxcallback	method	library/pyb.CAN.html#pyb.CAN.rxcallback	CAN.rxcallback(fifo, fun)
+pyb.CAN.send	method	library/pyb.CAN.html#pyb.CAN.send	CAN.send(data, id, *, timeout=0, rtr=False, extframe=False, fdf=False, brs=False)
+pyb.CAN.setfilter	method	library/pyb.CAN.html#pyb.CAN.setfilter	CAN.setfilter(bank, mode, fifo, params, *, rtr, extframe=False)
+pyb.CAN.state	method	library/pyb.CAN.html#pyb.CAN.state	CAN.state()
+pyb.DAC	class	library/pyb.DAC.html#pyb.DAC	class pyb.DAC(port, bits=8, *, buffering=None)
+pyb.DAC.CIRCULAR	data	library/pyb.DAC.html#pyb.DAC.CIRCULAR	DAC.CIRCULAR
+pyb.DAC.NORMAL	data	library/pyb.DAC.html#pyb.DAC.NORMAL	DAC.NORMAL
+pyb.DAC.deinit	method	library/pyb.DAC.html#pyb.DAC.deinit	DAC.deinit()
+pyb.DAC.init	method	library/pyb.DAC.html#pyb.DAC.init	DAC.init(bits=8, *, buffering=None)
+pyb.DAC.noise	method	library/pyb.DAC.html#pyb.DAC.noise	DAC.noise(freq)
+pyb.DAC.triangle	method	library/pyb.DAC.html#pyb.DAC.triangle	DAC.triangle(freq)
+pyb.DAC.write	method	library/pyb.DAC.html#pyb.DAC.write	DAC.write(value)
+pyb.DAC.write_timed	method	library/pyb.DAC.html#pyb.DAC.write_timed	DAC.write_timed(data, freq, *, mode=DAC.NORMAL)
+pyb.ExtInt	class	library/pyb.ExtInt.html#pyb.ExtInt	class pyb.ExtInt(pin, mode, pull, callback)
+pyb.ExtInt.IRQ_FALLING	data	library/pyb.ExtInt.html#pyb.ExtInt.IRQ_FALLING	ExtInt.IRQ_FALLING
+pyb.ExtInt.IRQ_RISING	data	library/pyb.ExtInt.html#pyb.ExtInt.IRQ_RISING	ExtInt.IRQ_RISING
+pyb.ExtInt.IRQ_RISING_FALLING	data	library/pyb.ExtInt.html#pyb.ExtInt.IRQ_RISING_FALLING	ExtInt.IRQ_RISING_FALLING
+pyb.ExtInt.disable	method	library/pyb.ExtInt.html#pyb.ExtInt.disable	ExtInt.disable()
+pyb.ExtInt.enable	method	library/pyb.ExtInt.html#pyb.ExtInt.enable	ExtInt.enable()
+pyb.ExtInt.line	method	library/pyb.ExtInt.html#pyb.ExtInt.line	ExtInt.line()
+pyb.ExtInt.regs	method	library/pyb.ExtInt.html#pyb.ExtInt.regs	classmethod ExtInt.regs()
+pyb.ExtInt.swint	method	library/pyb.ExtInt.html#pyb.ExtInt.swint	ExtInt.swint()
+pyb.Flash	class	library/pyb.Flash.html#pyb.Flash	class pyb.Flash
+pyb.Flash.ioctl	method	library/pyb.Flash.html#pyb.Flash.ioctl	Flash.ioctl(cmd, arg)
+pyb.Flash.readblocks	method	library/pyb.Flash.html#pyb.Flash.readblocks	Flash.readblocks(block_num, buf)
+pyb.Flash.writeblocks	method	library/pyb.Flash.html#pyb.Flash.writeblocks	Flash.writeblocks(block_num, buf)
+pyb.I2C	class	library/pyb.I2C.html#pyb.I2C	class pyb.I2C(bus, ...)
+pyb.I2C.CONTROLLER	data	library/pyb.I2C.html#pyb.I2C.CONTROLLER	I2C.CONTROLLER
+pyb.I2C.PERIPHERAL	data	library/pyb.I2C.html#pyb.I2C.PERIPHERAL	I2C.PERIPHERAL
+pyb.I2C.deinit	method	library/pyb.I2C.html#pyb.I2C.deinit	I2C.deinit()
+pyb.I2C.init	method	library/pyb.I2C.html#pyb.I2C.init	I2C.init(mode, *, addr=0x12, baudrate=400000, gencall=False, dma=False)
+pyb.I2C.is_ready	method	library/pyb.I2C.html#pyb.I2C.is_ready	I2C.is_ready(addr)
+pyb.I2C.mem_read	method	library/pyb.I2C.html#pyb.I2C.mem_read	I2C.mem_read(data, addr, memaddr, *, timeout=5000, addr_size=8)
+pyb.I2C.mem_write	method	library/pyb.I2C.html#pyb.I2C.mem_write	I2C.mem_write(data, addr, memaddr, *, timeout=5000, addr_size=8)
+pyb.I2C.recv	method	library/pyb.I2C.html#pyb.I2C.recv	I2C.recv(recv, addr=0x00, *, timeout=5000)
+pyb.I2C.scan	method	library/pyb.I2C.html#pyb.I2C.scan	I2C.scan()
+pyb.I2C.send	method	library/pyb.I2C.html#pyb.I2C.send	I2C.send(send, addr=0x00, *, timeout=5000)
+pyb.LCD	class	library/pyb.LCD.html#pyb.LCD	class pyb.LCD(skin_position)
+pyb.LCD.command	method	library/pyb.LCD.html#pyb.LCD.command	LCD.command(instr_data, buf)
+pyb.LCD.contrast	method	library/pyb.LCD.html#pyb.LCD.contrast	LCD.contrast(value)
+pyb.LCD.fill	method	library/pyb.LCD.html#pyb.LCD.fill	LCD.fill(colour)
+pyb.LCD.get	method	library/pyb.LCD.html#pyb.LCD.get	LCD.get(x, y)
+pyb.LCD.light	method	library/pyb.LCD.html#pyb.LCD.light	LCD.light(value)
+pyb.LCD.pixel	method	library/pyb.LCD.html#pyb.LCD.pixel	LCD.pixel(x, y, colour)
+pyb.LCD.show	method	library/pyb.LCD.html#pyb.LCD.show	LCD.show()
+pyb.LCD.text	method	library/pyb.LCD.html#pyb.LCD.text	LCD.text(str, x, y, colour)
+pyb.LCD.write	method	library/pyb.LCD.html#pyb.LCD.write	LCD.write(str)
+pyb.LED	class	library/pyb.LED.html#pyb.LED	class pyb.LED(id)
+pyb.LED.intensity	method	library/pyb.LED.html#pyb.LED.intensity	LED.intensity([value])
+pyb.LED.off	method	library/pyb.LED.html#pyb.LED.off	LED.off()
+pyb.LED.on	method	library/pyb.LED.html#pyb.LED.on	LED.on()
+pyb.LED.toggle	method	library/pyb.LED.html#pyb.LED.toggle	LED.toggle()
+pyb.Pin	class	library/pyb.Pin.html#pyb.Pin	class pyb.Pin(id, ...)
+pyb.Pin.AF_OD	data	library/pyb.Pin.html#pyb.Pin.AF_OD	Pin.AF_OD
+pyb.Pin.AF_PP	data	library/pyb.Pin.html#pyb.Pin.AF_PP	Pin.AF_PP
+pyb.Pin.ALT	data	library/pyb.Pin.html#pyb.Pin.ALT	Pin.ALT
+pyb.Pin.ANALOG	data	library/pyb.Pin.html#pyb.Pin.ANALOG	Pin.ANALOG
+pyb.Pin.IN	data	library/pyb.Pin.html#pyb.Pin.IN	Pin.IN
+pyb.Pin.OUT_OD	data	library/pyb.Pin.html#pyb.Pin.OUT_OD	Pin.OUT_OD
+pyb.Pin.OUT_PP	data	library/pyb.Pin.html#pyb.Pin.OUT_PP	Pin.OUT_PP
+pyb.Pin.PULL_DOWN	data	library/pyb.Pin.html#pyb.Pin.PULL_DOWN	Pin.PULL_DOWN
+pyb.Pin.PULL_NONE	data	library/pyb.Pin.html#pyb.Pin.PULL_NONE	Pin.PULL_NONE
+pyb.Pin.PULL_UP	data	library/pyb.Pin.html#pyb.Pin.PULL_UP	Pin.PULL_UP
+pyb.Pin.__str__	method	library/pyb.Pin.html#pyb.Pin.__str__	Pin.__str__()
+pyb.Pin.af	method	library/pyb.Pin.html#pyb.Pin.af	Pin.af()
+pyb.Pin.af_list	method	library/pyb.Pin.html#pyb.Pin.af_list	Pin.af_list()
+pyb.Pin.debug	method	library/pyb.Pin.html#pyb.Pin.debug	classmethod Pin.debug([state])
+pyb.Pin.dict	method	library/pyb.Pin.html#pyb.Pin.dict	classmethod Pin.dict([dict])
+pyb.Pin.gpio	method	library/pyb.Pin.html#pyb.Pin.gpio	Pin.gpio()
+pyb.Pin.init	method	library/pyb.Pin.html#pyb.Pin.init	Pin.init(mode, pull=Pin.PULL_NONE, *, value=None, alt=-1)
+pyb.Pin.mapper	method	library/pyb.Pin.html#pyb.Pin.mapper	classmethod Pin.mapper([fun])
+pyb.Pin.mode	method	library/pyb.Pin.html#pyb.Pin.mode	Pin.mode()
+pyb.Pin.name	method	library/pyb.Pin.html#pyb.Pin.name	Pin.name()
+pyb.Pin.names	method	library/pyb.Pin.html#pyb.Pin.names	Pin.names()
+pyb.Pin.pin	method	library/pyb.Pin.html#pyb.Pin.pin	Pin.pin()
+pyb.Pin.port	method	library/pyb.Pin.html#pyb.Pin.port	Pin.port()
+pyb.Pin.pull	method	library/pyb.Pin.html#pyb.Pin.pull	Pin.pull()
+pyb.Pin.value	method	library/pyb.Pin.html#pyb.Pin.value	Pin.value([value])
+pyb.RTC	class	library/pyb.RTC.html#pyb.RTC	class pyb.RTC
+pyb.RTC.calibration	method	library/pyb.RTC.html#pyb.RTC.calibration	RTC.calibration(cal)
+pyb.RTC.datetime	method	library/pyb.RTC.html#pyb.RTC.datetime	RTC.datetime([datetimetuple])
+pyb.RTC.info	method	library/pyb.RTC.html#pyb.RTC.info	RTC.info()
+pyb.RTC.wakeup	method	library/pyb.RTC.html#pyb.RTC.wakeup	RTC.wakeup(timeout, callback=None)
+pyb.SPI	class	library/pyb.SPI.html#pyb.SPI	class pyb.SPI(bus, ...)
+pyb.SPI.CONTROLLER	data	library/pyb.SPI.html#pyb.SPI.CONTROLLER	SPI.CONTROLLER
+pyb.SPI.LSB	data	library/pyb.SPI.html#pyb.SPI.LSB	SPI.LSB
+pyb.SPI.MSB	data	library/pyb.SPI.html#pyb.SPI.MSB	SPI.MSB
+pyb.SPI.PERIPHERAL	data	library/pyb.SPI.html#pyb.SPI.PERIPHERAL	SPI.PERIPHERAL
+pyb.SPI.deinit	method	library/pyb.SPI.html#pyb.SPI.deinit	SPI.deinit()
+pyb.SPI.init	method	library/pyb.SPI.html#pyb.SPI.init	SPI.init(mode, baudrate=328125, *, prescaler=-1, polarity=1, phase=0, bits=8, firstbit=SPI.MSB, ti=False, crc=None)
+pyb.SPI.recv	method	library/pyb.SPI.html#pyb.SPI.recv	SPI.recv(recv, *, timeout=5000)
+pyb.SPI.send	method	library/pyb.SPI.html#pyb.SPI.send	SPI.send(send, *, timeout=5000)
+pyb.SPI.send_recv	method	library/pyb.SPI.html#pyb.SPI.send_recv	SPI.send_recv(send, recv=None, *, timeout=5000)
+pyb.Servo	class	library/pyb.Servo.html#pyb.Servo	class pyb.Servo(id)
+pyb.Servo.angle	method	library/pyb.Servo.html#pyb.Servo.angle	Servo.angle([angle, time=0])
+pyb.Servo.calibration	method	library/pyb.Servo.html#pyb.Servo.calibration	Servo.calibration([pulse_min, pulse_max, pulse_centre[, pulse_angle_90, pulse_speed_100]])
+pyb.Servo.pulse_width	method	library/pyb.Servo.html#pyb.Servo.pulse_width	Servo.pulse_width([value])
+pyb.Servo.speed	method	library/pyb.Servo.html#pyb.Servo.speed	Servo.speed([speed, time=0])
+pyb.Switch	class	library/pyb.Switch.html#pyb.Switch	class pyb.Switch
+pyb.Switch.__call__	method	library/pyb.Switch.html#pyb.Switch.__call__	Switch.__call__()
+pyb.Switch.callback	method	library/pyb.Switch.html#pyb.Switch.callback	Switch.callback(fun)
+pyb.Switch.value	method	library/pyb.Switch.html#pyb.Switch.value	Switch.value()
+pyb.Timer	class	library/pyb.Timer.html#pyb.Timer	class pyb.Timer(id, ...)
+pyb.Timer.BRK_HIGH	data	library/pyb.Timer.html#pyb.Timer.BRK_HIGH	Timer.BRK_HIGH
+pyb.Timer.BRK_LOW	data	library/pyb.Timer.html#pyb.Timer.BRK_LOW	Timer.BRK_LOW
+pyb.Timer.BRK_OFF	data	library/pyb.Timer.html#pyb.Timer.BRK_OFF	Timer.BRK_OFF
+pyb.Timer.CENTER	data	library/pyb.Timer.html#pyb.Timer.CENTER	Timer.CENTER
+pyb.Timer.DOWN	data	library/pyb.Timer.html#pyb.Timer.DOWN	Timer.DOWN
+pyb.Timer.UP	data	library/pyb.Timer.html#pyb.Timer.UP	Timer.UP
+pyb.Timer.callback	method	library/pyb.Timer.html#pyb.Timer.callback	Timer.callback(fun)
+pyb.Timer.channel	method	library/pyb.Timer.html#pyb.Timer.channel	Timer.channel(channel, mode, ...)
+pyb.Timer.counter	method	library/pyb.Timer.html#pyb.Timer.counter	Timer.counter([value])
+pyb.Timer.deinit	method	library/pyb.Timer.html#pyb.Timer.deinit	Timer.deinit()
+pyb.Timer.freq	method	library/pyb.Timer.html#pyb.Timer.freq	Timer.freq([value])
+pyb.Timer.init	method	library/pyb.Timer.html#pyb.Timer.init	Timer.init(*, freq, prescaler, period, mode=Timer.UP, div=1, callback=None, deadtime=0, brk=Timer.BRK_OFF, hard=True)
+pyb.Timer.period	method	library/pyb.Timer.html#pyb.Timer.period	Timer.period([value])
+pyb.Timer.prescaler	method	library/pyb.Timer.html#pyb.Timer.prescaler	Timer.prescaler([value])
+pyb.Timer.source_freq	method	library/pyb.Timer.html#pyb.Timer.source_freq	Timer.source_freq()
+pyb.UART	class	library/pyb.UART.html#pyb.UART	class pyb.UART(bus, ...)
+pyb.UART.CTS	data	library/pyb.UART.html#pyb.UART.CTS	UART.CTS
+pyb.UART.RTS	data	library/pyb.UART.html#pyb.UART.RTS	UART.RTS
+pyb.UART.any	method	library/pyb.UART.html#pyb.UART.any	UART.any()
+pyb.UART.deinit	method	library/pyb.UART.html#pyb.UART.deinit	UART.deinit()
+pyb.UART.init	method	library/pyb.UART.html#pyb.UART.init	UART.init(baudrate, bits=8, parity=None, stop=1, *, timeout=0, flow=0, timeout_char=0, read_buf_len=64)
+pyb.UART.read	method	library/pyb.UART.html#pyb.UART.read	UART.read([nbytes])
+pyb.UART.readchar	method	library/pyb.UART.html#pyb.UART.readchar	UART.readchar()
+pyb.UART.readinto	method	library/pyb.UART.html#pyb.UART.readinto	UART.readinto(buf[, nbytes])
+pyb.UART.readline	method	library/pyb.UART.html#pyb.UART.readline	UART.readline()
+pyb.UART.sendbreak	method	library/pyb.UART.html#pyb.UART.sendbreak	UART.sendbreak()
+pyb.UART.write	method	library/pyb.UART.html#pyb.UART.write	UART.write(buf)
+pyb.UART.writechar	method	library/pyb.UART.html#pyb.UART.writechar	UART.writechar(char)
+pyb.USB_HID	class	library/pyb.USB_HID.html#pyb.USB_HID	class pyb.USB_HID
+pyb.USB_HID.recv	method	library/pyb.USB_HID.html#pyb.USB_HID.recv	USB_HID.recv(data, *, timeout=5000)
+pyb.USB_HID.send	method	library/pyb.USB_HID.html#pyb.USB_HID.send	USB_HID.send(data)
+pyb.USB_VCP	class	library/pyb.USB_VCP.html#pyb.USB_VCP	class pyb.USB_VCP(id=0)
+pyb.USB_VCP.CTS	data	library/pyb.USB_VCP.html#pyb.USB_VCP.CTS	USB_VCP.CTS
+pyb.USB_VCP.IRQ_RX	data	library/pyb.USB_VCP.html#pyb.USB_VCP.IRQ_RX	USB_VCP.IRQ_RX
+pyb.USB_VCP.RTS	data	library/pyb.USB_VCP.html#pyb.USB_VCP.RTS	USB_VCP.RTS
+pyb.USB_VCP.any	method	library/pyb.USB_VCP.html#pyb.USB_VCP.any	USB_VCP.any()
+pyb.USB_VCP.close	method	library/pyb.USB_VCP.html#pyb.USB_VCP.close	USB_VCP.close()
+pyb.USB_VCP.init	method	library/pyb.USB_VCP.html#pyb.USB_VCP.init	USB_VCP.init(*, flow=-1)
+pyb.USB_VCP.irq	method	library/pyb.USB_VCP.html#pyb.USB_VCP.irq	USB_VCP.irq(handler=None, trigger=IRQ_RX, hard=False)
+pyb.USB_VCP.isconnected	method	library/pyb.USB_VCP.html#pyb.USB_VCP.isconnected	USB_VCP.isconnected()
+pyb.USB_VCP.read	method	library/pyb.USB_VCP.html#pyb.USB_VCP.read	USB_VCP.read([nbytes])
+pyb.USB_VCP.readinto	method	library/pyb.USB_VCP.html#pyb.USB_VCP.readinto	USB_VCP.readinto(buf[, maxlen])
+pyb.USB_VCP.readline	method	library/pyb.USB_VCP.html#pyb.USB_VCP.readline	USB_VCP.readline()
+pyb.USB_VCP.readlines	method	library/pyb.USB_VCP.html#pyb.USB_VCP.readlines	USB_VCP.readlines()
+pyb.USB_VCP.recv	method	library/pyb.USB_VCP.html#pyb.USB_VCP.recv	USB_VCP.recv(data, *, timeout=5000)
+pyb.USB_VCP.send	method	library/pyb.USB_VCP.html#pyb.USB_VCP.send	USB_VCP.send(data, *, timeout=5000)
+pyb.USB_VCP.setinterrupt	method	library/pyb.USB_VCP.html#pyb.USB_VCP.setinterrupt	USB_VCP.setinterrupt(chr)
+pyb.USB_VCP.write	method	library/pyb.USB_VCP.html#pyb.USB_VCP.write	USB_VCP.write(buf)
+pyb.bootloader	function	library/pyb.html#pyb.bootloader	pyb.bootloader()
+pyb.delay	function	library/pyb.html#pyb.delay	pyb.delay(ms)
+pyb.disable_irq	function	library/pyb.html#pyb.disable_irq	pyb.disable_irq()
+pyb.elapsed_micros	function	library/pyb.html#pyb.elapsed_micros	pyb.elapsed_micros(start)
+pyb.elapsed_millis	function	library/pyb.html#pyb.elapsed_millis	pyb.elapsed_millis(start)
+pyb.enable_irq	function	library/pyb.html#pyb.enable_irq	pyb.enable_irq(state=True)
+pyb.fault_debug	function	library/pyb.html#pyb.fault_debug	pyb.fault_debug(value)
+pyb.freq	function	library/pyb.html#pyb.freq	pyb.freq([sysclk[, hclk[, pclk1[, pclk2]]]])
+pyb.hard_reset	function	library/pyb.html#pyb.hard_reset	pyb.hard_reset()
+pyb.have_cdc	function	library/pyb.html#pyb.have_cdc	pyb.have_cdc()
+pyb.hid	function	library/pyb.html#pyb.hid	pyb.hid((buttons, x, y, z))
+pyb.info	function	library/pyb.html#pyb.info	pyb.info([dump_alloc_table])
+pyb.main	function	library/pyb.html#pyb.main	pyb.main(filename)
+pyb.micros	function	library/pyb.html#pyb.micros	pyb.micros()
+pyb.millis	function	library/pyb.html#pyb.millis	pyb.millis()
+pyb.mount	function	library/pyb.html#pyb.mount	pyb.mount(device, mountpoint, *, readonly=False, mkfs=False)
+pyb.pinaf.__str__	method	library/pyb.Pin.html#pyb.pinaf.__str__	pinaf.__str__()
+pyb.pinaf.index	method	library/pyb.Pin.html#pyb.pinaf.index	pinaf.index()
+pyb.pinaf.name	method	library/pyb.Pin.html#pyb.pinaf.name	pinaf.name()
+pyb.pinaf.reg	method	library/pyb.Pin.html#pyb.pinaf.reg	pinaf.reg()
+pyb.pyb.hid_keyboard	data	library/pyb.html#pyb.pyb.hid_keyboard	pyb.hid_keyboard
+pyb.pyb.hid_mouse	data	library/pyb.html#pyb.pyb.hid_mouse	pyb.hid_mouse
+pyb.repl_uart	function	library/pyb.html#pyb.repl_uart	pyb.repl_uart(uart)
+pyb.rng	function	library/pyb.html#pyb.rng	pyb.rng()
+pyb.standby	function	library/pyb.html#pyb.standby	pyb.standby()
+pyb.stop	function	library/pyb.html#pyb.stop	pyb.stop()
+pyb.sync	function	library/pyb.html#pyb.sync	pyb.sync()
+pyb.timerchannel.callback	method	library/pyb.Timer.html#pyb.timerchannel.callback	timerchannel.callback(fun)
+pyb.timerchannel.capture	method	library/pyb.Timer.html#pyb.timerchannel.capture	timerchannel.capture([value])
+pyb.timerchannel.compare	method	library/pyb.Timer.html#pyb.timerchannel.compare	timerchannel.compare([value])
+pyb.timerchannel.pulse_width	method	library/pyb.Timer.html#pyb.timerchannel.pulse_width	timerchannel.pulse_width([value])
+pyb.timerchannel.pulse_width_ns	method	library/pyb.Timer.html#pyb.timerchannel.pulse_width_ns	timerchannel.pulse_width_ns([value])
+pyb.timerchannel.pulse_width_percent	method	library/pyb.Timer.html#pyb.timerchannel.pulse_width_percent	timerchannel.pulse_width_percent([value])
+pyb.timerchannel.pulse_width_us	method	library/pyb.Timer.html#pyb.timerchannel.pulse_width_us	timerchannel.pulse_width_us([value])
+pyb.udelay	function	library/pyb.html#pyb.udelay	pyb.udelay(us)
+pyb.unique_id	function	library/pyb.html#pyb.unique_id	pyb.unique_id()
+pyb.usb_mode	function	library/pyb.html#pyb.usb_mode	pyb.usb_mode([modestr, ]port=-1, vid=0xf055, pid=-1, msc=(), hid=pyb.hid_mouse, high_speed=False)
+pyb.wfi	function	library/pyb.html#pyb.wfi	pyb.wfi()
+random	module	library/random.html#module-random
+random.choice	function	library/random.html#random.choice	random.choice(sequence)
+random.getrandbits	function	library/random.html#random.getrandbits	random.getrandbits(n)
+random.randint	function	library/random.html#random.randint	random.randint(a, b)
+random.random	function	library/random.html#random.random	random.random()
+random.randrange	function	library/random.html#random.randrange	random.randrange(stop)
+random.seed	function	library/random.html#random.seed	random.seed(n=None, /)
+random.uniform	function	library/random.html#random.uniform	random.uniform(a, b)
+re	module	library/re.html#module-re
+re.DEBUG	data	library/re.html#re.DEBUG	re.DEBUG
+re.compile	function	library/re.html#re.compile	re.compile(regex_str[, flags])
+re.match	function	library/re.html#re.match	re.match(regex_str, string)
+re.match.end	method	library/re.html#re.match.end	match.end([index])
+re.match.group	method	library/re.html#re.match.group	match.group(index)
+re.match.groups	method	library/re.html#re.match.groups	match.groups()
+re.match.span	method	library/re.html#re.match.span	match.span([index])
+re.match.start	method	library/re.html#re.match.start	match.start([index])
+re.regex.match	method	library/re.html#re.regex.match	regex.match(string[, pos[, endpos]])
+re.regex.search	method	library/re.html#re.regex.search	regex.search(string[, pos[, endpos]])
+re.regex.split	method	library/re.html#re.regex.split	regex.split(string, max_split=-1, /)
+re.regex.sub	method	library/re.html#re.regex.sub	regex.sub(replace, string, count=0, flags=0, /)
+re.search	function	library/re.html#re.search	re.search(regex_str, string)
+re.sub	function	library/re.html#re.sub	re.sub(regex_str, replace, string, count=0, flags=0, /)
+read_timed	method	samd/quickref.html#read_timed	read_timed(data, freq)
+read_u16	method	samd/quickref.html#read_u16	read_u16()
+require	function	reference/manifest.html#require	require(name, library=None)
+rp2	module	library/rp2.html#module-rp2
+rp2.DMA	class	library/rp2.DMA.html#rp2.DMA	class rp2.DMA
+rp2.DMA.active	method	library/rp2.DMA.html#rp2.DMA.active	DMA.active([value])
+rp2.DMA.channel	attribute	library/rp2.DMA.html#rp2.DMA.channel	DMA.channel
+rp2.DMA.close	method	library/rp2.DMA.html#rp2.DMA.close	DMA.close()
+rp2.DMA.config	method	library/rp2.DMA.html#rp2.DMA.config	DMA.config(read=None, write=None, count=None, ctrl=None, trigger=False)
+rp2.DMA.count	attribute	library/rp2.DMA.html#rp2.DMA.count	DMA.count
+rp2.DMA.ctrl	attribute	library/rp2.DMA.html#rp2.DMA.ctrl	DMA.ctrl
+rp2.DMA.irq	method	library/rp2.DMA.html#rp2.DMA.irq	DMA.irq(handler=None, hard=False)
+rp2.DMA.pack_ctrl	method	library/rp2.DMA.html#rp2.DMA.pack_ctrl	DMA.pack_ctrl(default=None, **kwargs)
+rp2.DMA.read	attribute	library/rp2.DMA.html#rp2.DMA.read	DMA.read
+rp2.DMA.registers	attribute	library/rp2.DMA.html#rp2.DMA.registers	DMA.registers
+rp2.DMA.unpack_ctrl	method	library/rp2.DMA.html#rp2.DMA.unpack_ctrl	DMA.unpack_ctrl(value)
+rp2.DMA.write	attribute	library/rp2.DMA.html#rp2.DMA.write	DMA.write
+rp2.DMATimer	class	library/rp2.DMA.html#rp2.DMATimer	class rp2.DMATimer(timer_id=None, *, freq=None, ratio=None)
+rp2.DMATimer.close	method	library/rp2.DMA.html#rp2.DMATimer.close	DMATimer.close()
+rp2.DMATimer.freq	attribute	library/rp2.DMA.html#rp2.DMATimer.freq	DMATimer.freq
+rp2.DMATimer.ratio	attribute	library/rp2.DMA.html#rp2.DMATimer.ratio	DMATimer.ratio
+rp2.Flash	class	library/rp2.Flash.html#rp2.Flash	class rp2.Flash
+rp2.Flash.ioctl	method	library/rp2.Flash.html#rp2.Flash.ioctl	Flash.ioctl(cmd, arg)
+rp2.Flash.readblocks	method	library/rp2.Flash.html#rp2.Flash.readblocks	Flash.readblocks(block_num, buf)
+rp2.Flash.writeblocks	method	library/rp2.Flash.html#rp2.Flash.writeblocks	Flash.writeblocks(block_num, buf)
+rp2.PIO	class	library/rp2.PIO.html#rp2.PIO	class rp2.PIO(id)
+rp2.PIO.IN_HIGH	data	library/rp2.PIO.html#rp2.PIO.IN_HIGH	PIO.IN_HIGH
+rp2.PIO.IN_LOW	data	library/rp2.PIO.html#rp2.PIO.IN_LOW	PIO.IN_LOW
+rp2.PIO.IRQ_SM0	data	library/rp2.PIO.html#rp2.PIO.IRQ_SM0	PIO.IRQ_SM0
+rp2.PIO.IRQ_SM1	data	library/rp2.PIO.html#rp2.PIO.IRQ_SM1	PIO.IRQ_SM1
+rp2.PIO.IRQ_SM2	data	library/rp2.PIO.html#rp2.PIO.IRQ_SM2	PIO.IRQ_SM2
+rp2.PIO.IRQ_SM3	data	library/rp2.PIO.html#rp2.PIO.IRQ_SM3	PIO.IRQ_SM3
+rp2.PIO.JOIN_NONE	data	library/rp2.PIO.html#rp2.PIO.JOIN_NONE	PIO.JOIN_NONE
+rp2.PIO.JOIN_RX	data	library/rp2.PIO.html#rp2.PIO.JOIN_RX	PIO.JOIN_RX
+rp2.PIO.JOIN_TX	data	library/rp2.PIO.html#rp2.PIO.JOIN_TX	PIO.JOIN_TX
+rp2.PIO.OUT_HIGH	data	library/rp2.PIO.html#rp2.PIO.OUT_HIGH	PIO.OUT_HIGH
+rp2.PIO.OUT_LOW	data	library/rp2.PIO.html#rp2.PIO.OUT_LOW	PIO.OUT_LOW
+rp2.PIO.SHIFT_LEFT	data	library/rp2.PIO.html#rp2.PIO.SHIFT_LEFT	PIO.SHIFT_LEFT
+rp2.PIO.SHIFT_RIGHT	data	library/rp2.PIO.html#rp2.PIO.SHIFT_RIGHT	PIO.SHIFT_RIGHT
+rp2.PIO.add_program	method	library/rp2.PIO.html#rp2.PIO.add_program	PIO.add_program(program)
+rp2.PIO.gpio_base	method	library/rp2.PIO.html#rp2.PIO.gpio_base	PIO.gpio_base([base])
+rp2.PIO.irq	method	library/rp2.PIO.html#rp2.PIO.irq	PIO.irq(handler=None, trigger=IRQ_SM0 | IRQ_SM1 | IRQ_SM2 | IRQ_SM3, hard=False)
+rp2.PIO.remove_program	method	library/rp2.PIO.html#rp2.PIO.remove_program	PIO.remove_program([program])
+rp2.PIO.state_machine	method	library/rp2.PIO.html#rp2.PIO.state_machine	PIO.state_machine(id[, program, ...])
+rp2.PIOASMError	class	library/rp2.html#rp2.PIOASMError	class rp2.PIOASMError
+rp2.StateMachine	class	library/rp2.StateMachine.html#rp2.StateMachine	class rp2.StateMachine(id[, program, ...])
+rp2.StateMachine.active	method	library/rp2.StateMachine.html#rp2.StateMachine.active	StateMachine.active([value])
+rp2.StateMachine.exec	method	library/rp2.StateMachine.html#rp2.StateMachine.exec	StateMachine.exec(instr)
+rp2.StateMachine.get	method	library/rp2.StateMachine.html#rp2.StateMachine.get	StateMachine.get(buf=None, shift=0)
+rp2.StateMachine.init	method	library/rp2.StateMachine.html#rp2.StateMachine.init	StateMachine.init(program, freq=-1, *, in_base=None, out_base=None, set_base=None, jmp_pin=None, sideset_base=None, in_shiftdir=None, out_shiftdir=None, push_thresh=None, pull_thresh=None)
+rp2.StateMachine.irq	method	library/rp2.StateMachine.html#rp2.StateMachine.irq	StateMachine.irq(handler=None, trigger=0 | 1, hard=False)
+rp2.StateMachine.put	method	library/rp2.StateMachine.html#rp2.StateMachine.put	StateMachine.put(value, shift=0)
+rp2.StateMachine.restart	method	library/rp2.StateMachine.html#rp2.StateMachine.restart	StateMachine.restart()
+rp2.StateMachine.rx_fifo	method	library/rp2.StateMachine.html#rp2.StateMachine.rx_fifo	StateMachine.rx_fifo()
+rp2.StateMachine.tx_fifo	method	library/rp2.StateMachine.html#rp2.StateMachine.tx_fifo	StateMachine.tx_fifo()
+rp2.asm_pio	function	library/rp2.html#rp2.asm_pio	rp2.asm_pio(*, out_init=None, set_init=None, sideset_init=None, side_pindir=False, in_shiftdir=PIO.SHIFT_LEFT, out_shiftdir=PIO.SHIFT_LEFT, autopush=False, autopull=False, push_thresh=32, pull_thresh=32, fifo_join=PIO.JOIN_NONE, origin=-1)
+rp2.asm_pio_encode	function	library/rp2.html#rp2.asm_pio_encode	rp2.asm_pio_encode(instr, sideset_count, sideset_opt=False)
+rp2.bootsel_button	function	library/rp2.html#rp2.bootsel_button	rp2.bootsel_button()
+select	module	library/select.html#module-select
+select.poll	function	library/select.html#select.poll	select.poll()
+select.poll.ipoll	method	library/select.html#select.poll.ipoll	poll.ipoll(timeout=-1, flags=0, /)
+select.poll.modify	method	library/select.html#select.poll.modify	poll.modify(obj, eventmask)
+select.poll.poll	method	library/select.html#select.poll.poll	poll.poll(timeout=-1, /)
+select.poll.register	method	library/select.html#select.poll.register	poll.register(obj[, eventmask])
+select.poll.unregister	method	library/select.html#select.poll.unregister	poll.unregister(obj)
+select.select	function	library/select.html#select.select	select.select(rlist, wlist, xlist[, timeout])
+server.deinit	method	wipy/general.html#server.deinit	server.deinit()
+server.init	method	wipy/general.html#server.init	server.init(*, login=('micro', 'python'), timeout=300)
+server.isrunning	method	wipy/general.html#server.isrunning	server.isrunning()
+server.timeout	method	wipy/general.html#server.timeout	server.timeout([timeout_in_seconds])
+socket	module	library/socket.html#module-socket
+socket.AF_INET	data	library/socket.html#socket.AF_INET	socket.AF_INET
+socket.AF_INET6	data	library/socket.html#socket.AF_INET6	socket.AF_INET6
+socket.IPPROTO_SEC	data	library/socket.html#socket.IPPROTO_SEC	socket.IPPROTO_SEC
+socket.IPPROTO_TCP	data	library/socket.html#socket.IPPROTO_TCP	socket.IPPROTO_TCP
+socket.IPPROTO_UDP	data	library/socket.html#socket.IPPROTO_UDP	socket.IPPROTO_UDP
+socket.SOCK_DGRAM	data	library/socket.html#socket.SOCK_DGRAM	socket.SOCK_DGRAM
+socket.SOCK_STREAM	data	library/socket.html#socket.SOCK_STREAM	socket.SOCK_STREAM
+socket.getaddrinfo	function	library/socket.html#socket.getaddrinfo	socket.getaddrinfo(host, port, af=0, type=0, proto=0, flags=0, /)
+socket.inet_ntop	function	library/socket.html#socket.inet_ntop	socket.inet_ntop(af, bin_addr)
+socket.inet_pton	function	library/socket.html#socket.inet_pton	socket.inet_pton(af, txt_addr)
+socket.socket	class	library/socket.html#socket.socket	class socket.socket(af=AF_INET, type=SOCK_STREAM, proto=IPPROTO_TCP, /)
+socket.socket.accept	method	library/socket.html#socket.socket.accept	socket.accept()
+socket.socket.bind	method	library/socket.html#socket.socket.bind	socket.bind(address)
+socket.socket.close	method	library/socket.html#socket.socket.close	socket.close()
+socket.socket.connect	method	library/socket.html#socket.socket.connect	socket.connect(address)
+socket.socket.error	exception	library/socket.html#socket.socket.error	exception socket.error
+socket.socket.listen	method	library/socket.html#socket.socket.listen	socket.listen([backlog])
+socket.socket.makefile	method	library/socket.html#socket.socket.makefile	socket.makefile(mode='rb', buffering=0, /)
+socket.socket.read	method	library/socket.html#socket.socket.read	socket.read([size])
+socket.socket.readinto	method	library/socket.html#socket.socket.readinto	socket.readinto(buf[, nbytes])
+socket.socket.readline	method	library/socket.html#socket.socket.readline	socket.readline()
+socket.socket.recv	method	library/socket.html#socket.socket.recv	socket.recv(bufsize[, flags])
+socket.socket.recvfrom	method	library/socket.html#socket.socket.recvfrom	socket.recvfrom(bufsize[, flags])
+socket.socket.send	method	library/socket.html#socket.socket.send	socket.send(bytes)
+socket.socket.sendall	method	library/socket.html#socket.socket.sendall	socket.sendall(bytes)
+socket.socket.sendto	method	library/socket.html#socket.socket.sendto	socket.sendto(bytes, address)
+socket.socket.setblocking	method	library/socket.html#socket.socket.setblocking	socket.setblocking(flag)
+socket.socket.setsockopt	method	library/socket.html#socket.socket.setsockopt	socket.setsockopt(level, optname, value)
+socket.socket.settimeout	method	library/socket.html#socket.socket.settimeout	socket.settimeout(value)
+socket.socket.write	method	library/socket.html#socket.socket.write	socket.write(buf)
+ssl	module	library/ssl.html#module-ssl
+ssl.SSLContext	class	library/ssl.html#ssl.SSLContext	class ssl.SSLContext(protocol, /)
+ssl.SSLContext.get_ciphers	method	library/ssl.html#ssl.SSLContext.get_ciphers	SSLContext.get_ciphers()
+ssl.SSLContext.load_cert_chain	method	library/ssl.html#ssl.SSLContext.load_cert_chain	SSLContext.load_cert_chain(certfile, keyfile)
+ssl.SSLContext.load_verify_locations	method	library/ssl.html#ssl.SSLContext.load_verify_locations	SSLContext.load_verify_locations(cafile=None, cadata=None)
+ssl.SSLContext.psk_identity	attribute	library/ssl.html#ssl.SSLContext.psk_identity	SSLContext.psk_identity
+ssl.SSLContext.psk_key	attribute	library/ssl.html#ssl.SSLContext.psk_key	SSLContext.psk_key
+ssl.SSLContext.server_psk_keys	attribute	library/ssl.html#ssl.SSLContext.server_psk_keys	SSLContext.server_psk_keys
+ssl.SSLContext.set_ciphers	method	library/ssl.html#ssl.SSLContext.set_ciphers	SSLContext.set_ciphers(ciphers)
+ssl.SSLContext.verify_mode	attribute	library/ssl.html#ssl.SSLContext.verify_mode	SSLContext.verify_mode
+ssl.SSLContext.wrap_socket	method	library/ssl.html#ssl.SSLContext.wrap_socket	SSLContext.wrap_socket(sock, *, server_side=False, do_handshake_on_connect=True, server_hostname=None, client_id=None)
+ssl.ssl.CERT_NONE	data	library/ssl.html#ssl.ssl.CERT_NONE	ssl.CERT_NONE
+ssl.ssl.CERT_OPTIONAL	data	library/ssl.html#ssl.ssl.CERT_OPTIONAL	ssl.CERT_OPTIONAL
+ssl.ssl.CERT_REQUIRED	data	library/ssl.html#ssl.ssl.CERT_REQUIRED	ssl.CERT_REQUIRED
+ssl.ssl.PROTOCOL_DTLS_CLIENT	data	library/ssl.html#ssl.ssl.PROTOCOL_DTLS_CLIENT	ssl.PROTOCOL_DTLS_CLIENT(when DTLS support is enabled)
+ssl.ssl.PROTOCOL_DTLS_SERVER	data	library/ssl.html#ssl.ssl.PROTOCOL_DTLS_SERVER	ssl.PROTOCOL_DTLS_SERVER(when DTLS support is enabled)
+ssl.ssl.PROTOCOL_TLS_CLIENT	data	library/ssl.html#ssl.ssl.PROTOCOL_TLS_CLIENT	ssl.PROTOCOL_TLS_CLIENT
+ssl.ssl.PROTOCOL_TLS_SERVER	data	library/ssl.html#ssl.ssl.PROTOCOL_TLS_SERVER	ssl.PROTOCOL_TLS_SERVER
+ssl.ssl.SSLError	data	library/ssl.html#ssl.ssl.SSLError	ssl.SSLError
+ssl.ssl.wrap_socket	function	library/ssl.html#ssl.ssl.wrap_socket	ssl.wrap_socket(sock, server_side=False, key=None, cert=None, cert_reqs=CERT_NONE, cadata=None, server_hostname=None, do_handshake=True)
+stm	module	library/stm.html#module-stm
+stm.GPIOA	data	library/stm.html#stm.GPIOA	stm.GPIOA
+stm.GPIOB	data	library/stm.html#stm.GPIOB	stm.GPIOB
+stm.GPIO_BSRR	data	library/stm.html#stm.GPIO_BSRR	stm.GPIO_BSRR
+stm.GPIO_IDR	data	library/stm.html#stm.GPIO_IDR	stm.GPIO_IDR
+stm.GPIO_ODR	data	library/stm.html#stm.GPIO_ODR	stm.GPIO_ODR
+stm.mem16	data	library/stm.html#stm.mem16	stm.mem16
+stm.mem32	data	library/stm.html#stm.mem32	stm.mem32
+stm.mem8	data	library/stm.html#stm.mem8	stm.mem8
+stm.rfcore_fw_version	function	library/stm.html#stm.rfcore_fw_version	stm.rfcore_fw_version(id)
+stm.rfcore_status	function	library/stm.html#stm.rfcore_status	stm.rfcore_status()
+stm.rfcore_sys_hci	function	library/stm.html#stm.rfcore_sys_hci	stm.rfcore_sys_hci(ogf, ocf, data, timeout_ms=0)
+stm.subghz_cs	function	library/stm.html#stm.subghz_cs	stm.subghz_cs(level)
+stm.subghz_irq	function	library/stm.html#stm.subghz_irq	stm.subghz_irq(handler)
+stm.subghz_is_busy	function	library/stm.html#stm.subghz_is_busy	stm.subghz_is_busy()
+string.templatelib	module	library/string.templatelib.html#module-string.templatelib
+string.templatelib.Interpolation	class	library/string.templatelib.html#string.templatelib.Interpolation	class string.templatelib.Interpolation(value, expression='', conversion=None, format_spec='')
+string.templatelib.Interpolation.conversion	attribute	library/string.templatelib.html#string.templatelib.Interpolation.conversion	conversion
+string.templatelib.Interpolation.expression	attribute	library/string.templatelib.html#string.templatelib.Interpolation.expression	expression
+string.templatelib.Interpolation.format_spec	attribute	library/string.templatelib.html#string.templatelib.Interpolation.format_spec	format_spec
+string.templatelib.Interpolation.value	attribute	library/string.templatelib.html#string.templatelib.Interpolation.value	value
+string.templatelib.Template	class	library/string.templatelib.html#string.templatelib.Template	class string.templatelib.Template(*args)
+string.templatelib.Template.__add__	method	library/string.templatelib.html#string.templatelib.Template.__add__	__add__(other)
+string.templatelib.Template.__iter__	method	library/string.templatelib.html#string.templatelib.Template.__iter__	__iter__()
+string.templatelib.Template.interpolations	attribute	library/string.templatelib.html#string.templatelib.Template.interpolations	interpolations
+string.templatelib.Template.strings	attribute	library/string.templatelib.html#string.templatelib.Template.strings	strings
+string.templatelib.Template.values	attribute	library/string.templatelib.html#string.templatelib.Template.values	values
+struct	module	library/struct.html#module-struct
+struct.calcsize	function	library/struct.html#struct.calcsize	struct.calcsize(fmt)
+struct.pack	function	library/struct.html#struct.pack	struct.pack(fmt, v1, v2, ...)
+struct.pack_into	function	library/struct.html#struct.pack_into	struct.pack_into(fmt, buffer, offset, v1, v2, ...)
+struct.unpack	function	library/struct.html#struct.unpack	struct.unpack(fmt, data)
+struct.unpack_from	function	library/struct.html#struct.unpack_from	struct.unpack_from(fmt, data, offset=0, /)
+sys	module	library/sys.html#module-sys
+sys.argv	data	library/sys.html#sys.argv	sys.argv
+sys.atexit	function	library/sys.html#sys.atexit	sys.atexit(func)
+sys.byteorder	data	library/sys.html#sys.byteorder	sys.byteorder
+sys.exit	function	library/sys.html#sys.exit	sys.exit(retval=0, /)
+sys.implementation	data	library/sys.html#sys.implementation	sys.implementation
+sys.maxsize	data	library/sys.html#sys.maxsize	sys.maxsize
+sys.modules	data	library/sys.html#sys.modules	sys.modules
+sys.path	data	library/sys.html#sys.path	sys.path
+sys.platform	data	library/sys.html#sys.platform	sys.platform
+sys.print_exception	function	library/sys.html#sys.print_exception	sys.print_exception(exc, file=sys.stdout, /)
+sys.ps1	data	library/sys.html#sys.ps1	sys.ps1
+sys.ps2	data	library/sys.html#sys.ps2	sys.ps2
+sys.settrace	function	library/sys.html#sys.settrace	sys.settrace(tracefunc)
+sys.stderr	data	library/sys.html#sys.stderr	sys.stderr
+sys.stdin	data	library/sys.html#sys.stdin	sys.stdin
+sys.stdout	data	library/sys.html#sys.stdout	sys.stdout
+sys.tracebacklimit	data	library/sys.html#sys.tracebacklimit	sys.tracebacklimit
+sys.version	data	library/sys.html#sys.version	sys.version
+sys.version_info	data	library/sys.html#sys.version_info	sys.version_info
+time	module	library/time.html#module-time
+time.gmtime	function	library/time.html#time.gmtime	time.gmtime([secs])
+time.localtime	function	library/time.html#time.localtime	time.localtime([secs])
+time.mktime	function	library/time.html#time.mktime	time.mktime(date_time_tuple)
+time.sleep	function	library/time.html#time.sleep	time.sleep(seconds)
+time.sleep_ms	function	library/time.html#time.sleep_ms	time.sleep_ms(ms)
+time.sleep_us	function	library/time.html#time.sleep_us	time.sleep_us(us)
+time.ticks_add	function	library/time.html#time.ticks_add	time.ticks_add(ticks, delta)
+time.ticks_cpu	function	library/time.html#time.ticks_cpu	time.ticks_cpu()
+time.ticks_diff	function	library/time.html#time.ticks_diff	time.ticks_diff(ticks1, ticks2)
+time.ticks_ms	function	library/time.html#time.ticks_ms	time.ticks_ms()
+time.ticks_us	function	library/time.html#time.ticks_us	time.ticks_us()
+time.time	function	library/time.html#time.time	time.time()
+time.time_ns	function	library/time.html#time.time_ns	time.time_ns()
+uctypes	module	library/uctypes.html#module-uctypes
+uctypes.ARRAY	data	library/uctypes.html#uctypes.ARRAY	uctypes.ARRAY
+uctypes.BIG_ENDIAN	data	library/uctypes.html#uctypes.BIG_ENDIAN	uctypes.BIG_ENDIAN
+uctypes.FLOAT32	data	library/uctypes.html#uctypes.FLOAT32	uctypes.FLOAT32
+uctypes.FLOAT64	data	library/uctypes.html#uctypes.FLOAT64	uctypes.FLOAT64
+uctypes.INT16	data	library/uctypes.html#uctypes.INT16	uctypes.INT16
+uctypes.INT32	data	library/uctypes.html#uctypes.INT32	uctypes.INT32
+uctypes.INT64	data	library/uctypes.html#uctypes.INT64	uctypes.INT64
+uctypes.INT8	data	library/uctypes.html#uctypes.INT8	uctypes.INT8
+uctypes.LITTLE_ENDIAN	data	library/uctypes.html#uctypes.LITTLE_ENDIAN	uctypes.LITTLE_ENDIAN
+uctypes.NATIVE	data	library/uctypes.html#uctypes.NATIVE	uctypes.NATIVE
+uctypes.PTR	data	library/uctypes.html#uctypes.PTR	uctypes.PTR
+uctypes.UINT16	data	library/uctypes.html#uctypes.UINT16	uctypes.UINT16
+uctypes.UINT32	data	library/uctypes.html#uctypes.UINT32	uctypes.UINT32
+uctypes.UINT64	data	library/uctypes.html#uctypes.UINT64	uctypes.UINT64
+uctypes.UINT8	data	library/uctypes.html#uctypes.UINT8	uctypes.UINT8
+uctypes.VOID	data	library/uctypes.html#uctypes.VOID	uctypes.VOID
+uctypes.addressof	function	library/uctypes.html#uctypes.addressof	uctypes.addressof(obj)
+uctypes.bytearray_at	function	library/uctypes.html#uctypes.bytearray_at	uctypes.bytearray_at(addr, size)
+uctypes.bytes_at	function	library/uctypes.html#uctypes.bytes_at	uctypes.bytes_at(addr, size)
+uctypes.sizeof	function	library/uctypes.html#uctypes.sizeof	uctypes.sizeof(struct, layout_type=NATIVE, /)
+uctypes.struct	class	library/uctypes.html#uctypes.struct	class uctypes.struct(addr, descriptor, layout_type=NATIVE, /)
+unmount	function	wipy/general.html#unmount	unmount(path)
+vfs	module	library/vfs.html#module-vfs
+vfs.AbstractBlockDev	class	library/vfs.html#vfs.AbstractBlockDev	class vfs.AbstractBlockDev(...)
+vfs.AbstractBlockDev.ioctl	method	library/vfs.html#vfs.AbstractBlockDev.ioctl	ioctl(op, arg)
+vfs.AbstractBlockDev.readblocks	method	library/vfs.html#vfs.AbstractBlockDev.readblocks	readblocks(block_num, buf)
+vfs.AbstractBlockDev.writeblocks	method	library/vfs.html#vfs.AbstractBlockDev.writeblocks	writeblocks(block_num, buf)
+vfs.VfsFat	class	library/vfs.html#vfs.VfsFat	class vfs.VfsFat(block_dev)
+vfs.VfsFat.mkfs	method	library/vfs.html#vfs.VfsFat.mkfs	static mkfs(block_dev)
+vfs.VfsLfs1	class	library/vfs.html#vfs.VfsLfs1	class vfs.VfsLfs1(block_dev, /, *, readsize=32, progsize=32, lookahead=32)
+vfs.VfsLfs1.mkfs	method	library/vfs.html#vfs.VfsLfs1.mkfs	static mkfs(block_dev, /, *, readsize=32, progsize=32, lookahead=32)
+vfs.VfsLfs2	class	library/vfs.html#vfs.VfsLfs2	class vfs.VfsLfs2(block_dev, /, *, readsize=32, progsize=32, lookahead=32, mtime=True)
+vfs.VfsLfs2.mkfs	method	library/vfs.html#vfs.VfsLfs2.mkfs	static mkfs(block_dev, /, *, readsize=32, progsize=32, lookahead=32)
+vfs.VfsPosix	class	library/vfs.html#vfs.VfsPosix	class vfs.VfsPosix(root=None)
+vfs.VfsRom	class	library/vfs.html#vfs.VfsRom	class vfs.VfsRom(buffer)
+vfs.VfsRom.chdir	method	library/vfs.html#vfs.VfsRom.chdir	chdir(path)
+vfs.VfsRom.open	method	library/vfs.html#vfs.VfsRom.open	open(path, mode)
+vfs.VfsRom.statvfs	method	library/vfs.html#vfs.VfsRom.statvfs	statvfs(path)
+vfs.mount	function	library/vfs.html#vfs.mount	vfs.mount(fsobj, mount_point, /, *, readonly=False)
+vfs.rom_ioctl	function	library/vfs.html#vfs.rom_ioctl	vfs.rom_ioctl(op, ...)
+vfs.umount	function	library/vfs.html#vfs.umount	vfs.umount(mount_point)
+weakref	module	library/weakref.html#module-weakref
+weakref.finalize	class	library/weakref.html#weakref.finalize	class weakref.finalize(object, callback, /, *args, **kwargs)
+weakref.finalize.__call__	method	library/weakref.html#weakref.finalize.__call__	finalize.__call__()
+weakref.finalize.alive	method	library/weakref.html#weakref.finalize.alive	finalize.alive()
+weakref.finalize.detach	method	library/weakref.html#weakref.finalize.detach	finalize.detach()
+weakref.finalize.peek	method	library/weakref.html#weakref.finalize.peek	finalize.peek()
+weakref.ref	class	library/weakref.html#weakref.ref	class weakref.ref(object, [callback, ]/)
+weakref.ref.__call__	method	library/weakref.html#weakref.ref.__call__	ref.__call__()
+wipy	module	library/wipy.html#module-wipy
+wipy.heartbeat	function	library/wipy.html#wipy.heartbeat	wipy.heartbeat([enable])
+write	method	samd/quickref.html#write	write(value)
+write_timed	method	samd/quickref.html#write_timed	write_timed(data, freq[, count=1])
+zephyr	module	library/zephyr.html#module-zephyr
+zephyr.DiskAccess	class	library/zephyr.DiskAccess.html#zephyr.DiskAccess	class zephyr.DiskAccess(disk_name)
+zephyr.DiskAccess.ioctl	method	library/zephyr.DiskAccess.html#zephyr.DiskAccess.ioctl	DiskAccess.ioctl(cmd, arg)
+zephyr.DiskAccess.readblocks	method	library/zephyr.DiskAccess.html#zephyr.DiskAccess.readblocks	DiskAccess.readblocks(block_num, buf)
+zephyr.DiskAccess.writeblocks	method	library/zephyr.DiskAccess.html#zephyr.DiskAccess.writeblocks	DiskAccess.writeblocks(block_num, buf)
+zephyr.Display	class	library/zephyr.Display.html#zephyr.Display	class zephyr.Display(id)
+zephyr.Display.as_framebuf	method	library/zephyr.Display.html#zephyr.Display.as_framebuf	Display.as_framebuf()
+zephyr.Display.blanking	method	library/zephyr.Display.html#zephyr.Display.blanking	Display.blanking(value)
+zephyr.Display.capabilities	method	library/zephyr.Display.html#zephyr.Display.capabilities	Display.capabilities()
+zephyr.Display.clear	method	library/zephyr.Display.html#zephyr.Display.clear	Display.clear()
+zephyr.Display.format	method	library/zephyr.Display.html#zephyr.Display.format	Display.format([format])
+zephyr.Display.orientation	method	library/zephyr.Display.html#zephyr.Display.orientation	Display.orientation([orientation])
+zephyr.Display.rgb	method	library/zephyr.Display.html#zephyr.Display.rgb	Display.rgb(r, g, b)
+zephyr.Display.set_brightness	method	library/zephyr.Display.html#zephyr.Display.set_brightness	Display.set_brightness(value)
+zephyr.Display.set_contrast	method	library/zephyr.Display.html#zephyr.Display.set_contrast	Display.set_contrast(value)
+zephyr.Display.write	method	library/zephyr.Display.html#zephyr.Display.write	Display.write(buf[, x[, y[, size_x[, size_y]]]])
+zephyr.FlashArea	class	library/zephyr.FlashArea.html#zephyr.FlashArea	class zephyr.FlashArea(id, block_size)
+zephyr.FlashArea.ioctl	method	library/zephyr.FlashArea.html#zephyr.FlashArea.ioctl	FlashArea.ioctl(cmd, arg)
+zephyr.FlashArea.readblocks	method	library/zephyr.FlashArea.html#zephyr.FlashArea.readblocks	FlashArea.readblocks(block_num, buf)
+zephyr.FlashArea.writeblocks	method	library/zephyr.FlashArea.html#zephyr.FlashArea.writeblocks	FlashArea.writeblocks(block_num, buf)
+zephyr.PinCtrl	class	library/zephyr.PinCtrl.html#zephyr.PinCtrl	class zephyr.PinCtrl(func, mode=0, pull=None, drive=0, schmitt=False, slew=0)
+zephyr.PinCtrl.MUXES	data	library/zephyr.PinCtrl.html#zephyr.PinCtrl.MUXES	PinCtrl.MUXES
+zephyr.PinCtrl.pinmux	method	library/zephyr.PinCtrl.html#zephyr.PinCtrl.pinmux	PinCtrl.pinmux()
+zephyr.PinMux	class	library/zephyr.PinMux.html#zephyr.PinMux	class zephyr.PinMux(func)
+zephyr.current_tid	function	library/zephyr.html#zephyr.current_tid	zephyr.current_tid()
+zephyr.is_preempt_thread	function	library/zephyr.html#zephyr.is_preempt_thread	zephyr.is_preempt_thread()
+zephyr.shell_exec	function	library/zephyr.html#zephyr.shell_exec	zephyr.shell_exec(cmd_in)
+zephyr.thread_analyze	function	library/zephyr.html#zephyr.thread_analyze	zephyr.thread_analyze(cpu)
+zlib	module	library/zlib.html#module-zlib
+zlib.compress	function	library/zlib.html#zlib.compress	zlib.compress(data, /, wbits=15)
+zlib.decompress	function	library/zlib.html#zlib.decompress	zlib.decompress(data, /, wbits=15)
+zsensor	module	library/zephyr.zsensor.html#module-zsensor
+zsensor.ACCEL_X	data	library/zephyr.zsensor.html#zsensor.ACCEL_X	zsensor.ACCEL_X
+zsensor.ACCEL_XYZ	data	library/zephyr.zsensor.html#zsensor.ACCEL_XYZ	zsensor.ACCEL_XYZ
+zsensor.ACCEL_Y	data	library/zephyr.zsensor.html#zsensor.ACCEL_Y	zsensor.ACCEL_Y
+zsensor.ACCEL_Z	data	library/zephyr.zsensor.html#zsensor.ACCEL_Z	zsensor.ACCEL_Z
+zsensor.ALTITUDE	data	library/zephyr.zsensor.html#zsensor.ALTITUDE	zsensor.ALTITUDE
+zsensor.ATTR_ALERT	data	library/zephyr.zsensor.html#zsensor.ATTR_ALERT	zsensor.ATTR_ALERT
+zsensor.ATTR_BATCH_DURATION	data	library/zephyr.zsensor.html#zsensor.ATTR_BATCH_DURATION	zsensor.ATTR_BATCH_DURATION
+zsensor.ATTR_CALIBRATION	data	library/zephyr.zsensor.html#zsensor.ATTR_CALIBRATION	zsensor.ATTR_CALIBRATION
+zsensor.ATTR_CALIB_TARGET	data	library/zephyr.zsensor.html#zsensor.ATTR_CALIB_TARGET	zsensor.ATTR_CALIB_TARGET
+zsensor.ATTR_CONFIGURATION	data	library/zephyr.zsensor.html#zsensor.ATTR_CONFIGURATION	zsensor.ATTR_CONFIGURATION
+zsensor.ATTR_FEATURE_MASK	data	library/zephyr.zsensor.html#zsensor.ATTR_FEATURE_MASK	zsensor.ATTR_FEATURE_MASK
+zsensor.ATTR_FF_DUR	data	library/zephyr.zsensor.html#zsensor.ATTR_FF_DUR	zsensor.ATTR_FF_DUR
+zsensor.ATTR_FULL_SCALE	data	library/zephyr.zsensor.html#zsensor.ATTR_FULL_SCALE	zsensor.ATTR_FULL_SCALE
+zsensor.ATTR_GAIN	data	library/zephyr.zsensor.html#zsensor.ATTR_GAIN	zsensor.ATTR_GAIN
+zsensor.ATTR_HYSTERESIS	data	library/zephyr.zsensor.html#zsensor.ATTR_HYSTERESIS	zsensor.ATTR_HYSTERESIS
+zsensor.ATTR_LOWER_THRESH	data	library/zephyr.zsensor.html#zsensor.ATTR_LOWER_THRESH	zsensor.ATTR_LOWER_THRESH
+zsensor.ATTR_OFFSET	data	library/zephyr.zsensor.html#zsensor.ATTR_OFFSET	zsensor.ATTR_OFFSET
+zsensor.ATTR_OVERSAMPLING	data	library/zephyr.zsensor.html#zsensor.ATTR_OVERSAMPLING	zsensor.ATTR_OVERSAMPLING
+zsensor.ATTR_RESOLUTION	data	library/zephyr.zsensor.html#zsensor.ATTR_RESOLUTION	zsensor.ATTR_RESOLUTION
+zsensor.ATTR_SAMPLING_FREQUENCY	data	library/zephyr.zsensor.html#zsensor.ATTR_SAMPLING_FREQUENCY	zsensor.ATTR_SAMPLING_FREQUENCY
+zsensor.ATTR_SLOPE_DUR	data	library/zephyr.zsensor.html#zsensor.ATTR_SLOPE_DUR	zsensor.ATTR_SLOPE_DUR
+zsensor.ATTR_SLOPE_TH	data	library/zephyr.zsensor.html#zsensor.ATTR_SLOPE_TH	zsensor.ATTR_SLOPE_TH
+zsensor.ATTR_UPPER_THRESH	data	library/zephyr.zsensor.html#zsensor.ATTR_UPPER_THRESH	zsensor.ATTR_UPPER_THRESH
+zsensor.DIE_TEMP	data	library/zephyr.zsensor.html#zsensor.DIE_TEMP	zsensor.DIE_TEMP
+zsensor.GYRO_X	data	library/zephyr.zsensor.html#zsensor.GYRO_X	zsensor.GYRO_X
+zsensor.GYRO_XYZ	data	library/zephyr.zsensor.html#zsensor.GYRO_XYZ	zsensor.GYRO_XYZ
+zsensor.GYRO_Y	data	library/zephyr.zsensor.html#zsensor.GYRO_Y	zsensor.GYRO_Y
+zsensor.GYRO_Z	data	library/zephyr.zsensor.html#zsensor.GYRO_Z	zsensor.GYRO_Z
+zsensor.HUMIDITY	data	library/zephyr.zsensor.html#zsensor.HUMIDITY	zsensor.HUMIDITY
+zsensor.LIGHT	data	library/zephyr.zsensor.html#zsensor.LIGHT	zsensor.LIGHT
+zsensor.MAGN_X	data	library/zephyr.zsensor.html#zsensor.MAGN_X	zsensor.MAGN_X
+zsensor.MAGN_Y	data	library/zephyr.zsensor.html#zsensor.MAGN_Y	zsensor.MAGN_Y
+zsensor.MAGN_Z	data	library/zephyr.zsensor.html#zsensor.MAGN_Z	zsensor.MAGN_Z
+zsensor.PRESS	data	library/zephyr.zsensor.html#zsensor.PRESS	zsensor.PRESS
+zsensor.PROX	data	library/zephyr.zsensor.html#zsensor.PROX	zsensor.PROX
+zsensor.Sensor	class	library/zephyr.zsensor.html#zsensor.Sensor	class zsensor.Sensor(device_name)
+zsensor.Sensor.attr_get_float	method	library/zephyr.zsensor.html#zsensor.Sensor.attr_get_float	Sensor.attr_get_float(sensor_channel, channel_attribute)
+zsensor.Sensor.attr_get_int	method	library/zephyr.zsensor.html#zsensor.Sensor.attr_get_int	Sensor.attr_get_int(sensor_channel, channel_attribute)
+zsensor.Sensor.attr_get_micros	method	library/zephyr.zsensor.html#zsensor.Sensor.attr_get_micros	Sensor.attr_get_micros(sensor_channel, channel_attribute)
+zsensor.Sensor.attr_get_millis	method	library/zephyr.zsensor.html#zsensor.Sensor.attr_get_millis	Sensor.attr_get_millis(sensor_channel, channel_attribute)
+zsensor.Sensor.attr_set	method	library/zephyr.zsensor.html#zsensor.Sensor.attr_set	Sensor.attr_set(sensor_channel, channel_attribute, val1[, val2])
+zsensor.Sensor.get_float	method	library/zephyr.zsensor.html#zsensor.Sensor.get_float	Sensor.get_float(sensor_channel)
+zsensor.Sensor.get_int	method	library/zephyr.zsensor.html#zsensor.Sensor.get_int	Sensor.get_int(sensor_channel)
+zsensor.Sensor.get_micros	method	library/zephyr.zsensor.html#zsensor.Sensor.get_micros	Sensor.get_micros(sensor_channel)
+zsensor.Sensor.get_millis	method	library/zephyr.zsensor.html#zsensor.Sensor.get_millis	Sensor.get_millis(sensor_channel)
+zsensor.Sensor.measure	method	library/zephyr.zsensor.html#zsensor.Sensor.measure	Sensor.measure()
