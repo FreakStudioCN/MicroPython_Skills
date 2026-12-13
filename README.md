@@ -1,6 +1,8 @@
 # MicroPython Skills for GraftSense
 
-GraftSense MicroPython Skill 集合，包含 GraftSense 硬件生成、驱动规范化和 MicroPythonOS App 发布三类 Skill 资产：
+GraftSense MicroPython Skill 集合，覆盖硬件项目生成、驱动开发、MicroPythonOS App 发布和独立工程审阅。当前有 58 个含 SKILL.md 的技能目录，包含 Classic、插件及 Web 变体。
+
+**直接审阅已有项目**　使用 [upy-review](upy-review/README.md)。它汇总三份工程规范及其他 57 个技能的审阅注意事项。支持 Codex 和 Claude Code，不依赖项目生成流程。代理维护说明见 [AGENTS.md](AGENTS.md) 和 [agent.md](agent.md)。
 
 **A. 一句话造硬件 — AI 嵌入式代码生成流水线（10 个 skill）**：从自然语言需求出发，自动完成硬件选型、代码生成、PC 仿真、烧录部署、错误修复的完整闭环。
 
@@ -75,7 +77,8 @@ GraftSense MicroPython Skill 集合，包含 GraftSense 硬件生成、驱动规
 |---|---|
 | `upy-pkg-guide` | 查询器件驱动包用法，整合 upypi、awesome-micropython、README/API 信息 |
 | `fetch-doc` | 获取 URL / GitHub / upypi 页面内容，供其他 Skill 补充资料 |
-| `review` | MicroPython 代码审查，基于历史 review 模式辅助检查 |
+| [`upy-review`](upy-review/README.md) | 独立审阅 MicroPython 工程架构、文件划分与命名、类与函数、注释、实时控制、测试及 README.md 同步情况 |
+| `review` | 检索 MicroPython 上游历史评审意见，辅助 PR 和补丁审阅 |
 | `mpremote-device-interaction` | 设备连接、状态查询、固件版本、内存和文件信息 |
 | `mpremote-file-transfer` | 本地与设备之间复制文件、管理设备文件系统 |
 | `mpremote-live-session` | 长连接和输出监控，适合 asyncio/aiorepl 或长时间运行场景 |
@@ -109,6 +112,14 @@ GraftSense MicroPython Skill 集合，包含 GraftSense 硬件生成、驱动规
 | `mpos-package-app-web` | 浏览器打包 | 校验 manifest/publisher，生成 `<fullname>_rN.mpk` 和 package artifacts |
 | `mpos-deploy-app-web` | 浏览器部署 | desktop/web/device-copy/mpk-install/install-site/local-flash 记录和权限提示 |
 | `mpos-publish-app-web` | 浏览器发布准备 | 聚合 package/test/deploy，做 upystore read-only 检查和手工上传指导 |
+
+### 其他专项技能
+
+| 目录 | 适用范围 |
+|---|---|
+| `upy-norm-async-driver` | 评估同步驱动的异步转换与行为保真 |
+| `upy-maixpy-export-plugin` | 独立导出 MaixPy 视觉项目 |
+| `mpos-robot-app` | 特定机器人应用的硬件、动作及语音配置 |
 
 ### 支撑目录
 
@@ -171,6 +182,28 @@ GraftSense MicroPython Skill 集合，包含 GraftSense 硬件生成、驱动规
 
 ## 安装方法
 
+### Codex 使用独立工程审阅
+
+从仓库根执行以下命令安装到个人技能目录。只需复制一次，已有同名目录时先核对版本，避免嵌套复制。仅供某个项目使用时，可将整个 `upy-review` 放进该项目的 `.agents/skills/`。详见 [Codex 技能文档](https://developers.openai.com/codex/skills/)。
+
+```powershell
+$skillsRoot = Join-Path $HOME '.agents/skills'
+New-Item -ItemType Directory -Force -Path $skillsRoot | Out-Null
+$target = Join-Path $skillsRoot 'upy-review'
+if (-not (Test-Path -LiteralPath $target)) {
+    Copy-Item -LiteralPath './upy-review' -Destination $target -Recurse
+}
+```
+
+```bash
+mkdir -p "$HOME/.agents/skills"
+test -e "$HOME/.agents/skills/upy-review" || cp -R ./upy-review "$HOME/.agents/skills/"
+```
+
+在 Codex 输入 `$` 并选择「MicroPython 工程审阅」。普通技能名为 `upy-review`，识别插件元数据的客户端可能显示 `upy-review:upy-review`，以技能列表为准。若尚未显示，重启 Codex 后再检查。
+
+示例请求：用 upy-review 审阅当前工程，检查架构、文件划分、类和函数、注释、实时性、测试与 README 一致性。仅查上游历史评论使用 `mpy-review`。
+
 > **网络受限？** 推荐使用下方的「本地安装」方式，无需网络，直接克隆仓库后复制即可。
 
 ### 方式一：本地安装（推荐，无需网络）
@@ -198,13 +231,13 @@ skills 目录固定为 `~/.claude/skills/`，根据操作系统展开如下：
 # 安装单个 skill
 cp -r MicroPython_Skills/upy-norm-driver ~/.claude/skills/
 
-# 安装全部 skill（在克隆目录内执行）
+# 安装常用独立技能和 Web 变体（在克隆目录内执行）
 cd MicroPython_Skills
 for skill in upy-analyze upy-select-hw upy-scaffold upy-generate upy-simulate \
              upy-deploy upy-deploy-test upy-autofix upy-wiring upy-diagram upy-gen-driver \
              upy-norm-driver upy-norm-main upy-gen-main upy-gen-readme \
              upy-gen-pkg upy-norm-pkg upy-opt-driver upy-slim-driver upy-pack-driver \
-             upy-pkg-guide fetch-doc upy-project review \
+             upy-pkg-guide fetch-doc upy-project review upy-review upy-norm-async-driver mpos-robot-app \
              mpremote-device-interaction mpremote-file-transfer mpremote-live-session \
              mpos-dev mpos-plan-app mpos-analyze-app mpos-prepare-deps mpos-gen-app \
              mpos-test-app mpos-package-app mpos-deploy-app mpos-publish-app \
@@ -220,13 +253,13 @@ done
 # 安装单个 skill
 Copy-Item -Recurse MicroPython_Skills\upy-norm-driver $env:USERPROFILE\.claude\skills\
 
-# 安装全部 skill（在克隆目录内执行）
+# 安装常用独立技能和 Web 变体（在克隆目录内执行）
 cd MicroPython_Skills
 $skills = @("upy-analyze","upy-select-hw","upy-scaffold","upy-generate","upy-simulate",
             "upy-deploy","upy-deploy-test","upy-autofix","upy-wiring","upy-diagram","upy-gen-driver",
             "upy-norm-driver","upy-norm-main","upy-gen-main","upy-gen-readme",
             "upy-gen-pkg","upy-norm-pkg","upy-opt-driver","upy-slim-driver","upy-pack-driver",
-            "upy-pkg-guide","fetch-doc","upy-project","review",
+            "upy-pkg-guide","fetch-doc","upy-project","review","upy-review","upy-norm-async-driver","mpos-robot-app",
             "mpremote-device-interaction","mpremote-file-transfer","mpremote-live-session",
             "mpos-dev","mpos-plan-app","mpos-analyze-app","mpos-prepare-deps","mpos-gen-app",
             "mpos-test-app","mpos-package-app","mpos-deploy-app","mpos-publish-app",
@@ -1247,7 +1280,7 @@ Claude 加载 SKILL.md 中的规范摘要和优先级表
 
 **Skill 分类**：
 - **AI 代码生成流水线**（10 个）：`upy-analyze`、`upy-select-hw`、`upy-scaffold`、`upy-generate`、`upy-simulate`、`upy-deploy`、`upy-autofix`、`upy-wiring`、`upy-diagram`、`upy-gen-driver`
-- **代码审查**：`review`（mpy-review，MPY 驱动代码审查）
+- **工程审阅**：`upy-review` 检查项目、代码和文档，`review`（mpy-review）检索上游历史评论。
 - **规范化**：`upy-norm-driver`、`upy-norm-main`、`upy-norm-pkg`（Orchestrator）
 - **生成**：`upy-gen-main`、`upy-gen-readme`、`upy-gen-pkg`
 - **优化**：`upy-opt-driver`（性能）、`upy-slim-driver`（内存）

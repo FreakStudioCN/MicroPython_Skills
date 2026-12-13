@@ -1,0 +1,31 @@
+{
+    "name":  "upy-review",
+    "version":  "0.1.0",
+    "description":  "独立审阅 MicroPython 工程、应用、固件、库、驱动、脚本、补丁或 README。适用于架构与文件划分、命名、类与函数设计、注释、README.md 同步检查、发布一致性、实时控制与可靠性审查。上游历史评审检索用 mpy-review。",
+    "author":  {
+                   "name":  "MicroPython Skills"
+               },
+    "license":  "MIT",
+    "keywords":  [
+                     "micropython",
+                     "review",
+                     "architecture",
+                     "readme",
+                     "gpio",
+                     "irq"
+                 ],
+    "interface":  {
+                      "displayName":  "upy-review",
+                      "shortDescription":  "独立审阅 MicroPython 工程架构、代码质量与 README 一致性",
+                      "longDescription":  "独立审阅 MicroPython 工程、应用、固件、库、驱动、脚本、补丁或 README。适用于架构与文件划分、命名、类与函数设计、注释、README.md 同步检查、发布一致性、实时控制与可靠性审查。上游历史评审检索用 mpy-review。",
+                      "developerName":  "MicroPython Skills",
+                      "category":  "Productivity",
+                      "capabilities":  [
+                                           "Interactive"
+                                       ],
+                      "defaultPrompt":  [
+                                            "审阅这个 MicroPython 项目的架构、文件划分、命名、类、函数、注释和 README 一致性。"
+                                        ],
+                      "brandColor":  "#2563EB"
+                  }
+}
